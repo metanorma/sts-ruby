@@ -126,13 +126,15 @@ RSpec.describe "Modified element models" do
   end
 
   describe Sts::NisoSts::StandardIdentification do
-    it "round-trips XML with part-number before edition" do
+    it "round-trips XML with sub-part-number before edition" do
       xml = <<~XML
         <std-ident>
           <originator>ISO</originator>
           <doc-type>IS</doc-type>
           <doc-number>9001</doc-number>
           <part-number>1</part-number>
+          <sub-part-number>a</sub-part-number>
+          <sub-part-number>b</sub-part-number>
           <edition>1</edition>
         </std-ident>
       XML
@@ -140,6 +142,7 @@ RSpec.describe "Modified element models" do
       parsed = described_class.from_xml(xml)
       expect(parsed.originator).to eq("ISO")
       expect(parsed.part_number).to eq("1")
+      expect(parsed.sub_part_number).to eq(%w[a b])
 
       generated = parsed.to_xml
       expect(generated).to be_xml_equivalent_to(xml)

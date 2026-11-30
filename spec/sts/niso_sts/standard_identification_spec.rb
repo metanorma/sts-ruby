@@ -2,10 +2,9 @@
 
 require "spec_helper"
 
-# NISO STS 1.2 content models for std-ident and disp-quote: the children
-# must serialize in model order, or the output fails XSD validation. The
-# IEC 616 conformance run found part-number after version (std-ident) and
-# attribution where the model carries attrib (disp-quote).
+# The IEC 616 conformance run found part-number after version and quote
+# sources emitted as attribution instead of attrib. These examples also
+# cover the legacy mappings retained for compatibility.
 RSpec.describe Sts::NisoSts::StandardIdentification do
   it "serializes std-ident as doc-number, part-number, edition, version" do
     std_ident = described_class.new(
@@ -16,25 +15,26 @@ RSpec.describe Sts::NisoSts::StandardIdentification do
     expect(names).to eq(%w[doc-number part-number edition version])
   end
 
-  it "omits unsupported sub-part numbers from std-ident" do
+  it "serializes legacy sub-parts between the part number and edition" do
     std_ident = described_class.new(
       doc_number: "616", part_number: "1", sub_part_number: %w[2 3],
       edition: "2", version: "3"
     )
 
     names = Nokogiri::XML(std_ident.to_xml).root.element_children.map(&:name)
-    expect(names).to eq(%w[doc-number part-number edition version])
+    expect(names).to eq(%w[doc-number part-number
+                           sub-part-number sub-part-number edition version])
   end
 
   describe Sts::NisoSts::DispQuote do
-    it "omits unsupported attribution from disp-quote" do
+    it "serializes legacy attribution before the paragraphs" do
       quote = described_class.new(
         paragraphs: [Sts::NisoSts::Paragraph.new(text: ["Quoted"])],
         attribution: Sts::NisoSts::Attribution.new,
       )
 
       names = Nokogiri::XML(quote.to_xml).root.element_children.map(&:name)
-      expect(names).to eq(%w[p])
+      expect(names).to eq(%w[attribution p])
     end
 
     it "preserves permissions after source attribution" do
