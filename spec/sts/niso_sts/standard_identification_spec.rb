@@ -16,7 +16,36 @@ RSpec.describe Sts::NisoSts::StandardIdentification do
     expect(names).to eq(%w[doc-number part-number edition version])
   end
 
+  it "serializes sub-parts between the part number and edition" do
+    std_ident = described_class.new(
+      doc_number: "616", part_number: "1", sub_part_number: %w[2 3],
+      edition: "2", version: "3"
+    )
+
+    children = Nokogiri::XML(std_ident.to_xml).root.element_children
+    expect(children.map(&:name)).to eq(%w[doc-number part-number
+                                          sub-part-number sub-part-number
+                                          edition version])
+    expect(children.select { |child| child.name == "sub-part-number" }
+      .map(&:text)).to eq(%w[2 3])
+  end
+
   describe Sts::NisoSts::DispQuote do
+    it "preserves multiple sources and their attributes on round trip" do
+      xml = <<~XML
+        <disp-quote id="quote1" content-type="extract" originator="ISO"
+                    specific-use="example">
+          <p>Quoted</p>
+          <attrib id="source1" specific-use="source">ISO 7301</attrib>
+          <attrib id="source2" specific-use="source">IEC 616</attrib>
+        </disp-quote>
+      XML
+
+      quote = described_class.from_xml(xml)
+      expect(quote.attrib.map(&:specific_use)).to eq(%w[source source])
+      expect(quote.to_xml).to be_xml_equivalent_to(xml)
+    end
+
     it "serializes disp-quote's source as attrib after the paragraphs" do
       quote = described_class.new(
         paragraphs: [Sts::NisoSts::Paragraph.new(text: ["Quoted"])],
