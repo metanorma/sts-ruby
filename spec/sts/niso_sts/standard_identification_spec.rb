@@ -16,21 +16,39 @@ RSpec.describe Sts::NisoSts::StandardIdentification do
     expect(names).to eq(%w[doc-number part-number edition version])
   end
 
-  it "serializes sub-parts between the part number and edition" do
+  it "omits unsupported sub-part numbers from std-ident" do
     std_ident = described_class.new(
       doc_number: "616", part_number: "1", sub_part_number: %w[2 3],
       edition: "2", version: "3"
     )
 
-    children = Nokogiri::XML(std_ident.to_xml).root.element_children
-    expect(children.map(&:name)).to eq(%w[doc-number part-number
-                                          sub-part-number sub-part-number
-                                          edition version])
-    expect(children.select { |child| child.name == "sub-part-number" }
-      .map(&:text)).to eq(%w[2 3])
+    names = Nokogiri::XML(std_ident.to_xml).root.element_children.map(&:name)
+    expect(names).to eq(%w[doc-number part-number edition version])
   end
 
   describe Sts::NisoSts::DispQuote do
+    it "omits unsupported attribution from disp-quote" do
+      quote = described_class.new(
+        paragraphs: [Sts::NisoSts::Paragraph.new(text: ["Quoted"])],
+        attribution: Sts::NisoSts::Attribution.new,
+      )
+
+      names = Nokogiri::XML(quote.to_xml).root.element_children.map(&:name)
+      expect(names).to eq(%w[p])
+    end
+
+    it "preserves permissions after source attribution" do
+      xml = <<~XML
+        <disp-quote>
+          <p>Quoted</p>
+          <attrib>ISO 7301</attrib>
+          <permissions><copyright-year>2026</copyright-year></permissions>
+        </disp-quote>
+      XML
+
+      expect(described_class.from_xml(xml).to_xml).to be_xml_equivalent_to(xml)
+    end
+
     it "preserves multiple sources and their attributes on round trip" do
       xml = <<~XML
         <disp-quote id="quote1" content-type="extract" originator="ISO"
