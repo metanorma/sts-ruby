@@ -64,6 +64,19 @@ RSpec.describe Sts::NisoSts::StandardIdentification do
       expect(quote.to_xml).to be_xml_equivalent_to(xml)
     end
 
+    it "preserves inline markup and text order in a quote source" do
+      citation = '<xref ref-type="bibr" rid="b1">[1]</xref>'
+      xml = <<~XML
+        <disp-quote>
+          <p>Quoted</p>
+          <attrib>ISO <italic>7301</italic>, #{citation}</attrib>
+        </disp-quote>
+      XML
+
+      quote = described_class.from_xml(xml)
+      expect(quote.to_xml).to be_xml_equivalent_to(xml)
+    end
+
     it "serializes disp-quote's source as attrib after the paragraphs" do
       quote = described_class.new(
         paragraphs: [Sts::NisoSts::Paragraph.new(text: ["Quoted"])],
