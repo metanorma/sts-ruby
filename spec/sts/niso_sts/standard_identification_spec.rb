@@ -88,6 +88,37 @@ RSpec.describe Sts::NisoSts::StandardIdentification do
       expect(described_class.from_xml(xml).to_xml).to be_xml_equivalent_to(xml)
     end
 
+    it "preserves subscripts, underlining, links and standards in a source" do
+      xml = <<~XML
+        <disp-quote>
+          <p>Q</p>
+          <attrib>H<sub>2</sub>O <underline>u</underline> <ext-link
+            xlink:href="http://x"
+            xmlns:xlink="http://www.w3.org/1999/xlink">L</ext-link> <std>ISO 1</std></attrib>
+        </disp-quote>
+      XML
+
+      expect(described_class.from_xml(xml).to_xml).to be_xml_equivalent_to(xml)
+    end
+
+    it "preserves repeated source markup, nested content and attributes" do
+      xml = <<~XML
+        <disp-quote xmlns:xlink="http://www.w3.org/1999/xlink">
+          <p>Q</p>
+          <attrib>H<sub id="s1">2</sub>O, CO<sub>2</sub>;
+          <underline specific-use="source">first</underline>,
+          <underline>second</underline>;
+          <ext-link xlink:href="https://example.org/1"><italic>one</italic></ext-link>,
+          <ext-link xlink:href="https://example.org/2">two</ext-link>;
+          <std std-id="ISO 1"><std-ref>ISO 1</std-ref></std>,
+          <std std-id="ISO 2"><std-ref>ISO 2</std-ref></std> tail</attrib>
+        </disp-quote>
+      XML
+
+      quote = described_class.from_xml(xml)
+      expect(quote.to_xml).to be_xml_equivalent_to(xml)
+    end
+
     it "serializes disp-quote's source as attrib after the paragraphs" do
       quote = described_class.new(
         paragraphs: [Sts::NisoSts::Paragraph.new(text: ["Quoted"])],
