@@ -6,7 +6,9 @@ module Sts
       attribute :id, :string
       attribute :specific_use, :string
       attribute :content, :string, collection: true
+      attribute :bold, ::Sts::TbxIsoTml::Bold, collection: true
       attribute :italic, ::Sts::TbxIsoTml::Italic, collection: true
+      attribute :sup, ::Sts::NisoSts::Sup, collection: true
       attribute :xref, ::Sts::TbxIsoTml::Xref, collection: true
       attribute :named_content, ::Sts::NisoSts::NamedContent,
                 collection: true
@@ -19,7 +21,9 @@ module Sts
         mixed_content
 
         map_content to: :content
+        map_element "bold", to: :bold
         map_element "italic", to: :italic
+        map_element "sup", to: :sup
         map_element "xref", to: :xref
         map_element "named-content", to: :named_content
         map_element "target", to: :target

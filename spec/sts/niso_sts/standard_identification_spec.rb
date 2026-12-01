@@ -77,6 +77,17 @@ RSpec.describe Sts::NisoSts::StandardIdentification do
       expect(quote.to_xml).to be_xml_equivalent_to(xml)
     end
 
+    it "preserves bold and superscript in a quote source" do
+      xml = <<~XML
+        <disp-quote>
+          <p>Q</p>
+          <attrib>ISO <bold>7301</bold><sup>2</sup> tail</attrib>
+        </disp-quote>
+      XML
+
+      expect(described_class.from_xml(xml).to_xml).to be_xml_equivalent_to(xml)
+    end
+
     it "serializes disp-quote's source as attrib after the paragraphs" do
       quote = described_class.new(
         paragraphs: [Sts::NisoSts::Paragraph.new(text: ["Quoted"])],
