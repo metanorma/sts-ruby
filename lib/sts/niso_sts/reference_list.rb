@@ -21,9 +21,9 @@ module Sts
         map_attribute "specific-use", to: :specific_use
         map_element "title", to: :title
         map_element "label", to: :label
+        map_element "p", to: :paragraph
         map_element "ref", to: :ref
         map_element "ref-list", to: :ref_list
-        map_element "p", to: :paragraph
       end
     end
   end
