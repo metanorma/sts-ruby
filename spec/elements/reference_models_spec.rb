@@ -72,6 +72,38 @@ RSpec.describe "Reference models" do
       expect(parsed.ref_list.length).to eq(1)
       expect(parsed.ref_list.first.id).to eq("rl3")
     end
+
+    it "round-trips a ref-list with paragraphs before its entries" do
+      xml = <<~XML
+        <ref-list id="rl4" content-type="bibl">
+          <title>Bibliography</title>
+          <p>Further reading</p>
+          <ref id="r4">
+            <label>[1]</label>
+          </ref>
+        </ref-list>
+      XML
+
+      parsed = described_class.from_xml(xml)
+      expect(parsed.paragraph.length).to eq(1)
+      expect(parsed.ref.length).to eq(1)
+      expect(parsed.to_xml).to match(%r{<p>Further reading</p>\s*<ref id="r4">})
+    end
+
+    # The NISO STS ref-list content model takes paragraphs before the
+    # entries; a model built through the setters follows it whatever the
+    # setter order.
+    it "serializes a built ref-list's paragraphs before its entries" do
+      list = described_class.new
+      list.content_type = "bibl"
+      list.title = Sts::NisoSts::Title.new(content: ["Bibliography"])
+      list.ref = [Sts::NisoSts::Reference.new(id: "r5")]
+      list.paragraph = [Sts::NisoSts::Paragraph.new(text: ["Further reading"])]
+
+      expect(list.to_xml).to match(
+        %r{<title>Bibliography</title>\s*<p>Further reading</p>\s*<ref id="r5"},
+      )
+    end
   end
 
   describe Sts::TbxIsoTml::Xref do
