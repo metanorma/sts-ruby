@@ -11,6 +11,9 @@ module Sts
       attribute :vocab_term, :string
       attribute :vocab_term_identifier, :string
       attribute :xml_lang, :string
+      attribute :assigning_authority, :string
+      attribute :degree_contribution, :string
+      attribute :xml_base, :string
       attribute :content, :string, collection: true
       attribute :bold, ::Sts::TbxIsoTml::Bold, collection: true
       attribute :italic, ::Sts::TbxIsoTml::Italic, collection: true
@@ -37,6 +40,9 @@ module Sts
         map_attribute "vocab-term", to: :vocab_term
         map_attribute "vocab-term-identifier", to: :vocab_term_identifier
         map_attribute "xml:lang", to: :xml_lang
+        map_attribute "assigning-authority", to: :assigning_authority
+        map_attribute "degree-contribution", to: :degree_contribution
+        map_attribute "xml:base", to: :xml_base
 
         map_content to: :content
         map_element "bold", to: :bold

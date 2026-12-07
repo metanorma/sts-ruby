@@ -7,6 +7,7 @@ module Sts
       attribute :specific_use, :string
       attribute :vocab, :string
       attribute :vocab_identifier, :string
+      attribute :xml_base, :string
       attribute :ics, ::Sts::NisoSts::Ics, collection: true
 
       xml do
@@ -16,6 +17,7 @@ module Sts
         map_attribute "specific-use", to: :specific_use
         map_attribute "vocab", to: :vocab
         map_attribute "vocab-identifier", to: :vocab_identifier
+        map_attribute "xml:base", to: :xml_base
 
         map_element "ics", to: :ics
       end

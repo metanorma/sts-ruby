@@ -7,6 +7,7 @@ module Sts
       attribute :content_type, :string
       attribute :specific_use, :string
       attribute :xml_lang, :string
+      attribute :xml_base, :string
       attribute :content, :string, collection: true
       attribute :title, ::Sts::NisoSts::Title
       attribute :p, ::Sts::NisoSts::Paragraph, collection: true
@@ -24,6 +25,7 @@ module Sts
         map_attribute "content-type", to: :content_type
         map_attribute "specific-use", to: :specific_use
         map_attribute "xml:lang", to: :xml_lang
+        map_attribute "xml:base", to: :xml_base
 
         map_content to: :content
         map_element "title", to: :title

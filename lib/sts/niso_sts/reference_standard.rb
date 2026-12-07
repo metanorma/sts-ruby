@@ -9,6 +9,13 @@ module Sts
       attribute :content, :string, collection: true
       attribute :std_ref, ::Sts::NisoSts::StandardRef, collection: true
       attribute :title, :string
+      attribute :custom_type, :string
+      attribute :hreflang, :string
+      attribute :use_type, :string
+      attribute :xml_base, :string
+      attribute :content_type, :string
+      attribute :specific_use, :string
+      attribute :xml_lang, :string
       attribute :fn, ::Sts::NisoSts::Fn, collection: true
       attribute :std_id_group, ::Sts::NisoSts::StdIdGroup, collection: true
       attribute :xref, ::Sts::TbxIsoTml::Xref, collection: true
@@ -25,6 +32,13 @@ module Sts
         map_attribute "id", to: :id
         map_attribute "type", to: :type
         map_attribute "std-id", to: :std_id
+        map_attribute "custom-type", to: :custom_type
+        map_attribute "hreflang", to: :hreflang
+        map_attribute "use-type", to: :use_type
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "content-type", to: :content_type
+        map_attribute "specific-use", to: :specific_use
+        map_attribute "xml:lang", to: :xml_lang
 
         map_element "std-ref", to: :std_ref
         map_element "fn", to: :fn

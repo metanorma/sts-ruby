@@ -37,11 +37,14 @@ module Sts
       attribute :vocab_identifier, :string
       attribute :vocab_term, :string
       attribute :vocab_term_identifier, :string
+      attribute :xml_base, :string
+      attribute :xml_lang, :string
       # attribute :lang, :string
       attribute :named_content, ::Sts::NisoSts::NamedContent, collection: true
       attribute :target, ::Sts::NisoSts::Target,
                 collection: true
 
+      # rubocop:disable Metrics/BlockLength
       xml do
         element "term"
         mixed_content
@@ -55,6 +58,8 @@ module Sts
         map_attribute "vocab-identifier", to: :vocab_identifier
         map_attribute "vocab-term", to: :vocab_term
         map_attribute "vocab-term-identifier", to: :vocab_term_identifier
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "xml:lang", to: :xml_lang
         # map_attribute "xml:lang", to: :lang
 
         map_content to: :text
@@ -81,6 +86,7 @@ module Sts
         map_element "break", to: :break
         map_element "target", to: :target
       end
+      # rubocop:enable Metrics/BlockLength
     end
   end
 end

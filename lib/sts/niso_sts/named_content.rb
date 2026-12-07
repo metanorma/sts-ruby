@@ -17,6 +17,9 @@ module Sts
       attribute :xlink_title, :string
       attribute :xlink_show, :string
       attribute :xlink_actuate, :string
+      attribute :hreflang, :string
+      attribute :xml_base, :string
+      attribute :xml_lang, :string
       attribute :content, :string, collection: true
       attribute :bold, ::Sts::TbxIsoTml::Bold, collection: true
       attribute :italic, ::Sts::TbxIsoTml::Italic, collection: true
@@ -42,6 +45,7 @@ module Sts
       attribute :underline, ::Sts::NisoSts::Underline,
                 collection: true
 
+      # rubocop:disable Metrics/BlockLength
       xml do
         element "named-content"
         mixed_content
@@ -60,6 +64,9 @@ module Sts
         map_attribute "xlink:title", to: :xlink_title
         map_attribute "xlink:show", to: :xlink_show
         map_attribute "xlink:actuate", to: :xlink_actuate
+        map_attribute "hreflang", to: :hreflang
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "xml:lang", to: :xml_lang
 
         map_content to: :content
         map_element "bold", to: :bold
@@ -80,6 +87,7 @@ module Sts
         map_element "strike", to: :strike
         map_element "underline", to: :underline
       end
+      # rubocop:enable Metrics/BlockLength
     end
   end
 end

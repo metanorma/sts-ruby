@@ -8,6 +8,7 @@ module Sts
       attribute :originator, :string
       attribute :specific_use, :string
       attribute :xml_lang, :string
+      attribute :xml_base, :string
       attribute :content, :string, collection: true
       attribute :bold, ::Sts::TbxIsoTml::Bold, collection: true
       attribute :italic, ::Sts::TbxIsoTml::Italic, collection: true
@@ -38,6 +39,7 @@ module Sts
         map_attribute "originator", to: :originator
         map_attribute "specific-use", to: :specific_use
         map_attribute "xml:lang", to: :xml_lang
+        map_attribute "xml:base", to: :xml_base
 
         map_element "bold", to: :bold
         map_element "italic", to: :italic

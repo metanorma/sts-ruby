@@ -7,6 +7,7 @@ module Sts
       attribute :description, :string
       attribute :name, :string
       attribute :specific_use, :string
+      attribute :xml_base, :string
       xml do
         element "private-char"
         map_attribute "id", to: :id
@@ -15,6 +16,7 @@ module Sts
         map_attribute "description", to: :description
         map_attribute "name", to: :name
         map_attribute "specific-use", to: :specific_use
+        map_attribute "xml:base", to: :xml_base
       end
     end
   end

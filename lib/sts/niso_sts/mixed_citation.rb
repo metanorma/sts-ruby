@@ -58,6 +58,13 @@ module Sts
       attribute :institution, ::Sts::NisoSts::Institution, collection: true
       attribute :publisher, ::Sts::NisoSts::Publisher
       attribute :price, :string
+      attribute :hreflang, :string
+      attribute :use_type, :string
+      attribute :xml_base, :string
+      attribute :publication_format, :string
+      attribute :publisher_type, :string
+      attribute :specific_use, :string
+      attribute :xml_lang, :string
       attribute :year, ::Sts::NisoSts::Year, collection: true
       attribute :fn, ::Sts::NisoSts::Fn, collection: true
       attribute :sc, ::Sts::NisoSts::Sc, collection: true
@@ -72,6 +79,7 @@ module Sts
       attribute :target, ::Sts::NisoSts::Target,
                 collection: true
 
+      # rubocop:disable Metrics/BlockLength
       xml do
         element "mixed-citation"
         mixed_content
@@ -80,6 +88,13 @@ module Sts
         map_attribute "id", to: :id
         map_attribute "publication-type", to: :publication_type
         map_attribute "xlink:type", to: :xlink_type
+        map_attribute "hreflang", to: :hreflang
+        map_attribute "use-type", to: :use_type
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "publication-format", to: :publication_format
+        map_attribute "publisher-type", to: :publisher_type
+        map_attribute "specific-use", to: :specific_use
+        map_attribute "xml:lang", to: :xml_lang
 
         map_element "bold", to: :bold
         map_element "italic", to: :italic
@@ -143,6 +158,7 @@ module Sts
         map_element "named-content", to: :named_content
         map_element "target", to: :target
       end
+      # rubocop:enable Metrics/BlockLength
     end
   end
 end

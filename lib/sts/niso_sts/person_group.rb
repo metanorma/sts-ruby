@@ -5,6 +5,10 @@ module Sts
     class PersonGroup < Lutaml::Model::Serializable
       attribute :id, :string
       attribute :person_group_type, :string
+      attribute :custom_type, :string
+      attribute :xml_base, :string
+      attribute :specific_use, :string
+      attribute :xml_lang, :string
       attribute :name, ::Sts::NisoSts::Name, collection: true
       attribute :collab, ::Sts::NisoSts::Collab, collection: true
       attribute :string_name, ::Sts::NisoSts::StringName, collection: true
@@ -16,6 +20,10 @@ module Sts
 
         map_attribute "id", to: :id
         map_attribute "person-group-type", to: :person_group_type
+        map_attribute "custom-type", to: :custom_type
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "specific-use", to: :specific_use
+        map_attribute "xml:lang", to: :xml_lang
 
         map_element "name", to: :name
         map_element "collab", to: :collab

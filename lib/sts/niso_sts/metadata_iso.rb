@@ -16,6 +16,8 @@ module Sts
       attribute :pub_date, :string
       attribute :release_date, :string, collection: true
       attribute :secretariat, :string
+      attribute :xml_base, :string
+      attribute :id, :string
       attribute :std_ident, ::Sts::NisoSts::StandardIdentification
       attribute :std_ref, ::Sts::NisoSts::StandardRef, collection: true
       attribute :std_xref, ::Sts::NisoSts::StdCrossReference, collection: true
@@ -23,6 +25,8 @@ module Sts
 
       xml do
         element "iso-meta"
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "id", to: :id
         ordered
 
         map_element "comm-ref", to: :comm_ref,

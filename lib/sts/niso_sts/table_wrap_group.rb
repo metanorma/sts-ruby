@@ -9,6 +9,8 @@ module Sts
       attribute :xml_lang, :string
       attribute :position, :string
       attribute :orientation, :string
+      attribute :xml_base, :string
+      attribute :originator, :string
       attribute :label, ::Sts::NisoSts::Label
       attribute :caption, ::Sts::NisoSts::Caption
       attribute :table_wrap, ::Sts::TbxIsoTml::TableWrap, collection: true
@@ -23,6 +25,8 @@ module Sts
         map_attribute "xml:lang", to: :xml_lang
         map_attribute "position", to: :position
         map_attribute "orientation", to: :orientation
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "originator", to: :originator
         map_element "label", to: :label
         map_element "caption", to: :caption
         map_element "table-wrap", to: :table_wrap
