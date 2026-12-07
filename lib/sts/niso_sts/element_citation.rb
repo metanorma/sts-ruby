@@ -55,7 +55,7 @@ module Sts
       attribute :etal, ::Sts::NisoSts::Etal
       attribute :ext_link, ::Sts::NisoSts::ExtLink, collection: true
 
-      # rubocop:disable Metrics/BlockLength
+      # rubocop:disable-next Metrics/BlockLength
       xml do
         element "element-citation"
         ordered
@@ -112,7 +112,6 @@ module Sts
         map_element "etal", to: :etal
         map_element "ext-link", to: :ext_link
       end
-      # rubocop:enable Metrics/BlockLength
     end
   end
 end
