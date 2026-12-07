@@ -15,11 +15,20 @@ module StsSchemas
     "NISO-STS-extended-1-MathML3-XSD",
     "NISO-STS-extended-1-mathml3.xsd",
   )
+  NISO_STS_V2022_PATH = File.join(
+    REFERENCE_DOCS,
+    "NISO-STS-extended-1-2-MathML3-XSD",
+    "NISO-STS-extended-1-mathml3.xsd",
+  )
   ISOSTS_PATH = File.join(REFERENCE_DOCS, "isosts-v1", "xsd", "ISOSTS.xsd")
 
   class << self
     def niso_sts
       @niso_sts ||= compile(NISO_STS_PATH)
+    end
+
+    def niso_sts_v2022
+      @niso_sts_v2022 ||= compile(NISO_STS_V2022_PATH)
     end
 
     def isosts
