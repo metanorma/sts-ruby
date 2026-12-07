@@ -9,6 +9,10 @@ module Sts
       attribute :toggle, :string
       attribute :specific_use, :string
       attribute :lang, :string
+      attribute :style_detail, :string
+      attribute :xml_base, :string
+      attribute :alt, :string
+      attribute :xml_lang, :string
       attribute :content, :string, collection: true
       attribute :uri, ::Sts::NisoSts::Uri, collection: true
       attribute :bold, ::Sts::TbxIsoTml::Bold, collection: true
@@ -39,6 +43,10 @@ module Sts
         map_attribute "toggle", to: :toggle
         map_attribute "specific-use", to: :specific_use
         map_attribute "lang", to: :lang
+        map_attribute "style-detail", to: :style_detail
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "alt", to: :alt
+        map_attribute "xml:lang", to: :xml_lang
         map_content to: :content
         map_element "uri", to: :uri
         map_element "bold", to: :bold

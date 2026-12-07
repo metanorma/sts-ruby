@@ -15,6 +15,10 @@ module Sts
       attribute :xlink_actuate, :string
       attribute :xlink_show, :string
       attribute :xlink_title, :string
+      attribute :hreflang, :string
+      attribute :xml_base, :string
+      attribute :originator, :string
+      attribute :xml_lang, :string
       attribute :label, ::Sts::NisoSts::Label
       attribute :caption, ::Sts::NisoSts::Caption
       attribute :ext_link, ::Sts::NisoSts::ExtLink
@@ -36,6 +40,10 @@ module Sts
         map_attribute "xlink:actuate", to: :xlink_actuate
         map_attribute "xlink:show", to: :xlink_show
         map_attribute "xlink:title", to: :xlink_title
+        map_attribute "hreflang", to: :hreflang
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "originator", to: :originator
+        map_attribute "xml:lang", to: :xml_lang
 
         map_element "label", to: :label
         map_element "caption", to: :caption

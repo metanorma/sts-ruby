@@ -12,6 +12,14 @@ module Sts
       attribute :id, :string
       attribute :orientation, :string
       attribute :fig_type, :string
+      attribute :custom_type, :string
+      attribute :form_type, :string
+      attribute :is_form, :string
+      attribute :xml_base, :string
+      attribute :originator, :string
+      attribute :position, :string
+      attribute :specific_use, :string
+      attribute :xml_lang, :string
       attribute :caption, ::Sts::NisoSts::Caption
       attribute :def_list, ::Sts::NisoSts::DefList
       attribute :label, ::Sts::NisoSts::Label
@@ -30,6 +38,14 @@ module Sts
         map_attribute "id", to: :id
         map_attribute "orientation", to: :orientation
         map_attribute "fig-type", to: :fig_type
+        map_attribute "custom-type", to: :custom_type
+        map_attribute "form-type", to: :form_type
+        map_attribute "is-form", to: :is_form
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "originator", to: :originator
+        map_attribute "position", to: :position
+        map_attribute "specific-use", to: :specific_use
+        map_attribute "xml:lang", to: :xml_lang
 
         map_element "label", to: :label
         map_element "caption", to: :caption

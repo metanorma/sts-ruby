@@ -14,6 +14,19 @@ module Sts
       attribute :id, :string
       attribute :href, :xlink_href
       attribute :xlink_type, :string
+      attribute :custom_type, :string
+      attribute :form_type, :string
+      attribute :hreflang, :string
+      attribute :is_form, :string
+      attribute :xml_base, :string
+      attribute :content_type, :string
+      attribute :mime_subtype, :string
+      attribute :mimetype, :string
+      attribute :orientation, :string
+      attribute :originator, :string
+      attribute :position, :string
+      attribute :specific_use, :string
+      attribute :xml_lang, :string
       attribute :alt_text, ::Sts::NisoSts::AltText, collection: true
       attribute :long_desc, ::Sts::NisoSts::LongDesc, collection: true
       attribute :sts_object_id, ::Sts::NisoSts::ObjectId, collection: true
@@ -24,6 +37,19 @@ module Sts
         map_attribute "id", to: :id
         map_attribute "href", to: :href
         map_attribute "xlink:type", to: :xlink_type
+        map_attribute "custom-type", to: :custom_type
+        map_attribute "form-type", to: :form_type
+        map_attribute "hreflang", to: :hreflang
+        map_attribute "is-form", to: :is_form
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "content-type", to: :content_type
+        map_attribute "mime-subtype", to: :mime_subtype
+        map_attribute "mimetype", to: :mimetype
+        map_attribute "orientation", to: :orientation
+        map_attribute "originator", to: :originator
+        map_attribute "position", to: :position
+        map_attribute "specific-use", to: :specific_use
+        map_attribute "xml:lang", to: :xml_lang
         map_element "alt-text", to: :alt_text
         map_element "long-desc", to: :long_desc
         map_element "object-id", to: :sts_object_id

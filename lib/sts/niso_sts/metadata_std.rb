@@ -19,6 +19,9 @@ module Sts
       attribute :std_org_group, ::Sts::NisoSts::StdOrgGroup, collection: true
       attribute :comm_ref, :string
       attribute :secretariat, :string
+      attribute :std_org_type, :string
+      attribute :xml_base, :string
+      attribute :xml_lang, :string
       attribute :ics, :string, collection: true
       attribute :page_count, ::Sts::NisoSts::PageCount
       attribute :std_xref, ::Sts::NisoSts::StdCrossReference, collection: true
@@ -34,6 +37,9 @@ module Sts
 
         map_attribute "id", to: :id
         map_attribute "std-meta-type", to: :std_meta_type
+        map_attribute "std-org-type", to: :std_org_type
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "xml:lang", to: :xml_lang
 
         map_element "title-wrap", to: :title_wrap
         map_element "content-language", to: :content_language

@@ -7,6 +7,7 @@ module Sts
       attribute :notes_type, :string
       attribute :xml_lang, :string
       attribute :specific_use, :string
+      attribute :xml_base, :string
       attribute :label, ::Sts::NisoSts::Label
       attribute :title, ::Sts::NisoSts::Title
       attribute :note, ::Sts::NisoSts::NonNormativeNote, collection: true
@@ -20,6 +21,7 @@ module Sts
         map_attribute "notes-type", to: :notes_type
         map_attribute "xml:lang", to: :xml_lang
         map_attribute "specific-use", to: :specific_use
+        map_attribute "xml:base", to: :xml_base
 
         map_element "label", to: :label
         map_element "title", to: :title

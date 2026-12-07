@@ -16,6 +16,9 @@ module Sts
       attribute :xlink_title, :string
       attribute :xlink_show, :string
       attribute :xlink_actuate, :string
+      attribute :hreflang, :string
+      attribute :xml_base, :string
+      attribute :baseline_shift, :string
 
       xml do
         element "inline-graphic"
@@ -33,6 +36,9 @@ module Sts
         map_attribute "xlink:title", to: :xlink_title
         map_attribute "xlink:show", to: :xlink_show
         map_attribute "xlink:actuate", to: :xlink_actuate
+        map_attribute "hreflang", to: :hreflang
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "baseline-shift", to: :baseline_shift
       end
     end
   end

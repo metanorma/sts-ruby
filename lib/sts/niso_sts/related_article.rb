@@ -8,6 +8,17 @@ module Sts
       attribute :href, :xlink_href
       attribute :id, :string
       attribute :related_article_type, :string
+      attribute :hreflang, :string
+      attribute :xml_base, :string
+      attribute :elocation_id, :string
+      attribute :issue, :string
+      attribute :journal_id, :string
+      attribute :journal_id_type, :string
+      attribute :originator, :string
+      attribute :page, :string
+      attribute :specific_use, :string
+      attribute :vol, :string
+      attribute :xml_lang, :string
       attribute :named_content, ::Sts::NisoSts::NamedContent,
                 collection: true
       attribute :target, ::Sts::NisoSts::Target,
@@ -22,6 +33,17 @@ module Sts
         map_attribute "xlink:href", to: :href
         map_attribute "id", to: :id
         map_attribute "related-article-type", to: :related_article_type
+        map_attribute "hreflang", to: :hreflang
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "elocation-id", to: :elocation_id
+        map_attribute "issue", to: :issue
+        map_attribute "journal-id", to: :journal_id
+        map_attribute "journal-id-type", to: :journal_id_type
+        map_attribute "originator", to: :originator
+        map_attribute "page", to: :page
+        map_attribute "specific-use", to: :specific_use
+        map_attribute "vol", to: :vol
+        map_attribute "xml:lang", to: :xml_lang
         map_element "named-content", to: :named_content
         map_element "target", to: :target
       end

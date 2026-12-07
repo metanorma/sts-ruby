@@ -9,6 +9,12 @@ module Sts
       attribute :funder_id, :string
       attribute :institution_id_type, :string
       attribute :xlink_href, :string
+      attribute :hreflang, :string
+      attribute :xml_base, :string
+      attribute :rid, :string
+      attribute :source_type, :string
+      attribute :specific_use, :string
+      attribute :xml_lang, :string
       attribute :content, :string, collection: true
       attribute :named_content, ::Sts::NisoSts::NamedContent,
                 collection: true
@@ -24,6 +30,12 @@ module Sts
         map_attribute "funder-id", to: :funder_id
         map_attribute "institution-id-type", to: :institution_id_type
         map_attribute "xlink:href", to: :xlink_href
+        map_attribute "hreflang", to: :hreflang
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "rid", to: :rid
+        map_attribute "source-type", to: :source_type
+        map_attribute "specific-use", to: :specific_use
+        map_attribute "xml:lang", to: :xml_lang
         map_content to: :content
         map_element "named-content", to: :named_content
         map_element "target", to: :target

@@ -13,6 +13,8 @@ module Sts
       attribute :xlink_show, :string
       attribute :xlink_actuate, :string
       attribute :xml_lang, :string
+      attribute :hreflang, :string
+      attribute :xml_base, :string
       attribute :funding_source, ::Sts::NisoSts::FundingSource, collection: true
       attribute :award_id, ::Sts::NisoSts::AwardId, collection: true
       attribute :principal_award_recipient,
@@ -34,6 +36,8 @@ module Sts
         map_attribute "xlink:show", to: :xlink_show
         map_attribute "xlink:actuate", to: :xlink_actuate
         map_attribute "xml:lang", to: :xml_lang
+        map_attribute "hreflang", to: :hreflang
+        map_attribute "xml:base", to: :xml_base
 
         map_element "funding-source", to: :funding_source
         map_element "award-id", to: :award_id

@@ -5,6 +5,8 @@ module Sts
     class Label < Lutaml::Model::Serializable
       attribute :id, :string
       attribute :xml_lang, :string
+      attribute :xml_base, :string
+      attribute :alt, :string
       attribute :content, :string, collection: true
       attribute :sup, Sts::TbxIsoTml::Sup, collection: true
       attribute :named_content, ::Sts::NisoSts::NamedContent,
@@ -18,6 +20,8 @@ module Sts
         mixed_content
 
         map_attribute "xml:lang", to: :xml_lang
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "alt", to: :alt
         map_content to: :content
         map_element "sup", to: :sup
         map_element "named-content", to: :named_content

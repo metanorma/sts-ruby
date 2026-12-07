@@ -9,11 +9,17 @@ module Sts
       attribute :edition, :string
       attribute :version, :string
       attribute :part_number, :string
+      attribute :xml_base, :string
+      attribute :xml_lang, :string
+      attribute :id, :string
       attribute :sub_part_number, :string, collection: true
       attribute :std_id_group, ::Sts::NisoSts::StdIdGroup, collection: true
 
       xml do
         element "std-ident"
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "xml:lang", to: :xml_lang
+        map_attribute "id", to: :id
         ordered
 
         map_element "originator", to: :originator

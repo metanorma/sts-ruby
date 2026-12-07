@@ -4,6 +4,8 @@ module Sts
   module NisoSts
     class Body < Lutaml::Model::Serializable
       attribute :id, :string
+      attribute :xml_base, :string
+      attribute :specific_use, :string
       attribute :sec, ::Sts::NisoSts::Section, collection: true
       attribute :term_sec, ::Sts::NisoSts::TermSection, collection: true
       attribute :paragraph, ::Sts::NisoSts::Paragraph, collection: true
@@ -28,6 +30,8 @@ module Sts
       xml do
         element "body"
         map_attribute "id", to: :id
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "specific-use", to: :specific_use
         ordered
 
         map_element "sec", to: :sec

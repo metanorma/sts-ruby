@@ -12,6 +12,8 @@ module Sts
       attribute :position, :string
       attribute :specific_use, :string
       attribute :xml_lang, :string
+      attribute :custom_type, :string
+      attribute :xml_base, :string
       attribute :label, ::Sts::NisoSts::Label
       attribute :caption, ::Sts::NisoSts::Caption
       attribute :paragraphs, ::Sts::NisoSts::Paragraph, collection: true
@@ -45,6 +47,8 @@ module Sts
         map_attribute "position", to: :position
         map_attribute "specific-use", to: :specific_use
         map_attribute "xml:lang", to: :xml_lang
+        map_attribute "custom-type", to: :custom_type
+        map_attribute "xml:base", to: :xml_base
 
         map_element "label", to: :label
         map_element "caption", to: :caption

@@ -10,6 +10,13 @@ module Sts
       attribute :language, :string
       attribute :orientation, :string
       attribute :position, :string
+      attribute :custom_type, :string
+      attribute :form_type, :string
+      attribute :is_form, :string
+      attribute :xml_base, :string
+      attribute :originator, :string
+      attribute :specific_use, :string
+      attribute :xml_lang, :string
       attribute :content, :string, collection: true
       attribute :bold, ::Sts::TbxIsoTml::Bold, collection: true
       attribute :italic, ::Sts::TbxIsoTml::Italic, collection: true
@@ -40,6 +47,13 @@ module Sts
         map_attribute "language", to: :language
         map_attribute "orientation", to: :orientation
         map_attribute "position", to: :position
+        map_attribute "custom-type", to: :custom_type
+        map_attribute "form-type", to: :form_type
+        map_attribute "is-form", to: :is_form
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "originator", to: :originator
+        map_attribute "specific-use", to: :specific_use
+        map_attribute "xml:lang", to: :xml_lang
         map_content to: :content
         map_element "bold", to: :bold
         map_element "italic", to: :italic

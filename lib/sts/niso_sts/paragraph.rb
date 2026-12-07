@@ -7,6 +7,9 @@ module Sts
       attribute :originator, :string
       attribute :style_type, :string
       attribute :specific_use, :string
+      attribute :xml_base, :string
+      attribute :content_type, :string
+      attribute :xml_lang, :string
       attribute :text, :string, collection: true
       attribute :italic, ::Sts::TbxIsoTml::Italic, collection: true
       attribute :bold, ::Sts::TbxIsoTml::Bold, collection: true
@@ -39,6 +42,7 @@ module Sts
       attribute :named_content, ::Sts::NisoSts::NamedContent,
                 collection: true
 
+      # rubocop:disable Metrics/BlockLength
       xml do
         element "p"
         mixed_content
@@ -47,6 +51,9 @@ module Sts
         map_attribute "originator", to: :originator
         map_attribute "style-type", to: :style_type
         map_attribute "specific-use", to: :specific_use
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "content-type", to: :content_type
+        map_attribute "xml:lang", to: :xml_lang
         map_content to: :text
         map_element "bold", to: :bold
         map_element "italic", to: :italic
@@ -76,6 +83,7 @@ module Sts
         map_element "target", to: :target
         map_element "named-content", to: :named_content
       end
+      # rubocop:enable Metrics/BlockLength
     end
   end
 end

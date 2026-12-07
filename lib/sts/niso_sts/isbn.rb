@@ -4,6 +4,11 @@ module Sts
   module NisoSts
     class Isbn < Lutaml::Model::Serializable
       attribute :id, :string
+      attribute :originator, :string
+      attribute :publication_format, :string
+      attribute :xml_base, :string
+      attribute :content_type, :string
+      attribute :specific_use, :string
       attribute :content, :string, collection: true
       attribute :bold, ::Sts::TbxIsoTml::Bold, collection: true
       attribute :italic, ::Sts::TbxIsoTml::Italic, collection: true
@@ -11,6 +16,11 @@ module Sts
       xml do
         element "isbn"
         map_attribute "id", to: :id
+        map_attribute "originator", to: :originator
+        map_attribute "publication-format", to: :publication_format
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "content-type", to: :content_type
+        map_attribute "specific-use", to: :specific_use
         mixed_content
 
         map_content to: :content

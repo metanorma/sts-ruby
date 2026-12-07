@@ -21,6 +21,8 @@ module Sts
       attribute :vocab_term_identifier, :string
       attribute :alt, :string
       attribute :long_desc, :string
+      attribute :hreflang, :string
+      attribute :xml_base, :string
 
       xml do
         element "inline-media"
@@ -44,6 +46,8 @@ module Sts
                       to: :vocab_term_identifier
         map_attribute "alt", to: :alt
         map_attribute "long-desc", to: :long_desc
+        map_attribute "hreflang", to: :hreflang
+        map_attribute "xml:base", to: :xml_base
       end
     end
   end

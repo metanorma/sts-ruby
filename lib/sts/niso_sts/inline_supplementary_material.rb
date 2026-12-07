@@ -14,6 +14,10 @@ module Sts
       attribute :xlink_actuate, :string
       attribute :xlink_show, :string
       attribute :xlink_title, :string
+      attribute :hreflang, :string
+      attribute :originator, :string
+      attribute :xml_base, :string
+      attribute :xml_lang, :string
       attribute :content, :string, collection: true
       attribute :named_content, ::Sts::NisoSts::NamedContent,
                 collection: true
@@ -34,6 +38,10 @@ module Sts
         map_attribute "xlink:actuate", to: :xlink_actuate
         map_attribute "xlink:show", to: :xlink_show
         map_attribute "xlink:title", to: :xlink_title
+        map_attribute "hreflang", to: :hreflang
+        map_attribute "originator", to: :originator
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "xml:lang", to: :xml_lang
         map_content to: :content
         map_element "named-content", to: :named_content
         map_element "target", to: :target

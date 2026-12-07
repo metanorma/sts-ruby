@@ -11,6 +11,7 @@ module Sts
       attribute :label, ::Sts::NisoSts::Label
       attribute :title, ::Sts::NisoSts::Title
       attribute :type, :string
+      attribute :xml_base, :string
       attribute :array, ::Sts::NisoSts::SectionArray, collection: true
       attribute :paragraphs, ::Sts::NisoSts::Paragraph, collection: true
       attribute :list, ::Sts::NisoSts::List, collection: true
@@ -45,7 +46,7 @@ module Sts
                 collection: true
       attribute :fn, ::Sts::NisoSts::Fn, collection: true
 
-      # rubocop:disable-next Metrics/BlockLength
+      # rubocop:disable Metrics/BlockLength
       xml do
         element "sec"
         ordered
@@ -55,6 +56,7 @@ module Sts
         map_attribute "sec-type", to: :type
         map_attribute "specific-use", to: :specific_use
         map_attribute "xml:lang", to: :xml_lang
+        map_attribute "xml:base", to: :xml_base
 
         map_element "sec-meta", to: :sec_meta
         map_element "label", to: :label
@@ -87,6 +89,7 @@ module Sts
         map_element "non-normative-note", to: :non_normative_note
         map_element "non-normative-example", to: :non_normative_example
       end
+      # rubocop:enable Metrics/BlockLength
     end
   end
 end

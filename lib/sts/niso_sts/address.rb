@@ -4,6 +4,11 @@ module Sts
   module NisoSts
     class Address < Lutaml::Model::Serializable
       attribute :id, :string
+      attribute :xml_base, :string
+      attribute :content_type, :string
+      attribute :originator, :string
+      attribute :specific_use, :string
+      attribute :xml_lang, :string
       attribute :addr_line, ::Sts::NisoSts::AddrLine, collection: true
       attribute :city, ::Sts::NisoSts::City
       attribute :state, ::Sts::NisoSts::State
@@ -16,6 +21,11 @@ module Sts
       xml do
         element "address"
         map_attribute "id", to: :id
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "content-type", to: :content_type
+        map_attribute "originator", to: :originator
+        map_attribute "specific-use", to: :specific_use
+        map_attribute "xml:lang", to: :xml_lang
         ordered
 
         map_element "addr-line", to: :addr_line

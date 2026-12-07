@@ -7,6 +7,7 @@ module Sts
       attribute :id, :string
       attribute :specific_use, :string
       attribute :xml_lang, :string
+      attribute :xml_base, :string
       attribute :index_title_group, ::Sts::NisoSts::IndexTitleGroup
       attribute :p, ::Sts::NisoSts::Paragraph, collection: true
       attribute :index_entry, ::Sts::NisoSts::IndexEntry, collection: true
@@ -20,6 +21,7 @@ module Sts
         map_attribute "id", to: :id
         map_attribute "specific-use", to: :specific_use
         map_attribute "xml:lang", to: :xml_lang
+        map_attribute "xml:base", to: :xml_base
         map_element "index-title-group", to: :index_title_group
         map_element "p", to: :p
         map_element "index-entry", to: :index_entry

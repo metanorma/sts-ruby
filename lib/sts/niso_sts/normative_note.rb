@@ -9,6 +9,7 @@ module Sts
       attribute :xml_lang, :string
       attribute :specific_use, :string
       attribute :symbol, :string
+      attribute :xml_base, :string
       attribute :p, ::Sts::NisoSts::Paragraph, collection: true
       attribute :label, ::Sts::NisoSts::Label
       attribute :list, ::Sts::NisoSts::List, collection: true
@@ -25,6 +26,7 @@ module Sts
         map_attribute "xml:lang", to: :xml_lang
         map_attribute "specific-use", to: :specific_use
         map_attribute "symbol", to: :symbol
+        map_attribute "xml:base", to: :xml_base
 
         map_element "p", to: :p
         map_element "label", to: :label

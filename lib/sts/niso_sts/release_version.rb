@@ -11,6 +11,7 @@ module Sts
       attribute :vocab_identifier, :string
       attribute :vocab_term, :string
       attribute :vocab_term_identifier, :string
+      attribute :xml_base, :string
       attribute :content, :string, collection: true
       xml do
         element "release-version"
@@ -21,6 +22,7 @@ module Sts
         map_attribute "vocab-identifier", to: :vocab_identifier
         map_attribute "vocab-term", to: :vocab_term
         map_attribute "vocab-term-identifier", to: :vocab_term_identifier
+        map_attribute "xml:base", to: :xml_base
         mixed_content
 
         map_content to: :content

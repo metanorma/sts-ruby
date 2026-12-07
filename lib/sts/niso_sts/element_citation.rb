@@ -6,6 +6,13 @@ module Sts
     class ElementCitation < Lutaml::Model::Serializable
       attribute :publication_type, :string
       attribute :id, :string
+      attribute :hreflang, :string
+      attribute :use_type, :string
+      attribute :xml_base, :string
+      attribute :publication_format, :string
+      attribute :publisher_type, :string
+      attribute :specific_use, :string
+      attribute :xml_lang, :string
       attribute :publisher, ::Sts::NisoSts::Publisher
       attribute :person_group, ::Sts::NisoSts::PersonGroup, collection: true
       attribute :article_title, ::Sts::NisoSts::ArticleTitle
@@ -48,12 +55,20 @@ module Sts
       attribute :etal, ::Sts::NisoSts::Etal
       attribute :ext_link, ::Sts::NisoSts::ExtLink, collection: true
 
+      # rubocop:disable Metrics/BlockLength
       xml do
         element "element-citation"
         ordered
 
         map_attribute "publication-type", to: :publication_type
         map_attribute "id", to: :id
+        map_attribute "hreflang", to: :hreflang
+        map_attribute "use-type", to: :use_type
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "publication-format", to: :publication_format
+        map_attribute "publisher-type", to: :publisher_type
+        map_attribute "specific-use", to: :specific_use
+        map_attribute "xml:lang", to: :xml_lang
 
         map_element "publisher", to: :publisher
         map_element "person-group", to: :person_group
@@ -97,6 +112,7 @@ module Sts
         map_element "etal", to: :etal
         map_element "ext-link", to: :ext_link
       end
+      # rubocop:enable Metrics/BlockLength
     end
   end
 end

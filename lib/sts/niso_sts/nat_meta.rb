@@ -14,6 +14,8 @@ module Sts
       attribute :release_version, :string
       attribute :comm_ref, :string
       attribute :secretariat, :string
+      attribute :xml_base, :string
+      attribute :originator, :string
       attribute :ics, :string, collection: true
       attribute :std_xref, ::Sts::NisoSts::StdCrossReference, collection: true
       attribute :permissions, ::Sts::NisoSts::Permissions, collection: true
@@ -24,6 +26,8 @@ module Sts
       xml do
         element "nat-meta"
         map_attribute "id", to: :id
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "originator", to: :originator
         ordered
 
         map_element "title-wrap", to: :title_wrap

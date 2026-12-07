@@ -6,12 +6,14 @@ module Sts
       attribute :id, :string
       attribute :copyright_statement, :string
       attribute :copyright_year, :string
+      attribute :xml_base, :string
       attribute :copyright_holder, :string, collection: true
       attribute :license, ::Sts::NisoSts::License, collection: true
 
       xml do
         element "permissions"
         map_attribute "id", to: :id
+        map_attribute "xml:base", to: :xml_base
         ordered
 
         map_element "copyright-statement", to: :copyright_statement
