@@ -10,8 +10,8 @@ require "spec_helper"
 # Fragment-level ISOSTS validation lives in
 # spec/iso_sts/schema_validation_spec.rb.
 #
-# NISO STS Interchange and NISO STS 1.2 are not covered because neither schema
-# is vendored under reference-docs/.
+# NISO STS Interchange is not covered because the schema is not vendored
+# under reference-docs/.
 RSpec.describe Sts do
   shared_examples "a schema-valid document" do |fixture:, model:|
     let(:source) { File.read(fixtures_path(fixture)) }
@@ -41,6 +41,26 @@ RSpec.describe Sts do
     it_behaves_like "a schema-valid document",
                     fixture: "DIN_EN_ISO_13849-1_2008-12_en_TBX.xml",
                     model: Sts::NisoSts::Adoption
+  end
+
+  # NISO STS 1.2 (ANSI/NISO Z39.102-2022) takes every 1.0 document; the
+  # vendored copy is the official distribution patched to compile (see its
+  # PATCH-NOTE.md).
+  describe "NISO STS 1.2 extended (MathML 3)" do
+    let(:validator) { StsSchemas.niso_sts_v2022 }
+
+    it_behaves_like "a schema-valid document",
+                    fixture: "ISO_13849-1_2008-12_en_TBX.xml",
+                    model: Sts::NisoSts::Standard
+
+    it_behaves_like "a schema-valid document",
+                    fixture: "DIN_EN_ISO_13849-1_2008-12_en_TBX.xml",
+                    model: Sts::NisoSts::Adoption
+
+    it "is the 1.2 schema" do
+      expect(File.read(StsSchemas::NISO_STS_V2022_PATH))
+        .to include("NISO STS Version 1.2")
+    end
   end
 
   describe "ISOSTS v1.1" do
