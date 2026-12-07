@@ -42,7 +42,7 @@ module Sts
       attribute :named_content, ::Sts::NisoSts::NamedContent,
                 collection: true
 
-      # rubocop:disable Metrics/BlockLength
+      # rubocop:disable-next Metrics/BlockLength
       xml do
         element "p"
         mixed_content
@@ -83,7 +83,6 @@ module Sts
         map_element "target", to: :target
         map_element "named-content", to: :named_content
       end
-      # rubocop:enable Metrics/BlockLength
     end
   end
 end

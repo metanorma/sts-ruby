@@ -44,7 +44,7 @@ module Sts
       attribute :target, ::Sts::NisoSts::Target,
                 collection: true
 
-      # rubocop:disable Metrics/BlockLength
+      # rubocop:disable-next Metrics/BlockLength
       xml do
         element "term"
         mixed_content
@@ -86,7 +86,6 @@ module Sts
         map_element "break", to: :break
         map_element "target", to: :target
       end
-      # rubocop:enable Metrics/BlockLength
     end
   end
 end

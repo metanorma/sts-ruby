@@ -45,7 +45,7 @@ module Sts
       attribute :underline, ::Sts::NisoSts::Underline,
                 collection: true
 
-      # rubocop:disable Metrics/BlockLength
+      # rubocop:disable-next Metrics/BlockLength
       xml do
         element "named-content"
         mixed_content
@@ -87,7 +87,6 @@ module Sts
         map_element "strike", to: :strike
         map_element "underline", to: :underline
       end
-      # rubocop:enable Metrics/BlockLength
     end
   end
 end
