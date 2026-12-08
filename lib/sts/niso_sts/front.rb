@@ -13,6 +13,7 @@ module Sts
       attribute :ack, ::Sts::NisoSts::Ack, collection: true
       attribute :notes, ::Sts::NisoSts::Notes, collection: true
       attribute :toc, ::Sts::NisoSts::Toc, collection: true
+      attribute :toc_group, ::Sts::NisoSts::TocGroup, collection: true
 
       xml do
         element "front"
@@ -28,6 +29,7 @@ module Sts
         map_element "ack", to: :ack
         map_element "notes", to: :notes
         map_element "toc", to: :toc
+        map_element "toc-group", to: :toc_group
       end
     end
   end

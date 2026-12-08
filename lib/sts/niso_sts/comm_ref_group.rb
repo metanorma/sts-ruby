@@ -9,6 +9,7 @@ module Sts
       attribute :originator, :string
       attribute :xml_base, :string
       attribute :comm_ref, :string, collection: true
+      attribute :comm_ref_group, ::Sts::NisoSts::CommRefGroup, collection: true
 
       xml do
         element "comm-ref-group"
@@ -20,6 +21,7 @@ module Sts
         map_attribute "xml:base", to: :xml_base
 
         map_element "comm-ref", to: :comm_ref
+        map_element "comm-ref-group", to: :comm_ref_group
       end
     end
   end

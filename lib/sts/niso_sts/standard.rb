@@ -15,6 +15,8 @@ module Sts
       attribute :xml_base, :string
       attribute :specific_use, :string
       attribute :xml_lang, :string
+      attribute :processing_meta, ::Sts::NisoSts::ProcessingMeta,
+                collection: true
 
       xml do
         element "standard"
@@ -35,6 +37,7 @@ module Sts
         map_element "front", to: :front
         map_element "body", to: :body
         map_element "back", to: :back
+        map_element "processing-meta", to: :processing_meta
       end
     end
   end

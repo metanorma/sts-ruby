@@ -12,6 +12,11 @@ module Sts
       attribute :content, :string, collection: true
       attribute :bold, ::Sts::TbxIsoTml::Bold, collection: true
       attribute :italic, ::Sts::TbxIsoTml::Italic, collection: true
+      attribute :degrees, ::Sts::NisoSts::Degrees, collection: true
+      attribute :given_names, ::Sts::NisoSts::GivenNames, collection: true
+      attribute :prefix, ::Sts::NisoSts::Prefix, collection: true
+      attribute :surname, ::Sts::NisoSts::Surname, collection: true
+      attribute :suffix, ::Sts::NisoSts::Suffix, collection: true
 
       xml do
         element "string-name"
@@ -26,6 +31,11 @@ module Sts
         map_content to: :content
         map_element "bold", to: :bold
         map_element "italic", to: :italic
+        map_element "degrees", to: :degrees
+        map_element "given-names", to: :given_names
+        map_element "prefix", to: :prefix
+        map_element "surname", to: :surname
+        map_element "suffix", to: :suffix
       end
     end
   end

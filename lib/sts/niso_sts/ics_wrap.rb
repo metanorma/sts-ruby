@@ -9,6 +9,8 @@ module Sts
       attribute :vocab_identifier, :string
       attribute :xml_base, :string
       attribute :ics, ::Sts::NisoSts::Ics, collection: true
+      attribute :ics_desc, ::Sts::NisoSts::IcsDesc, collection: true
+      attribute :ics_wrap, ::Sts::NisoSts::IcsWrap, collection: true
 
       xml do
         element "ics-wrap"
@@ -20,6 +22,8 @@ module Sts
         map_attribute "xml:base", to: :xml_base
 
         map_element "ics", to: :ics
+        map_element "ics-desc", to: :ics_desc
+        map_element "ics-wrap", to: :ics_wrap
       end
     end
   end

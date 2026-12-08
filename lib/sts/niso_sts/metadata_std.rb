@@ -30,7 +30,22 @@ module Sts
       attribute :meta_note, ::Sts::NisoSts::MetaNote, collection: true
       attribute :custom_meta_group, ::Sts::NisoSts::CustomMetaGroup,
                 collection: true
+      attribute :meta_date, ::Sts::NisoSts::MetaDate, collection: true
+      attribute :wi_number, ::Sts::IsoSts::WiNumber, collection: true
+      attribute :comm_ref_group, ::Sts::NisoSts::CommRefGroup, collection: true
+      attribute :accrediting_organization,
+                ::Sts::NisoSts::AccreditingOrganization, collection: true
+      attribute :authorization, ::Sts::NisoSts::Authorization, collection: true
+      attribute :ics_wrap, ::Sts::NisoSts::IcsWrap, collection: true
+      attribute :counts, ::Sts::NisoSts::Counts, collection: true
+      attribute :is_proof, ::Sts::NisoSts::IsProof, collection: true
+      attribute :release_version_id, ::Sts::NisoSts::ReleaseVersionId,
+                collection: true
+      attribute :subj_group, ::Sts::NisoSts::SubjGroup, collection: true
+      attribute :abstract, ::Sts::NisoSts::Abstract, collection: true
+      attribute :kwd_group, ::Sts::NisoSts::KwdGroup, collection: true
 
+      # rubocop:disable-next Metrics/BlockLength
       xml do
         element "std-meta"
         ordered
@@ -64,6 +79,18 @@ module Sts
         map_element "self-uri", to: :self_uri
         map_element "meta-note", to: :meta_note
         map_element "custom-meta-group", to: :custom_meta_group
+        map_element "meta-date", to: :meta_date
+        map_element "wi-number", to: :wi_number
+        map_element "comm-ref-group", to: :comm_ref_group
+        map_element "accrediting-organization", to: :accrediting_organization
+        map_element "authorization", to: :authorization
+        map_element "ics-wrap", to: :ics_wrap
+        map_element "counts", to: :counts
+        map_element "is-proof", to: :is_proof
+        map_element "release-version-id", to: :release_version_id
+        map_element "subj-group", to: :subj_group
+        map_element "abstract", to: :abstract
+        map_element "kwd-group", to: :kwd_group
       end
     end
   end

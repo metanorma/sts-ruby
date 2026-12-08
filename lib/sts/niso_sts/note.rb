@@ -11,6 +11,15 @@ module Sts
       attribute :xml_base, :string
       attribute :p, ::Sts::NisoSts::Paragraph, collection: true
       attribute :label, ::Sts::NisoSts::Label
+      attribute :normative_note, ::Sts::NisoSts::NormativeNote, collection: true
+      attribute :non_normative_note, ::Sts::NisoSts::NonNormativeNote,
+                collection: true
+      attribute :normative_example, ::Sts::NisoSts::NormativeExample,
+                collection: true
+      attribute :non_normative_example, ::Sts::NisoSts::NonNormativeExample,
+                collection: true
+      attribute :notes_group, ::Sts::NisoSts::NotesGroup, collection: true
+      attribute :product, ::Sts::NisoSts::Product, collection: true
 
       xml do
         element "note"
@@ -25,6 +34,12 @@ module Sts
 
         map_element "p", to: :p
         map_element "label", to: :label
+        map_element "normative-note", to: :normative_note
+        map_element "non-normative-note", to: :non_normative_note
+        map_element "normative-example", to: :normative_example
+        map_element "non-normative-example", to: :non_normative_example
+        map_element "notes-group", to: :notes_group
+        map_element "product", to: :product
       end
     end
   end

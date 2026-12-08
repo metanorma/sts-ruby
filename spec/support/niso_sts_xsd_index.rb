@@ -16,6 +16,9 @@ module NisoStsXsdIndex
   )
   TBX_XSD = File.join(SCHEMA_DIR, "standard-modules", "module-tbx.xsd")
   PREFIX = /\A.*:/
+  # The particles a child element declaration may sit under.
+  XSD_PARTICLES = %w(sequence choice all group complexContent extension
+                     complexType element).freeze
 
   class << self
     # element name -> the attributes the XSD allows
@@ -29,6 +32,26 @@ module NisoStsXsdIndex
     # does not map: "element (Class)" -> [attributes]. Empty at parity.
     def model_attribute_gaps
       model_classes.filter_map { |klass| gaps_of(klass) }.to_h
+    end
+
+    # The child elements the XSD allows and a Sts::NisoSts model does not
+    # map: "element (Class)" -> [children]. Empty at parity.
+    def model_child_gaps
+      model_classes.filter_map { |klass| child_gaps_of(klass) }.to_h
+    end
+
+    # element name -> the child elements the XSD allows
+    def allowed_children
+      @allowed_children ||= elements.to_h do |element|
+        [element["name"], children_of(element)]
+      end
+    end
+
+    def children_of(element)
+      type = element.at_xpath("./xsd:complexType") ||
+        complex_types[element["type"].to_s.sub(PREFIX, "")]
+      type ||= element.at_xpath("./xsd:simpleType")
+      type ? own_and_group_children(type, []) : []
     end
 
     # The elements the schema set declares and no Sts model maps: the NISO
@@ -105,6 +128,61 @@ module NisoStsXsdIndex
     # The XSD's attributes the class does not map.
     def missing_attributes(element, mapped)
       allowed_attributes[element] - mapped
+    end
+
+    def child_gaps_of(klass)
+      element = klass.mappings[:xml].element_name.to_s
+      return unless allowed_children.key?(element)
+
+      missing = allowed_children[element] - mapped_children(klass)
+      return if missing.empty?
+
+      ["#{element} (#{klass.name.split('::').last})", missing]
+    end
+
+    def mapped_children(klass)
+      klass.mappings[:xml].elements.flat_map do |rule|
+        Array(rule.name).map(&:to_s)
+      end
+    end
+
+    def own_and_group_children(node, seen)
+      (own_children(node) + group_children(node, seen)).uniq
+    end
+
+    def own_children(node)
+      node.xpath("./xsd:element").filter_map do |element|
+        child_name(element)
+      end
+    end
+
+    def child_name(element)
+      return if element["ref"].nil? && element["name"].nil?
+      return unless XSD_PARTICLES.include?(element.parent&.name)
+
+      element["ref"] || element["name"]
+    end
+
+    def group_children(node, seen)
+      node.xpath("./xsd:group").flat_map do |group|
+        children_of_group(group, seen)
+      end
+    end
+
+    def children_of_group(group, seen)
+      name = group["ref"].to_s.sub(PREFIX, "")
+      return if seen.include?(name) || child_groups[name].nil?
+
+      seen.push(name)
+      children = own_and_group_children(child_groups[name], seen)
+      seen.pop
+      children
+    end
+
+    def child_groups
+      @child_groups ||= root.xpath("//xsd:group[@name]").to_h do |g|
+        [g["name"], g]
+      end
     end
 
     def mapped_by(klass)

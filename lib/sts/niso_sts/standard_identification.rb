@@ -14,6 +14,13 @@ module Sts
       attribute :id, :string
       attribute :sub_part_number, :string, collection: true
       attribute :std_id_group, ::Sts::NisoSts::StdIdGroup, collection: true
+      attribute :isbn, ::Sts::NisoSts::Isbn, collection: true
+      attribute :issn, ::Sts::NisoSts::Issn, collection: true
+      attribute :issn_l, ::Sts::NisoSts::IssnL, collection: true
+      attribute :suppl_type, ::Sts::NisoSts::SupplType, collection: true
+      attribute :suppl_number, ::Sts::NisoSts::SupplNumber, collection: true
+      attribute :suppl_version, ::Sts::NisoSts::SupplVersion, collection: true
+      attribute :year, ::Sts::NisoSts::Year, collection: true
 
       xml do
         element "std-ident"
@@ -32,6 +39,13 @@ module Sts
         map_element "version", to: :version,
                                value_map: { to: { empty: :empty } }
         map_element "std-id-group", to: :std_id_group
+        map_element "isbn", to: :isbn
+        map_element "issn", to: :issn
+        map_element "issn-l", to: :issn_l
+        map_element "suppl-type", to: :suppl_type
+        map_element "suppl-number", to: :suppl_number
+        map_element "suppl-version", to: :suppl_version
+        map_element "year", to: :year
       end
     end
   end

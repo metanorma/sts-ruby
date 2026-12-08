@@ -13,6 +13,15 @@ module Sts
                 collection: true
       attribute :target, ::Sts::NisoSts::Target,
                 collection: true
+      attribute :degrees, ::Sts::NisoSts::Degrees, collection: true
+      attribute :given_names, ::Sts::NisoSts::GivenNames, collection: true
+      attribute :prefix, ::Sts::NisoSts::Prefix, collection: true
+      attribute :surname, ::Sts::NisoSts::Surname, collection: true
+      attribute :suffix, ::Sts::NisoSts::Suffix, collection: true
+      attribute :fn, ::Sts::NisoSts::Fn, collection: true
+      attribute :tbx_entailed_term, ::Sts::TbxIsoTml::EntailedTerm,
+                collection: true
+      attribute :xref, ::Sts::IsoSts::Xref, collection: true
       xml do
         element "speaker"
         map_attribute "id", to: :id
@@ -25,6 +34,14 @@ module Sts
         map_content to: :content
         map_element "named-content", to: :named_content
         map_element "target", to: :target
+        map_element "degrees", to: :degrees
+        map_element "given-names", to: :given_names
+        map_element "prefix", to: :prefix
+        map_element "surname", to: :surname
+        map_element "suffix", to: :suffix
+        map_element "fn", to: :fn
+        map_element "tbx:entailedTerm", to: :tbx_entailed_term
+        map_element "xref", to: :xref
       end
     end
   end

@@ -14,6 +14,14 @@ module Sts
       attribute :string_name, ::Sts::NisoSts::StringName, collection: true
       attribute :etal, ::Sts::NisoSts::Etal
       attribute :aff, ::Sts::NisoSts::Aff, collection: true
+      attribute :anonymous, ::Sts::NisoSts::Anonymous, collection: true
+      attribute :collab_alternatives, ::Sts::NisoSts::CollabAlternatives,
+                collection: true
+      attribute :name_alternatives, ::Sts::NisoSts::NameAlternatives,
+                collection: true
+      attribute :aff_alternatives, ::Sts::NisoSts::AffAlternatives,
+                collection: true
+      attribute :role, ::Sts::NisoSts::Role, collection: true
 
       xml do
         element "person-group"
@@ -30,6 +38,11 @@ module Sts
         map_element "string-name", to: :string_name
         map_element "etal", to: :etal
         map_element "aff", to: :aff
+        map_element "anonymous", to: :anonymous
+        map_element "collab-alternatives", to: :collab_alternatives
+        map_element "name-alternatives", to: :name_alternatives
+        map_element "aff-alternatives", to: :aff_alternatives
+        map_element "role", to: :role
       end
     end
   end

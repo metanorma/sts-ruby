@@ -10,6 +10,10 @@ module Sts
       attribute :specific_use, :string
       attribute :xml_lang, :string
       attribute :fn, ::Sts::NisoSts::Fn, collection: true
+      attribute :label, ::Sts::NisoSts::Label, collection: true
+      attribute :title, ::Sts::NisoSts::Title, collection: true
+      attribute :editing_instruction, ::Sts::NisoSts::EditingInstruction,
+                collection: true
 
       xml do
         element "fn-group"
@@ -22,6 +26,9 @@ module Sts
         map_attribute "xml:lang", to: :xml_lang
 
         map_element "fn", to: :fn
+        map_element "label", to: :label
+        map_element "title", to: :title
+        map_element "editing-instruction", to: :editing_instruction
       end
     end
   end

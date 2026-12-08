@@ -8,8 +8,17 @@ module Sts
       attribute :xml_base, :string
       attribute :xml_lang, :string
       attribute :content, :string, collection: true
+      attribute :contrib_id, ::Sts::NisoSts::ContribId, collection: true
+      attribute :name, ::Sts::NisoSts::Name, collection: true
+      attribute :name_alternatives, ::Sts::NisoSts::NameAlternatives,
+                collection: true
+      attribute :string_name, ::Sts::NisoSts::StringName, collection: true
       xml do
         element "principal-investigator"
+        map_element "contrib-id", to: :contrib_id
+        map_element "name", to: :name
+        map_element "name-alternatives", to: :name_alternatives
+        map_element "string-name", to: :string_name
         map_attribute "id", to: :id
         map_attribute "specific-use", to: :specific_use
         map_attribute "xml:base", to: :xml_base

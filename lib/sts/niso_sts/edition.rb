@@ -10,8 +10,12 @@ module Sts
       attribute :specific_use, :string
       attribute :xml_lang, :string
       attribute :content, :string, collection: true
+      attribute :sub, ::Sts::NisoSts::Sub, collection: true
+      attribute :sup, ::Sts::NisoSts::Sup, collection: true
       xml do
         element "edition"
+        map_element "sub", to: :sub
+        map_element "sup", to: :sup
         map_attribute "id", to: :id
         map_attribute "designator", to: :designator
         map_attribute "xml:base", to: :xml_base

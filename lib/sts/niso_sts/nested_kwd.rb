@@ -15,6 +15,7 @@ module Sts
       attribute :kwd, ::Sts::NisoSts::Kwd
       attribute :kwd_group, ::Sts::NisoSts::KwdGroup, collection: true
       attribute :nested_kwd, ::Sts::NisoSts::NestedKwd, collection: true
+      attribute :compound_kwd, ::Sts::NisoSts::CompoundKwd, collection: true
 
       xml do
         element "nested-kwd"
@@ -32,6 +33,7 @@ module Sts
         map_element "kwd", to: :kwd
         map_element "kwd-group", to: :kwd_group
         map_element "nested-kwd", to: :nested_kwd
+        map_element "compound-kwd", to: :compound_kwd
       end
     end
   end
