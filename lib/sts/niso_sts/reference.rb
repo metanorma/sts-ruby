@@ -14,6 +14,16 @@ module Sts
       attribute :nlm_citation, ::Sts::NisoSts::NlmCitation
       attribute :citation_alternatives, ::Sts::NisoSts::CitationAlternatives
       attribute :std, ::Sts::NisoSts::ReferenceStandard, collection: true
+      attribute :editing_instruction, ::Sts::NisoSts::EditingInstruction,
+                collection: true
+      attribute :non_normative_note, ::Sts::NisoSts::NonNormativeNote,
+                collection: true
+      attribute :normative_note, ::Sts::NisoSts::NormativeNote, collection: true
+      attribute :non_normative_example, ::Sts::NisoSts::NonNormativeExample,
+                collection: true
+      attribute :normative_example, ::Sts::NisoSts::NormativeExample,
+                collection: true
+      attribute :notes_group, ::Sts::NisoSts::NotesGroup, collection: true
 
       xml do
         element "ref"
@@ -29,6 +39,12 @@ module Sts
         map_element "element-citation", to: :element_citation
         map_element "nlm-citation", to: :nlm_citation
         map_element "citation-alternatives", to: :citation_alternatives
+        map_element "editing-instruction", to: :editing_instruction
+        map_element "non-normative-note", to: :non_normative_note
+        map_element "normative-note", to: :normative_note
+        map_element "non-normative-example", to: :non_normative_example
+        map_element "normative-example", to: :normative_example
+        map_element "notes-group", to: :notes_group
       end
     end
   end

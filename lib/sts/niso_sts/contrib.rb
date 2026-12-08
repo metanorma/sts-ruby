@@ -35,7 +35,11 @@ module Sts
       attribute :fn, ::Sts::NisoSts::Fn, collection: true
       attribute :uri, ::Sts::NisoSts::Uri
       attribute :xref, ::Sts::TbxIsoTml::Xref, collection: true
+      attribute :anonymous, ::Sts::NisoSts::Anonymous, collection: true
+      attribute :string_name, ::Sts::NisoSts::StringName, collection: true
+      attribute :author_comment, ::Sts::NisoSts::AuthorComment, collection: true
 
+      # rubocop:disable-next Metrics/BlockLength
       xml do
         element "contrib"
         ordered
@@ -73,6 +77,9 @@ module Sts
         map_element "fn", to: :fn
         map_element "uri", to: :uri
         map_element "xref", to: :xref
+        map_element "anonymous", to: :anonymous
+        map_element "string-name", to: :string_name
+        map_element "author-comment", to: :author_comment
       end
     end
   end

@@ -10,8 +10,12 @@ module Sts
       attribute :xml_base, :string
       attribute :xml_lang, :string
       attribute :content, :string, collection: true
+      attribute :sub, ::Sts::NisoSts::Sub, collection: true
+      attribute :sup, ::Sts::NisoSts::Sup, collection: true
       xml do
         element "version"
+        map_element "sub", to: :sub
+        map_element "sup", to: :sup
         map_attribute "id", to: :id
         map_attribute "content-type", to: :content_type
         map_attribute "designator", to: :designator

@@ -11,8 +11,18 @@ module Sts
       attribute :xml_base, :string
       attribute :xml_lang, :string
       attribute :content, :string, collection: true
+      attribute :day, ::Sts::NisoSts::Day, collection: true
+      attribute :era, ::Sts::NisoSts::Era, collection: true
+      attribute :month, ::Sts::NisoSts::Month, collection: true
+      attribute :season, ::Sts::NisoSts::Season, collection: true
+      attribute :year, ::Sts::NisoSts::Year, collection: true
       xml do
         element "string-date"
+        map_element "day", to: :day
+        map_element "era", to: :era
+        map_element "month", to: :month
+        map_element "season", to: :season
+        map_element "year", to: :year
         map_attribute "id", to: :id
         map_attribute "calendar", to: :calendar
         map_attribute "content-type", to: :content_type

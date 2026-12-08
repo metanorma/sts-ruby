@@ -22,6 +22,9 @@ module Sts
                 ::Sts::NisoSts::PrincipalAwardRecipient, collection: true
       attribute :principal_investigator, ::Sts::NisoSts::PrincipalInvestigator,
                 collection: true
+      attribute :support_source, ::Sts::NisoSts::SupportSource, collection: true
+      attribute :award_name, ::Sts::NisoSts::AwardName, collection: true
+      attribute :award_desc, ::Sts::NisoSts::AwardDesc, collection: true
 
       xml do
         element "award-group"
@@ -45,6 +48,9 @@ module Sts
         map_element "award-id", to: :award_id
         map_element "principal-award-recipient", to: :principal_award_recipient
         map_element "principal-investigator", to: :principal_investigator
+        map_element "support-source", to: :support_source
+        map_element "award-name", to: :award_name
+        map_element "award-desc", to: :award_desc
       end
     end
   end

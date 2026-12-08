@@ -38,7 +38,9 @@ module Sts
       attribute :meta_note, ::Sts::NisoSts::MetaNote, collection: true
       attribute :custom_meta_group, ::Sts::NisoSts::CustomMetaGroup,
                 collection: true
+      attribute :ics_wrap, ::Sts::NisoSts::IcsWrap, collection: true
 
+      # rubocop:disable-next Metrics/BlockLength
       xml do
         element "std-doc-meta"
         ordered
@@ -77,6 +79,7 @@ module Sts
         map_element "kwd-group", to: :kwd_group
         map_element "meta-note", to: :meta_note
         map_element "custom-meta-group", to: :custom_meta_group
+        map_element "ics-wrap", to: :ics_wrap
       end
     end
   end

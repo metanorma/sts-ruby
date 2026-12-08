@@ -11,6 +11,7 @@ module Sts
       attribute :award_group, ::Sts::NisoSts::AwardGroup, collection: true
       attribute :funding_statement, ::Sts::NisoSts::FundingStatement,
                 collection: true
+      attribute :open_access, ::Sts::NisoSts::OpenAccess, collection: true
 
       xml do
         element "funding-group"
@@ -24,6 +25,7 @@ module Sts
         map_element "funding-source", to: :funding_source
         map_element "award-group", to: :award_group
         map_element "funding-statement", to: :funding_statement
+        map_element "open-access", to: :open_access
       end
     end
   end

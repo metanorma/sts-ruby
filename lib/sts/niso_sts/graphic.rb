@@ -35,7 +35,19 @@ module Sts
       attribute :alt_text, ::Sts::NisoSts::AltText, collection: true
       attribute :long_desc, ::Sts::NisoSts::LongDesc, collection: true
       attribute :sts_object_id, ::Sts::NisoSts::ObjectId, collection: true
+      attribute :abstract, ::Sts::NisoSts::Abstract, collection: true
+      attribute :email, ::Sts::NisoSts::Email, collection: true
+      attribute :ext_link, ::Sts::NisoSts::ExtLink, collection: true
+      attribute :uri, ::Sts::NisoSts::Uri, collection: true
+      attribute :caption, ::Sts::NisoSts::Caption, collection: true
+      attribute :legend, ::Sts::NisoSts::Legend, collection: true
+      attribute :attrib, ::Sts::NisoSts::Attrib, collection: true
+      attribute :permissions, ::Sts::NisoSts::Permissions, collection: true
+      attribute :label, ::Sts::NisoSts::Label, collection: true
+      attribute :kwd_group, ::Sts::NisoSts::KwdGroup, collection: true
+      attribute :subj_group, ::Sts::NisoSts::SubjGroup, collection: true
 
+      # rubocop:disable-next Metrics/BlockLength
       xml do
         element "graphic"
 
@@ -63,6 +75,17 @@ module Sts
         map_element "alt-text", to: :alt_text
         map_element "long-desc", to: :long_desc
         map_element "object-id", to: :sts_object_id
+        map_element "abstract", to: :abstract
+        map_element "email", to: :email
+        map_element "ext-link", to: :ext_link
+        map_element "uri", to: :uri
+        map_element "caption", to: :caption
+        map_element "legend", to: :legend
+        map_element "attrib", to: :attrib
+        map_element "permissions", to: :permissions
+        map_element "label", to: :label
+        map_element "kwd-group", to: :kwd_group
+        map_element "subj-group", to: :subj_group
       end
     end
   end

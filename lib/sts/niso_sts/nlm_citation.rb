@@ -60,6 +60,14 @@ module Sts
       attribute :collab, ::Sts::NisoSts::Collab, collection: true
       attribute :etal, ::Sts::NisoSts::Etal
       attribute :ext_link, ::Sts::NisoSts::ExtLink, collection: true
+      attribute :year, ::Sts::NisoSts::Year, collection: true
+      attribute :month, ::Sts::NisoSts::Month, collection: true
+      attribute :day, ::Sts::NisoSts::Day, collection: true
+      attribute :season, ::Sts::NisoSts::Season, collection: true
+      attribute :supplement, ::Sts::NisoSts::Supplement, collection: true
+      attribute :publisher_loc, ::Sts::NisoSts::PublisherLoc, collection: true
+      attribute :publisher_name, ::Sts::NisoSts::PublisherName, collection: true
+      attribute :page_count, ::Sts::NisoSts::PageCount, collection: true
 
       # rubocop:disable-next Metrics/BlockLength
       xml do
@@ -123,6 +131,14 @@ module Sts
         map_element "collab", to: :collab
         map_element "etal", to: :etal
         map_element "ext-link", to: :ext_link
+        map_element "year", to: :year
+        map_element "month", to: :month
+        map_element "day", to: :day
+        map_element "season", to: :season
+        map_element "supplement", to: :supplement
+        map_element "publisher-loc", to: :publisher_loc
+        map_element "publisher-name", to: :publisher_name
+        map_element "page-count", to: :page_count
       end
     end
   end

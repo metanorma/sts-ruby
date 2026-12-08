@@ -27,7 +27,18 @@ module Sts
       attribute :fn, ::Sts::NisoSts::Fn, collection: true
       attribute :target, ::Sts::NisoSts::Target, collection: true
       attribute :xref, ::Sts::TbxIsoTml::Xref, collection: true
+      attribute :fixed_case, ::Sts::NisoSts::FixedCase, collection: true
+      attribute :monospace, ::Sts::NisoSts::Monospace, collection: true
+      attribute :num, ::Sts::IsoSts::Num, collection: true
+      attribute :overline, ::Sts::NisoSts::Overline, collection: true
+      attribute :roman, ::Sts::NisoSts::Roman, collection: true
+      attribute :sans_serif, ::Sts::NisoSts::SansSerif, collection: true
+      attribute :sc, ::Sts::NisoSts::Sc, collection: true
+      attribute :strike, ::Sts::NisoSts::Strike, collection: true
+      attribute :underline, ::Sts::NisoSts::Underline, collection: true
+      attribute :ruby, ::Sts::NisoSts::Ruby, collection: true
 
+      # rubocop:disable-next Metrics/BlockLength
       xml do
         element "role"
         mixed_content
@@ -57,6 +68,16 @@ module Sts
         map_element "fn", to: :fn
         map_element "target", to: :target
         map_element "xref", to: :xref
+        map_element "fixed-case", to: :fixed_case
+        map_element "monospace", to: :monospace
+        map_element "num", to: :num
+        map_element "overline", to: :overline
+        map_element "roman", to: :roman
+        map_element "sans-serif", to: :sans_serif
+        map_element "sc", to: :sc
+        map_element "strike", to: :strike
+        map_element "underline", to: :underline
+        map_element "ruby", to: :ruby
       end
     end
   end

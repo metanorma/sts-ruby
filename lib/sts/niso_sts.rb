@@ -138,7 +138,7 @@ module Sts
     autoload :IndexGroup, "#{__dir__}/niso_sts/index_group"
     autoload :IndexTitleGroup, "#{__dir__}/niso_sts/index_title_group"
     autoload :InlineFormula, "#{__dir__}/niso_sts/inline_formula"
-    autoload :InlineCode, "#{__dir__}/niso_sts/code"
+    autoload :InlineCode, "#{__dir__}/niso_sts/inline_code"
     autoload :InlineGraphic, "#{__dir__}/niso_sts/inline_graphic"
     autoload :InlineMedia, "#{__dir__}/niso_sts/inline_media"
     autoload :InlineSupplementaryMaterial,

@@ -21,6 +21,8 @@ module Sts
       attribute :compound_kwd, ::Sts::NisoSts::CompoundKwd, collection: true
       attribute :unstructured_kwd_group, ::Sts::NisoSts::UnstructuredKwdGroup,
                 collection: true
+      attribute :editing_instruction, ::Sts::NisoSts::EditingInstruction,
+                collection: true
 
       xml do
         element "kwd-group"
@@ -44,6 +46,7 @@ module Sts
         map_element "nested-kwd", to: :nested_kwd
         map_element "compound-kwd", to: :compound_kwd
         map_element "unstructured-kwd-group", to: :unstructured_kwd_group
+        map_element "editing-instruction", to: :editing_instruction
       end
     end
   end

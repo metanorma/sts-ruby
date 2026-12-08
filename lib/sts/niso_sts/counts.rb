@@ -11,6 +11,7 @@ module Sts
       attribute :ref_count, ::Sts::NisoSts::RefCount
       attribute :page_count, ::Sts::NisoSts::PageCount
       attribute :word_count, ::Sts::NisoSts::WordCount
+      attribute :count, ::Sts::NisoSts::Count, collection: true
 
       xml do
         element "counts"
@@ -24,6 +25,7 @@ module Sts
         map_element "ref-count", to: :ref_count
         map_element "page-count", to: :page_count
         map_element "word-count", to: :word_count
+        map_element "count", to: :count
       end
     end
   end

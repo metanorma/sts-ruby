@@ -13,6 +13,9 @@ module Sts
       attribute :label, ::Sts::NisoSts::Label
       attribute :verse_line, ::Sts::NisoSts::VerseLine, collection: true
       attribute :attrib, ::Sts::NisoSts::Attrib
+      attribute :subtitle, ::Sts::NisoSts::Subtitle, collection: true
+      attribute :verse_group, ::Sts::NisoSts::VerseGroup, collection: true
+      attribute :permissions, ::Sts::NisoSts::Permissions, collection: true
 
       xml do
         element "verse-group"
@@ -29,6 +32,9 @@ module Sts
         map_element "label", to: :label
         map_element "verse-line", to: :verse_line
         map_element "attrib", to: :attrib
+        map_element "subtitle", to: :subtitle
+        map_element "verse-group", to: :verse_group
+        map_element "permissions", to: :permissions
       end
     end
   end

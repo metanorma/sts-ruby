@@ -13,6 +13,10 @@ module Sts
       attribute :index_entry, ::Sts::NisoSts::IndexEntry, collection: true
       attribute :see_entry, ::Sts::NisoSts::SeeEntry, collection: true
       attribute :see_also_entry, ::Sts::NisoSts::SeeAlsoEntry, collection: true
+      attribute :ext_link, ::Sts::NisoSts::ExtLink, collection: true
+      attribute :nav_pointer, ::Sts::NisoSts::NavPointer, collection: true
+      attribute :nav_pointer_group, ::Sts::NisoSts::NavPointerGroup,
+                collection: true
 
       xml do
         element "index-entry"
@@ -28,6 +32,9 @@ module Sts
         map_element "index-entry", to: :index_entry
         map_element "see-entry", to: :see_entry
         map_element "see-also-entry", to: :see_also_entry
+        map_element "ext-link", to: :ext_link
+        map_element "nav-pointer", to: :nav_pointer
+        map_element "nav-pointer-group", to: :nav_pointer_group
       end
     end
   end

@@ -21,9 +21,13 @@ module Sts
       attribute :baseline_shift, :string
       attribute :xlink_href, :string
       attribute :xlink_type, :string
+      attribute :alt_text, ::Sts::NisoSts::AltText, collection: true
+      attribute :long_desc, ::Sts::NisoSts::LongDesc, collection: true
 
       xml do
         element "inline-graphic"
+        map_element "alt-text", to: :alt_text
+        map_element "long-desc", to: :long_desc
 
         map_attribute "href", to: :href
         map_attribute "content-type", to: :content_type

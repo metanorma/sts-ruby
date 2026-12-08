@@ -10,6 +10,9 @@ module Sts
       attribute :content, :string, collection: true
       attribute :bold, ::Sts::TbxIsoTml::Bold, collection: true
       attribute :italic, ::Sts::TbxIsoTml::Italic, collection: true
+      attribute :institution, ::Sts::NisoSts::Institution, collection: true
+      attribute :institution_wrap, ::Sts::NisoSts::InstitutionWrap,
+                collection: true
 
       xml do
         element "publisher-name"
@@ -22,6 +25,8 @@ module Sts
         map_content to: :content
         map_element "bold", to: :bold
         map_element "italic", to: :italic
+        map_element "institution", to: :institution
+        map_element "institution-wrap", to: :institution_wrap
       end
     end
   end

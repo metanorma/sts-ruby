@@ -27,7 +27,23 @@ module Sts
                 collection: true
       attribute :target, ::Sts::NisoSts::Target,
                 collection: true
+      attribute :fixed_case, ::Sts::NisoSts::FixedCase, collection: true
+      attribute :monospace, ::Sts::NisoSts::Monospace, collection: true
+      attribute :num, ::Sts::IsoSts::Num, collection: true
+      attribute :overline, ::Sts::NisoSts::Overline, collection: true
+      attribute :roman, ::Sts::NisoSts::Roman, collection: true
+      attribute :sans_serif, ::Sts::NisoSts::SansSerif, collection: true
+      attribute :sc, ::Sts::NisoSts::Sc, collection: true
+      attribute :strike, ::Sts::NisoSts::Strike, collection: true
+      attribute :underline, ::Sts::NisoSts::Underline, collection: true
+      attribute :ruby, ::Sts::NisoSts::Ruby, collection: true
+      attribute :inline_graphic, ::Sts::NisoSts::InlineGraphic, collection: true
+      attribute :private_char, ::Sts::NisoSts::PrivateChar, collection: true
+      attribute :inline_code, ::Sts::NisoSts::InlineCode, collection: true
+      attribute :inline_media, ::Sts::NisoSts::InlineMedia, collection: true
+      attribute :styled_content, ::Sts::NisoSts::StyledContent, collection: true
 
+      # rubocop:disable-next Metrics/BlockLength
       xml do
         element "ext-link"
         mixed_content
@@ -56,6 +72,21 @@ module Sts
         map_element "inline-formula", to: :inline_formula
         map_element "named-content", to: :named_content
         map_element "target", to: :target
+        map_element "fixed-case", to: :fixed_case
+        map_element "monospace", to: :monospace
+        map_element "num", to: :num
+        map_element "overline", to: :overline
+        map_element "roman", to: :roman
+        map_element "sans-serif", to: :sans_serif
+        map_element "sc", to: :sc
+        map_element "strike", to: :strike
+        map_element "underline", to: :underline
+        map_element "ruby", to: :ruby
+        map_element "inline-graphic", to: :inline_graphic
+        map_element "private-char", to: :private_char
+        map_element "inline-code", to: :inline_code
+        map_element "inline-media", to: :inline_media
+        map_element "styled-content", to: :styled_content
       end
     end
   end
