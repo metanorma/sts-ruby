@@ -15,6 +15,7 @@ module Sts
                 collection: true
       attribute :label, ::Sts::NisoSts::Label
       attribute :title, :string
+      attribute :xml_base, :string
       attribute :term_head, ::Sts::NisoSts::TermHead
       attribute :def_head, ::Sts::NisoSts::DefHead
       attribute :def_item, ::Sts::NisoSts::DefItem, collection: true
@@ -32,6 +33,7 @@ module Sts
         map_attribute "prefix-word", to: :prefix_word
         map_attribute "specific-use", to: :specific_use
         map_attribute "xml:lang", to: :xml_lang
+        map_attribute "xml:base", to: :xml_base
 
         map_element "editing-instruction", to: :editing_instruction
         map_element "label", to: :label

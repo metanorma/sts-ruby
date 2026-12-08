@@ -16,9 +16,18 @@ module Sts
       attribute :xlink_title, :string
       attribute :xlink_show, :string
       attribute :xlink_actuate, :string
+      attribute :hreflang, :string
+      attribute :xml_base, :string
+      attribute :baseline_shift, :string
+      attribute :xlink_href, :string
+      attribute :xlink_type, :string
+      attribute :alt_text, ::Sts::NisoSts::AltText, collection: true
+      attribute :long_desc, ::Sts::NisoSts::LongDesc, collection: true
 
       xml do
         element "inline-graphic"
+        map_element "alt-text", to: :alt_text
+        map_element "long-desc", to: :long_desc
 
         map_attribute "href", to: :href
         map_attribute "content-type", to: :content_type
@@ -33,6 +42,11 @@ module Sts
         map_attribute "xlink:title", to: :xlink_title
         map_attribute "xlink:show", to: :xlink_show
         map_attribute "xlink:actuate", to: :xlink_actuate
+        map_attribute "hreflang", to: :hreflang
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "baseline-shift", to: :baseline_shift
+        map_attribute "xlink:href", to: :xlink_href
+        map_attribute "xlink:type", to: :xlink_type
       end
     end
   end

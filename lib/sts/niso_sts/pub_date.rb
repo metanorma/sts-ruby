@@ -13,6 +13,11 @@ module Sts
       attribute :date_type, :string
       attribute :iso_8601_date, :string
       attribute :publication_format, :string
+      attribute :assigning_authority, :string
+      attribute :calendar, :string
+      attribute :xml_base, :string
+      attribute :xml_lang, :string
+      attribute :pub_type, :string
 
       xml do
         element "pub-date"
@@ -22,6 +27,11 @@ module Sts
         map_content to: :content
         map_attribute "iso-8601-date", to: :iso_8601_date
         map_attribute "publication-format", to: :publication_format
+        map_attribute "assigning-authority", to: :assigning_authority
+        map_attribute "calendar", to: :calendar
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "xml:lang", to: :xml_lang
+        map_attribute "pub-type", to: :pub_type
         map_element "day", to: :day
         map_element "month", to: :month
         map_element "year", to: :year

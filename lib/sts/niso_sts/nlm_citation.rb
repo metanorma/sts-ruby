@@ -6,6 +6,19 @@ module Sts
     class NlmCitation < Lutaml::Model::Serializable
       attribute :citation_type, :string
       attribute :id, :string
+      attribute :hreflang, :string
+      attribute :publication_format, :string
+      attribute :publication_type, :string
+      attribute :publisher_type, :string
+      attribute :specific_use, :string
+      attribute :xml_base, :string
+      attribute :xml_lang, :string
+      attribute :xlink_actuate, :string
+      attribute :xlink_href, :string
+      attribute :xlink_role, :string
+      attribute :xlink_show, :string
+      attribute :xlink_title, :string
+      attribute :xlink_type, :string
       attribute :publisher, ::Sts::NisoSts::Publisher
       attribute :person_group, ::Sts::NisoSts::PersonGroup, collection: true
       attribute :article_title, ::Sts::NisoSts::ArticleTitle
@@ -47,13 +60,35 @@ module Sts
       attribute :collab, ::Sts::NisoSts::Collab, collection: true
       attribute :etal, ::Sts::NisoSts::Etal
       attribute :ext_link, ::Sts::NisoSts::ExtLink, collection: true
+      attribute :year, ::Sts::NisoSts::Year, collection: true
+      attribute :month, ::Sts::NisoSts::Month, collection: true
+      attribute :day, ::Sts::NisoSts::Day, collection: true
+      attribute :season, ::Sts::NisoSts::Season, collection: true
+      attribute :supplement, ::Sts::NisoSts::Supplement, collection: true
+      attribute :publisher_loc, ::Sts::NisoSts::PublisherLoc, collection: true
+      attribute :publisher_name, ::Sts::NisoSts::PublisherName, collection: true
+      attribute :page_count, ::Sts::NisoSts::PageCount, collection: true
 
+      # rubocop:disable-next Metrics/BlockLength
       xml do
         element "nlm-citation"
         ordered
 
         map_attribute "citation-type", to: :citation_type
         map_attribute "id", to: :id
+        map_attribute "hreflang", to: :hreflang
+        map_attribute "publication-format", to: :publication_format
+        map_attribute "publication-type", to: :publication_type
+        map_attribute "publisher-type", to: :publisher_type
+        map_attribute "specific-use", to: :specific_use
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "xml:lang", to: :xml_lang
+        map_attribute "xlink:actuate", to: :xlink_actuate
+        map_attribute "xlink:href", to: :xlink_href
+        map_attribute "xlink:role", to: :xlink_role
+        map_attribute "xlink:show", to: :xlink_show
+        map_attribute "xlink:title", to: :xlink_title
+        map_attribute "xlink:type", to: :xlink_type
 
         map_element "publisher", to: :publisher
         map_element "person-group", to: :person_group
@@ -96,6 +131,14 @@ module Sts
         map_element "collab", to: :collab
         map_element "etal", to: :etal
         map_element "ext-link", to: :ext_link
+        map_element "year", to: :year
+        map_element "month", to: :month
+        map_element "day", to: :day
+        map_element "season", to: :season
+        map_element "supplement", to: :supplement
+        map_element "publisher-loc", to: :publisher_loc
+        map_element "publisher-name", to: :publisher_name
+        map_element "page-count", to: :page_count
       end
     end
   end

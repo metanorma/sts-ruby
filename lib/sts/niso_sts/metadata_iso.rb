@@ -16,13 +16,28 @@ module Sts
       attribute :pub_date, :string
       attribute :release_date, :string, collection: true
       attribute :secretariat, :string
+      attribute :xml_base, :string
+      attribute :id, :string
       attribute :std_ident, ::Sts::NisoSts::StandardIdentification
       attribute :std_ref, ::Sts::NisoSts::StandardRef, collection: true
       attribute :std_xref, ::Sts::NisoSts::StdCrossReference, collection: true
       attribute :title_wrap, ::Sts::NisoSts::TitleWrap, collection: true
+      attribute :std_org, ::Sts::NisoSts::StdOrg, collection: true
+      attribute :std_org_group, ::Sts::NisoSts::StdOrgGroup, collection: true
+      attribute :comm_ref_group, ::Sts::NisoSts::CommRefGroup, collection: true
+      attribute :ics_wrap, ::Sts::NisoSts::IcsWrap, collection: true
+      attribute :counts, ::Sts::NisoSts::Counts, collection: true
+      attribute :is_proof, ::Sts::NisoSts::IsProof, collection: true
+      attribute :self_uri, ::Sts::NisoSts::SelfUri, collection: true
+      attribute :meta_note, ::Sts::NisoSts::MetaNote, collection: true
+      attribute :subj_group, ::Sts::NisoSts::SubjGroup, collection: true
+      attribute :abstract, ::Sts::NisoSts::Abstract, collection: true
+      attribute :kwd_group, ::Sts::NisoSts::KwdGroup, collection: true
 
       xml do
         element "iso-meta"
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "id", to: :id
         ordered
 
         map_element "comm-ref", to: :comm_ref,
@@ -43,6 +58,17 @@ module Sts
         map_element "std-ref", to: :std_ref
         map_element "std-xref", to: :std_xref
         map_element "title-wrap", to: :title_wrap
+        map_element "std-org", to: :std_org
+        map_element "std-org-group", to: :std_org_group
+        map_element "comm-ref-group", to: :comm_ref_group
+        map_element "ics-wrap", to: :ics_wrap
+        map_element "counts", to: :counts
+        map_element "is-proof", to: :is_proof
+        map_element "self-uri", to: :self_uri
+        map_element "meta-note", to: :meta_note
+        map_element "subj-group", to: :subj_group
+        map_element "abstract", to: :abstract
+        map_element "kwd-group", to: :kwd_group
       end
     end
   end

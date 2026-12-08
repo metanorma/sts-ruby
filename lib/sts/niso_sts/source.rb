@@ -7,6 +7,7 @@ module Sts
       attribute :id, :string
       attribute :specific_use, :string
       attribute :xml_lang, :string
+      attribute :xml_base, :string
       attribute :content, :string, collection: true
       attribute :bold, ::Sts::TbxIsoTml::Bold, collection: true
       attribute :italic, ::Sts::TbxIsoTml::Italic, collection: true
@@ -20,7 +21,30 @@ module Sts
       attribute :fn, ::Sts::NisoSts::Fn, collection: true
       attribute :target, ::Sts::NisoSts::Target, collection: true
       attribute :xref, ::Sts::TbxIsoTml::Xref, collection: true
+      attribute :abbrev, ::Sts::IsoSts::Abbrev, collection: true
+      attribute :email, ::Sts::NisoSts::Email, collection: true
+      attribute :uri, ::Sts::NisoSts::Uri, collection: true
+      attribute :fixed_case, ::Sts::NisoSts::FixedCase, collection: true
+      attribute :monospace, ::Sts::NisoSts::Monospace, collection: true
+      attribute :num, ::Sts::IsoSts::Num, collection: true
+      attribute :overline, ::Sts::NisoSts::Overline, collection: true
+      attribute :roman, ::Sts::NisoSts::Roman, collection: true
+      attribute :sans_serif, ::Sts::NisoSts::SansSerif, collection: true
+      attribute :sc, ::Sts::NisoSts::Sc, collection: true
+      attribute :strike, ::Sts::NisoSts::Strike, collection: true
+      attribute :underline, ::Sts::NisoSts::Underline, collection: true
+      attribute :ruby, ::Sts::NisoSts::Ruby, collection: true
+      attribute :alternatives, ::Sts::NisoSts::Alternatives, collection: true
+      attribute :inline_code, ::Sts::NisoSts::InlineCode, collection: true
+      attribute :inline_media, ::Sts::NisoSts::InlineMedia, collection: true
+      attribute :chem_struct, ::Sts::NisoSts::ChemStruct, collection: true
+      attribute :inline_formula, ::Sts::NisoSts::InlineFormula, collection: true
+      attribute :tex_math, ::Sts::NisoSts::TexMath, collection: true
+      attribute :mml_math, ::Mml::V3::Math, collection: true
+      attribute :tbx_entailed_term, ::Sts::TbxIsoTml::EntailedTerm,
+                collection: true
 
+      # rubocop:disable-next Metrics/BlockLength
       xml do
         element "source"
         mixed_content
@@ -29,6 +53,7 @@ module Sts
         map_attribute "id", to: :id
         map_attribute "specific-use", to: :specific_use
         map_attribute "xml:lang", to: :xml_lang
+        map_attribute "xml:base", to: :xml_base
 
         map_content to: :content
         map_element "bold", to: :bold
@@ -43,6 +68,27 @@ module Sts
         map_element "fn", to: :fn
         map_element "target", to: :target
         map_element "xref", to: :xref
+        map_element "abbrev", to: :abbrev
+        map_element "email", to: :email
+        map_element "uri", to: :uri
+        map_element "fixed-case", to: :fixed_case
+        map_element "monospace", to: :monospace
+        map_element "num", to: :num
+        map_element "overline", to: :overline
+        map_element "roman", to: :roman
+        map_element "sans-serif", to: :sans_serif
+        map_element "sc", to: :sc
+        map_element "strike", to: :strike
+        map_element "underline", to: :underline
+        map_element "ruby", to: :ruby
+        map_element "alternatives", to: :alternatives
+        map_element "inline-code", to: :inline_code
+        map_element "inline-media", to: :inline_media
+        map_element "chem-struct", to: :chem_struct
+        map_element "inline-formula", to: :inline_formula
+        map_element "tex-math", to: :tex_math
+        map_element "mml:math", to: :mml_math
+        map_element "tbx:entailedTerm", to: :tbx_entailed_term
       end
     end
   end

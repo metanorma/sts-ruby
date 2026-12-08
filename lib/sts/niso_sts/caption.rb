@@ -30,6 +30,9 @@ module Sts
       attribute :id, :string
       attribute :specific_use, :string
       attribute :xml_lang, :string
+      attribute :xml_base, :string
+      attribute :content_type, :string
+      attribute :style, :string
       attribute :title, ::Sts::NisoSts::Title
       attribute :paragraphs, ::Sts::NisoSts::Paragraph, collection: true
       attribute :non_normative_note, ::Sts::NisoSts::NonNormativeNote,
@@ -37,6 +40,14 @@ module Sts
       attribute :label, ::Sts::NisoSts::Label
       attribute :list, ::Sts::NisoSts::List, collection: true
       attribute :def_list, ::Sts::NisoSts::DefList, collection: true
+      attribute :editing_instruction, ::Sts::NisoSts::EditingInstruction,
+                collection: true
+      attribute :normative_note, ::Sts::NisoSts::NormativeNote, collection: true
+      attribute :normative_example, ::Sts::NisoSts::NormativeExample,
+                collection: true
+      attribute :non_normative_example, ::Sts::NisoSts::NonNormativeExample,
+                collection: true
+      attribute :notes_group, ::Sts::NisoSts::NotesGroup, collection: true
 
       xml do
         element "caption"
@@ -45,12 +56,20 @@ module Sts
         map_attribute "id", to: :id
         map_attribute "specific-use", to: :specific_use
         map_attribute "xml:lang", to: :xml_lang
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "content-type", to: :content_type
+        map_attribute "style", to: :style
         map_element "p", to: :paragraphs
         map_element "non-normative-note", to: :non_normative_note
         map_element "title", to: :title
         map_element "label", to: :label
         map_element "list", to: :list
         map_element "def-list", to: :def_list
+        map_element "editing-instruction", to: :editing_instruction
+        map_element "normative-note", to: :normative_note
+        map_element "normative-example", to: :normative_example
+        map_element "non-normative-example", to: :non_normative_example
+        map_element "notes-group", to: :notes_group
       end
     end
   end

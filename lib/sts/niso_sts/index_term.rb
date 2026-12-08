@@ -8,6 +8,11 @@ module Sts
       attribute :index_type, :string
       attribute :specific_use, :string
       attribute :xml_lang, :string
+      attribute :vocab, :string
+      attribute :vocab_identifier, :string
+      attribute :vocab_term, :string
+      attribute :vocab_term_identifier, :string
+      attribute :xml_base, :string
       attribute :term, ::Sts::NisoSts::Term
       attribute :index_term, ::Sts::NisoSts::IndexTerm, collection: true
       attribute :see, ::Sts::NisoSts::See, collection: true
@@ -22,6 +27,11 @@ module Sts
         map_attribute "index-type", to: :index_type
         map_attribute "specific-use", to: :specific_use
         map_attribute "xml:lang", to: :xml_lang
+        map_attribute "vocab", to: :vocab
+        map_attribute "vocab-identifier", to: :vocab_identifier
+        map_attribute "vocab-term", to: :vocab_term
+        map_attribute "vocab-term-identifier", to: :vocab_term_identifier
+        map_attribute "xml:base", to: :xml_base
 
         map_element "term", to: :term
         map_element "index-term", to: :index_term

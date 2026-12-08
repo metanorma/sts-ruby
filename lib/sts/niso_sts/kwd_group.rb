@@ -11,12 +11,17 @@ module Sts
       attribute :vocab_identifier, :string
       attribute :vocab_term, :string
       attribute :vocab_term_identifier, :string
+      attribute :assigning_authority, :string
+      attribute :originator, :string
+      attribute :xml_base, :string
       attribute :label, ::Sts::NisoSts::Label
       attribute :title, ::Sts::NisoSts::Title
       attribute :kwd, ::Sts::NisoSts::Kwd, collection: true
       attribute :nested_kwd, ::Sts::NisoSts::NestedKwd, collection: true
       attribute :compound_kwd, ::Sts::NisoSts::CompoundKwd, collection: true
       attribute :unstructured_kwd_group, ::Sts::NisoSts::UnstructuredKwdGroup,
+                collection: true
+      attribute :editing_instruction, ::Sts::NisoSts::EditingInstruction,
                 collection: true
 
       xml do
@@ -31,6 +36,9 @@ module Sts
         map_attribute "vocab-identifier", to: :vocab_identifier
         map_attribute "vocab-term", to: :vocab_term
         map_attribute "vocab-term-identifier", to: :vocab_term_identifier
+        map_attribute "assigning-authority", to: :assigning_authority
+        map_attribute "originator", to: :originator
+        map_attribute "xml:base", to: :xml_base
 
         map_element "label", to: :label
         map_element "title", to: :title
@@ -38,6 +46,7 @@ module Sts
         map_element "nested-kwd", to: :nested_kwd
         map_element "compound-kwd", to: :compound_kwd
         map_element "unstructured-kwd-group", to: :unstructured_kwd_group
+        map_element "editing-instruction", to: :editing_instruction
       end
     end
   end

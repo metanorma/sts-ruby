@@ -8,9 +8,15 @@ module Sts
       attribute :language, :string
       attribute :release_version, :string
       attribute :urn, :string
+      attribute :xml_base, :string
+      attribute :xml_lang, :string
+      attribute :id, :string
 
       xml do
         element "doc-ident"
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "xml:lang", to: :xml_lang
+        map_attribute "id", to: :id
         ordered
 
         map_element "sdo", to: :sdo

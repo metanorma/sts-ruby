@@ -14,16 +14,33 @@ module Sts
       attribute :release_version, :string
       attribute :comm_ref, :string
       attribute :secretariat, :string
+      attribute :xml_base, :string
+      attribute :originator, :string
       attribute :ics, :string, collection: true
       attribute :std_xref, ::Sts::NisoSts::StdCrossReference, collection: true
       attribute :permissions, ::Sts::NisoSts::Permissions, collection: true
       attribute :meta_note, ::Sts::NisoSts::MetaNote, collection: true
       attribute :custom_meta_group, ::Sts::NisoSts::CustomMetaGroup,
                 collection: true
+      attribute :std_org, ::Sts::NisoSts::StdOrg, collection: true
+      attribute :std_org_group, ::Sts::NisoSts::StdOrgGroup, collection: true
+      attribute :content_language, ::Sts::NisoSts::ContentLanguage,
+                collection: true
+      attribute :meta_date, ::Sts::NisoSts::MetaDate, collection: true
+      attribute :comm_ref_group, ::Sts::NisoSts::CommRefGroup, collection: true
+      attribute :ics_wrap, ::Sts::NisoSts::IcsWrap, collection: true
+      attribute :page_count, ::Sts::NisoSts::PageCount, collection: true
+      attribute :counts, ::Sts::NisoSts::Counts, collection: true
+      attribute :self_uri, ::Sts::NisoSts::SelfUri, collection: true
+      attribute :subj_group, ::Sts::NisoSts::SubjGroup, collection: true
+      attribute :abstract, ::Sts::NisoSts::Abstract, collection: true
+      attribute :kwd_group, ::Sts::NisoSts::KwdGroup, collection: true
 
       xml do
         element "nat-meta"
         map_attribute "id", to: :id
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "originator", to: :originator
         ordered
 
         map_element "title-wrap", to: :title_wrap
@@ -43,6 +60,18 @@ module Sts
         map_element "permissions", to: :permissions
         map_element "meta-note", to: :meta_note
         map_element "custom-meta-group", to: :custom_meta_group
+        map_element "std-org", to: :std_org
+        map_element "std-org-group", to: :std_org_group
+        map_element "content-language", to: :content_language
+        map_element "meta-date", to: :meta_date
+        map_element "comm-ref-group", to: :comm_ref_group
+        map_element "ics-wrap", to: :ics_wrap
+        map_element "page-count", to: :page_count
+        map_element "counts", to: :counts
+        map_element "self-uri", to: :self_uri
+        map_element "subj-group", to: :subj_group
+        map_element "abstract", to: :abstract
+        map_element "kwd-group", to: :kwd_group
       end
     end
   end

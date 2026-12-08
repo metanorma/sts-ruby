@@ -6,6 +6,7 @@ module Sts
       attribute :id, :string
       attribute :specific_use, :string
       attribute :xml_lang, :string
+      attribute :xml_base, :string
       attribute :term, ::Sts::NisoSts::Term
       attribute :definition, ::Sts::NisoSts::Def
       attribute :xref, ::Sts::TbxIsoTml::Xref, collection: true
@@ -20,6 +21,7 @@ module Sts
         map_attribute "id", to: :id
         map_attribute "specific-use", to: :specific_use
         map_attribute "xml:lang", to: :xml_lang
+        map_attribute "xml:base", to: :xml_base
         map_element "term", to: :term, render_nil: true
         map_element "def", to: :definition
         map_element "xref", to: :xref

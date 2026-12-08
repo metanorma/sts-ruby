@@ -9,6 +9,7 @@ module Sts
       attribute :abstract, ::Sts::NisoSts::Abstract, collection: true
       attribute :kwd_group, ::Sts::NisoSts::KwdGroup, collection: true
       attribute :permissions, ::Sts::NisoSts::Permissions
+      attribute :subj_group, ::Sts::NisoSts::SubjGroup, collection: true
 
       xml do
         element "sec-meta"
@@ -20,6 +21,7 @@ module Sts
         map_element "abstract", to: :abstract
         map_element "kwd-group", to: :kwd_group
         map_element "permissions", to: :permissions
+        map_element "subj-group", to: :subj_group
       end
     end
   end

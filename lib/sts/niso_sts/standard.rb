@@ -12,6 +12,11 @@ module Sts
       attribute :mml, :string
       attribute :tbx, :string
       attribute :xlink, :string
+      attribute :xml_base, :string
+      attribute :specific_use, :string
+      attribute :xml_lang, :string
+      attribute :processing_meta, ::Sts::NisoSts::ProcessingMeta,
+                collection: true
 
       xml do
         element "standard"
@@ -26,9 +31,13 @@ module Sts
         map_attribute "id", to: :id
         map_attribute "lang", to: :lang
         map_attribute "dtd-version", to: :dtd_version
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "specific-use", to: :specific_use
+        map_attribute "xml:lang", to: :xml_lang
         map_element "front", to: :front
         map_element "body", to: :body
         map_element "back", to: :back
+        map_element "processing-meta", to: :processing_meta
       end
     end
   end

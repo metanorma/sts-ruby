@@ -8,6 +8,16 @@ module Sts
       attribute :deceased, :string
       attribute :equal_contrib, :string
       attribute :id, :string
+      attribute :hreflang, :string
+      attribute :xml_base, :string
+      attribute :rid, :string
+      attribute :specific_use, :string
+      attribute :xlink_actuate, :string
+      attribute :xlink_href, :string
+      attribute :xlink_role, :string
+      attribute :xlink_show, :string
+      attribute :xlink_title, :string
+      attribute :xlink_type, :string
       attribute :contrib_id, ::Sts::NisoSts::ContribId, collection: true
       attribute :name, ::Sts::NisoSts::Name
       attribute :collab, ::Sts::NisoSts::Collab, collection: true
@@ -25,7 +35,11 @@ module Sts
       attribute :fn, ::Sts::NisoSts::Fn, collection: true
       attribute :uri, ::Sts::NisoSts::Uri
       attribute :xref, ::Sts::TbxIsoTml::Xref, collection: true
+      attribute :anonymous, ::Sts::NisoSts::Anonymous, collection: true
+      attribute :string_name, ::Sts::NisoSts::StringName, collection: true
+      attribute :author_comment, ::Sts::NisoSts::AuthorComment, collection: true
 
+      # rubocop:disable-next Metrics/BlockLength
       xml do
         element "contrib"
         ordered
@@ -35,6 +49,16 @@ module Sts
         map_attribute "deceased", to: :deceased
         map_attribute "equal-contrib", to: :equal_contrib
         map_attribute "id", to: :id
+        map_attribute "hreflang", to: :hreflang
+        map_attribute "xml:base", to: :xml_base
+        map_attribute "rid", to: :rid
+        map_attribute "specific-use", to: :specific_use
+        map_attribute "xlink:actuate", to: :xlink_actuate
+        map_attribute "xlink:href", to: :xlink_href
+        map_attribute "xlink:role", to: :xlink_role
+        map_attribute "xlink:show", to: :xlink_show
+        map_attribute "xlink:title", to: :xlink_title
+        map_attribute "xlink:type", to: :xlink_type
 
         map_element "contrib-id", to: :contrib_id
         map_element "name", to: :name
@@ -53,6 +77,9 @@ module Sts
         map_element "fn", to: :fn
         map_element "uri", to: :uri
         map_element "xref", to: :xref
+        map_element "anonymous", to: :anonymous
+        map_element "string-name", to: :string_name
+        map_element "author-comment", to: :author_comment
       end
     end
   end
