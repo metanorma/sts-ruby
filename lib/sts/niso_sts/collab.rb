@@ -14,6 +14,12 @@ module Sts
       attribute :symbol, :string
       attribute :xml_base, :string
       attribute :collab_type, :string
+      attribute :xlink_actuate, :string
+      attribute :xlink_href, :string
+      attribute :xlink_role, :string
+      attribute :xlink_show, :string
+      attribute :xlink_title, :string
+      attribute :xlink_type, :string
       attribute :sc, ::Sts::NisoSts::Sc, collection: true
       attribute :bold, ::Sts::TbxIsoTml::Bold, collection: true
       attribute :italic, ::Sts::TbxIsoTml::Italic, collection: true
@@ -35,6 +41,12 @@ module Sts
         map_attribute "symbol", to: :symbol
         map_attribute "xml:base", to: :xml_base
         map_attribute "collab-type", to: :collab_type
+        map_attribute "xlink:actuate", to: :xlink_actuate
+        map_attribute "xlink:href", to: :xlink_href
+        map_attribute "xlink:role", to: :xlink_role
+        map_attribute "xlink:show", to: :xlink_show
+        map_attribute "xlink:title", to: :xlink_title
+        map_attribute "xlink:type", to: :xlink_type
         map_element "collab-alternatives", to: :collab_alternatives
         map_element "on-behalf-of", to: :on_behalf_of
         map_element "sc", to: :sc

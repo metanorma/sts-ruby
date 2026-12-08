@@ -10,6 +10,11 @@ module Sts
       attribute :specific_use, :string
       attribute :xml_base, :string
       attribute :xml_lang, :string
+      attribute :xlink_actuate, :string
+      attribute :xlink_role, :string
+      attribute :xlink_show, :string
+      attribute :xlink_title, :string
+      attribute :xlink_type, :string
       attribute :content, :string, collection: true
       attribute :named_content, ::Sts::NisoSts::NamedContent,
                 collection: true
@@ -26,6 +31,11 @@ module Sts
         map_attribute "specific-use", to: :specific_use
         map_attribute "xml:base", to: :xml_base
         map_attribute "xml:lang", to: :xml_lang
+        map_attribute "xlink:actuate", to: :xlink_actuate
+        map_attribute "xlink:role", to: :xlink_role
+        map_attribute "xlink:show", to: :xlink_show
+        map_attribute "xlink:title", to: :xlink_title
+        map_attribute "xlink:type", to: :xlink_type
         map_content to: :content
         map_element "named-content", to: :named_content
         map_element "target", to: :target

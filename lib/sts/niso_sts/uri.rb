@@ -12,6 +12,11 @@ module Sts
       attribute :content_type, :string
       attribute :specific_use, :string
       attribute :xml_lang, :string
+      attribute :xlink_actuate, :string
+      attribute :xlink_href, :string
+      attribute :xlink_role, :string
+      attribute :xlink_show, :string
+      attribute :xlink_title, :string
       attribute :bold, ::Sts::TbxIsoTml::Bold, collection: true
       attribute :italic, ::Sts::TbxIsoTml::Italic, collection: true
 
@@ -27,6 +32,11 @@ module Sts
         map_attribute "content-type", to: :content_type
         map_attribute "specific-use", to: :specific_use
         map_attribute "xml:lang", to: :xml_lang
+        map_attribute "xlink:actuate", to: :xlink_actuate
+        map_attribute "xlink:href", to: :xlink_href
+        map_attribute "xlink:role", to: :xlink_role
+        map_attribute "xlink:show", to: :xlink_show
+        map_attribute "xlink:title", to: :xlink_title
         map_content to: :content
         map_element "bold", to: :bold
         map_element "italic", to: :italic
