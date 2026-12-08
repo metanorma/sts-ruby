@@ -9,6 +9,8 @@ module Sts
     autoload :Definition, "#{__dir__}/tbx_iso_tml/definition"
     autoload :EntailedTerm, "#{__dir__}/tbx_iso_tml/entailed_term"
     autoload :Example, "#{__dir__}/tbx_iso_tml/example"
+    autoload :ExternalCrossReference,
+             "#{__dir__}/tbx_iso_tml/external_cross_reference"
     autoload :ExternalGraphic, "#{__dir__}/tbx_iso_tml/external_graphic"
     autoload :ExternalSource, "#{__dir__}/tbx_iso_tml/external_source"
     autoload :GeographicalUsage, "#{__dir__}/tbx_iso_tml/geographical_usage"
@@ -41,6 +43,8 @@ module Sts
     autoload :Tfoot, "#{__dir__}/tbx_iso_tml/tfoot"
     autoload :Colgroup, "#{__dir__}/tbx_iso_tml/colgroup"
     autoload :Tr, "#{__dir__}/tbx_iso_tml/tr"
+    autoload :UsageNote, "#{__dir__}/tbx_iso_tml/usage_note"
+    autoload :XMathML, "#{__dir__}/tbx_iso_tml/x_math_ml"
     autoload :Xref, "#{__dir__}/tbx_iso_tml/xref"
   end
 end

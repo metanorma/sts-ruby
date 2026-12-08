@@ -10,6 +10,10 @@ RSpec.describe Sts::NisoSts do
     expect(NisoStsXsdIndex.model_attribute_gaps).to be_empty
   end
 
+  it "models every element the schema set declares" do
+    expect(NisoStsXsdIndex.unmodelled_elements).to be_empty
+  end
+
   it "reads the vendored schema and the loaded models" do
     expect(NisoStsXsdIndex.allowed_attributes["sec"]).to include("sec-type")
     expect(Sts::NisoSts::Section.mappings[:xml].attributes.map(&:name))
