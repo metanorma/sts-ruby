@@ -1,6 +1,5 @@
 # frozen_string_literal: true
 
-require "nokogiri"
 
 RSpec.describe Sts::IsoSts do
   describe "Standard" do
@@ -1008,8 +1007,8 @@ RSpec.describe Sts::IsoSts do
           model = described_class.const_get(klass)
           element = model.mappings_for(:xml).root_element
           parsed = model.from_xml(%(<#{element} #{xml_attr}="v-1"/>))
-          root = Nokogiri::XML(model.to_xml(parsed)).root
-          unprefixed = root.attribute_nodes.reject(&:namespace).map(&:name)
+          root = Moxml.parse(model.to_xml(parsed)).root
+          unprefixed = root.attributes.reject(&:namespace).map(&:name)
           expect(unprefixed).not_to include(xml_attr)
         end
       end

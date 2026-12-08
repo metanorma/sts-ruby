@@ -5,7 +5,7 @@ RSpec.describe Sts::IsoSts do
     File.read(File.join(repository_root, "lib/sts/iso_sts.rb"))
   end
   let(:xsd) do
-    Nokogiri::XML(
+    Moxml.parse(
       File.read(
         File.join(
           repository_root,
@@ -38,10 +38,6 @@ RSpec.describe Sts::IsoSts do
 
   def repository_root
     File.expand_path("../..", __dir__)
-  end
-
-  def xsd_namespaces
-    { "xs" => "http://www.w3.org/2001/XMLSchema" }
   end
 
   def ruby_xml_attribute(xml_name)
@@ -81,10 +77,8 @@ RSpec.describe Sts::IsoSts do
   end
 
   def xml_attributes_for(complex_type)
-    attributes = complex_type.xpath(
-      "./xs:attribute",
-      xsd_namespaces,
-    ).map { |attribute| attribute["name"] || attribute["ref"] }
+    attributes = complex_type.xpath("./xs:attribute")
+                        .map { |attribute| attribute["name"] || attribute["ref"] }
     ["id", *attributes.reject { |name| name == "id" }]
   end
 
@@ -101,7 +95,7 @@ RSpec.describe Sts::IsoSts do
   end
 
   def expected_children_for(complex_type, ruby_attributes)
-    children = complex_type.xpath(".//xs:element[@ref]", xsd_namespaces)
+    children = complex_type.xpath(".//xs:element[@ref]")
     children.group_by { |child| child["ref"] }
       .to_h do |reference, occurrences|
       child = expected_child(
@@ -139,7 +133,7 @@ RSpec.describe Sts::IsoSts do
   end
 
   def expected_schema(node)
-    complex_type = node.at_xpath("./xs:complexType", xsd_namespaces)
+    complex_type = node.at_xpath("./xs:complexType")
     complex_type ? complex_schema(complex_type) : simple_schema
   end
 
@@ -196,7 +190,6 @@ RSpec.describe Sts::IsoSts do
       element = mapping.root_element
       node = xsd.at_xpath(
         "/xs:schema/xs:element[@name='#{element}']",
-        xsd_namespaces,
       )
       expected = expected_schema(node)
 
@@ -241,7 +234,6 @@ RSpec.describe Sts::IsoSts do
       mapping = model.mappings_for(:xml)
       node = xsd.at_xpath(
         "/xs:schema/xs:element[@name='#{mapping.root_element}']",
-        xsd_namespaces,
       )
       expected = expected_schema(node)
       values = expected[:xml_attributes].to_h do |name|
@@ -270,7 +262,6 @@ RSpec.describe Sts::IsoSts do
       mapping = model.mappings_for(:xml)
       node = xsd.at_xpath(
         "/xs:schema/xs:element[@name='#{mapping.root_element}']",
-        xsd_namespaces,
       )
       expected = expected_schema(node)
 
@@ -295,7 +286,7 @@ RSpec.describe Sts::IsoSts do
 
         aggregate_failures("#{class_name}##{child[:name]}") do
           expect(mapped_child(reparsed, child)).not_to be_nil
-          names = Nokogiri::XML(serialized).root.element_children.map(&:name)
+          names = Moxml.parse(serialized).root.element_children.map(&:name)
           expect(names).to include(reference.split(":").last)
         end
       end
