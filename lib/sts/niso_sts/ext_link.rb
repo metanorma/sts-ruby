@@ -16,6 +16,7 @@ module Sts
       attribute :xml_lang, :string
       attribute :hreflang, :string
       attribute :xml_base, :string
+      attribute :xlink_href, :string
       attribute :content, :string, collection: true
       attribute :bold, ::Sts::TbxIsoTml::Bold, collection: true
       attribute :italic, ::Sts::TbxIsoTml::Italic, collection: true
@@ -46,6 +47,7 @@ module Sts
         map_attribute "xml:lang", to: :xml_lang
         map_attribute "hreflang", to: :hreflang
         map_attribute "xml:base", to: :xml_base
+        map_attribute "xlink:href", to: :xlink_href
 
         map_element "bold", to: :bold
         map_element "italic", to: :italic

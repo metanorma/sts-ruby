@@ -13,6 +13,12 @@ module Sts
       attribute :vocab_term, :string
       attribute :vocab_term_identifier, :string
       attribute :xml_base, :string
+      attribute :xlink_actuate, :string
+      attribute :xlink_href, :string
+      attribute :xlink_role, :string
+      attribute :xlink_show, :string
+      attribute :xlink_title, :string
+      attribute :xlink_type, :string
 
       xml do
         element "restricted-by"
@@ -25,6 +31,12 @@ module Sts
         map_attribute "vocab-term", to: :vocab_term
         map_attribute "vocab-term-identifier", to: :vocab_term_identifier
         map_attribute "xml:base", to: :xml_base
+        map_attribute "xlink:actuate", to: :xlink_actuate
+        map_attribute "xlink:href", to: :xlink_href
+        map_attribute "xlink:role", to: :xlink_role
+        map_attribute "xlink:show", to: :xlink_show
+        map_attribute "xlink:title", to: :xlink_title
+        map_attribute "xlink:type", to: :xlink_type
         mixed_content
         map_content to: :content
       end
@@ -41,6 +53,12 @@ module Sts
       attribute :vocab_term, :string
       attribute :vocab_term_identifier, :string
       attribute :xml_base, :string
+      attribute :xlink_actuate, :string
+      attribute :xlink_href, :string
+      attribute :xlink_role, :string
+      attribute :xlink_show, :string
+      attribute :xlink_title, :string
+      attribute :xlink_type, :string
 
       xml do
         element "extended-by"
@@ -53,6 +71,12 @@ module Sts
         map_attribute "vocab-term", to: :vocab_term
         map_attribute "vocab-term-identifier", to: :vocab_term_identifier
         map_attribute "xml:base", to: :xml_base
+        map_attribute "xlink:actuate", to: :xlink_actuate
+        map_attribute "xlink:href", to: :xlink_href
+        map_attribute "xlink:role", to: :xlink_role
+        map_attribute "xlink:show", to: :xlink_show
+        map_attribute "xlink:title", to: :xlink_title
+        map_attribute "xlink:type", to: :xlink_type
         mixed_content
         map_content to: :content
       end

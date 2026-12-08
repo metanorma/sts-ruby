@@ -19,6 +19,8 @@ module Sts
       attribute :hreflang, :string
       attribute :xml_base, :string
       attribute :baseline_shift, :string
+      attribute :xlink_href, :string
+      attribute :xlink_type, :string
 
       xml do
         element "inline-graphic"
@@ -39,6 +41,8 @@ module Sts
         map_attribute "hreflang", to: :hreflang
         map_attribute "xml:base", to: :xml_base
         map_attribute "baseline-shift", to: :baseline_shift
+        map_attribute "xlink:href", to: :xlink_href
+        map_attribute "xlink:type", to: :xlink_type
       end
     end
   end

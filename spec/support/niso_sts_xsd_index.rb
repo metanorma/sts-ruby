@@ -24,7 +24,7 @@ module NisoStsXsdIndex
       end
     end
 
-    # The non-xlink attributes the XSD allows and a Sts::NisoSts model
+    # The attributes the XSD allows and a Sts::NisoSts model
     # does not map: "element (Class)" -> [attributes]. Empty at parity.
     def model_attribute_gaps
       model_classes.filter_map { |klass| gaps_of(klass) }.to_h
@@ -54,12 +54,9 @@ module NisoStsXsdIndex
       ["#{element} (#{klass.name.split('::').last})", missing]
     end
 
-    # The XSD's attributes the class does not map; the xlink:* ones are
-    # parked for the later tranche.
+    # The XSD's attributes the class does not map.
     def missing_attributes(element, mapped)
-      (allowed_attributes[element] - mapped).reject do |attribute|
-        attribute.start_with?("xlink:")
-      end
+      allowed_attributes[element] - mapped
     end
 
     def mapped_by(klass)

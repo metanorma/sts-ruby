@@ -22,6 +22,7 @@ module Sts
       attribute :xml_base, :string
       attribute :originator, :string
       attribute :xml_lang, :string
+      attribute :xlink_type, :string
       attribute :label, ::Sts::NisoSts::Label
       attribute :caption, ::Sts::NisoSts::Caption
       attribute :sts_object_id, ::Sts::NisoSts::ObjectId, collection: true
@@ -49,6 +50,7 @@ module Sts
         map_attribute "xml:base", to: :xml_base
         map_attribute "originator", to: :originator
         map_attribute "xml:lang", to: :xml_lang
+        map_attribute "xlink:type", to: :xlink_type
 
         map_element "label", to: :label
         map_element "caption", to: :caption
