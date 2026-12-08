@@ -8,7 +8,7 @@ RSpec.describe Sts::NisoSts::NonNormativeNote do
       "<p>First paragraph.</p><p>Second paragraph.</p></non-normative-note>"
   end
 
-  shared_examples "a label-first note" do
+  shared_examples "label-first serialization" do
     it "serializes the label before all paragraphs" do
       expect(xml).to be_xml_equivalent_to(source)
     end
@@ -36,12 +36,36 @@ RSpec.describe Sts::NisoSts::NonNormativeNote do
       ).to_xml
     end
 
-    include_examples "a label-first note"
+    it_behaves_like "label-first serialization"
   end
 
   context "when parsed from label-first XML" do
     let(:xml) { described_class.from_xml(source).to_xml }
 
-    include_examples "a label-first note"
+    it_behaves_like "label-first serialization"
+  end
+
+  describe Sts::NisoSts::NonNormativeExample do
+    let(:source) do
+      "<non-normative-example><label>Example 1</label>" \
+        "<p>Example text.</p></non-normative-example>"
+    end
+
+    context "when built from a hash with the paragraph before the label" do
+      let(:xml) do
+        described_class.new(
+          p: [Sts::NisoSts::Paragraph.new(text: ["Example text."])],
+          label: Sts::NisoSts::Label.new(content: ["Example 1"]),
+        ).to_xml
+      end
+
+      it_behaves_like "label-first serialization"
+    end
+
+    context "when parsed from label-first XML" do
+      let(:xml) { described_class.from_xml(source).to_xml }
+
+      it_behaves_like "label-first serialization"
+    end
   end
 end

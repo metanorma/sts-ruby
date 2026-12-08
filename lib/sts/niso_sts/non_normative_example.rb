@@ -63,8 +63,8 @@ module Sts
         map_attribute "specific-use", to: :specific_use
         map_attribute "xml:base", to: :xml_base
         map_attribute "originator", to: :originator
-        map_element "p", to: :p
         map_element "label", to: :label
+        map_element "p", to: :p
         map_element "list", to: :list
         map_element "preformat", to: :preformat
         map_element "boxed-text", to: :boxed_text
