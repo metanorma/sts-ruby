@@ -116,6 +116,7 @@ RSpec.describe "New element models" do
     it "round-trips XML with all xlink attributes" do
       xml = <<~XML
         <inline-media
+          xmlns:xlink="http://www.w3.org/1999/xlink"
           id="im1"
           mimetype="image"
           mime-subtype="png"

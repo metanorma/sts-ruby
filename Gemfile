@@ -7,7 +7,6 @@ gemspec
 
 gem "canon"
 gem "lutaml-model", "~> 0.8.0"
-gem "nokogiri"
 gem "rake"
 gem "rspec"
 gem "rubocop"
