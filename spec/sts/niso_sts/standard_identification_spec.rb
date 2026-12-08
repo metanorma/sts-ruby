@@ -11,7 +11,7 @@ RSpec.describe Sts::NisoSts::StandardIdentification do
       doc_number: "616", part_number: "1", edition: "2", version: "3",
     )
 
-    names = Nokogiri::XML(std_ident.to_xml).root.element_children.map(&:name)
+    names = Moxml.parse(std_ident.to_xml).root.element_children.map(&:name)
     expect(names).to eq(%w[doc-number part-number edition version])
   end
 
@@ -21,7 +21,7 @@ RSpec.describe Sts::NisoSts::StandardIdentification do
       edition: "2", version: "3"
     )
 
-    names = Nokogiri::XML(std_ident.to_xml).root.element_children.map(&:name)
+    names = Moxml.parse(std_ident.to_xml).root.element_children.map(&:name)
     expect(names).to eq(%w[doc-number part-number
                            sub-part-number sub-part-number edition version])
   end
@@ -33,7 +33,7 @@ RSpec.describe Sts::NisoSts::StandardIdentification do
         attribution: Sts::NisoSts::Attribution.new,
       )
 
-      names = Nokogiri::XML(quote.to_xml).root.element_children.map(&:name)
+      names = Moxml.parse(quote.to_xml).root.element_children.map(&:name)
       expect(names).to eq(%w[attribution p])
     end
 
@@ -126,7 +126,7 @@ RSpec.describe Sts::NisoSts::StandardIdentification do
                                           content: ["ISO 7301"])],
       )
 
-      doc = Nokogiri::XML(quote.to_xml)
+      doc = Moxml.parse(quote.to_xml)
       expect(doc.root.element_children.map(&:name)).to eq(%w[p attrib])
       expect(doc.at_xpath("//attrib")["specific-use"]).to eq("source")
     end
