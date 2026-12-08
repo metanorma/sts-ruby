@@ -10,6 +10,7 @@ if ENV["COVERAGE"]
   end
 end
 
+require "moxml"
 require "sts"
 require "rspec/matchers"
 require "canon"
@@ -31,10 +32,6 @@ RSpec.configure do |config|
 end
 
 require "lutaml/model"
-Lutaml::Model::Config.configure do |config|
-  config.xml_adapter_type = :nokogiri
-end
-
 # Configure Canon for XML comparison to ignore comments and use spec-friendly profile
 # This makes comparisons more tolerant of formatting differences
 Canon::Config.configure do |config|

@@ -103,7 +103,7 @@ RSpec.describe "Inline named-content and target round-trip" do # rubocop:disable
   }
 
   def canonical(xml)
-    Nokogiri::XML(xml, &:noblanks).canonicalize
+    Moxml::C14n.canonicalize(Moxml.parse(xml, noblanks: true))
   end
 
   def round_trip(klass, xml)
