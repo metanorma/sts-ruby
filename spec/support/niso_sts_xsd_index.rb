@@ -14,6 +14,7 @@ module NisoStsXsdIndex
   ELEMENTS_XSD = File.join(
     SCHEMA_DIR, "NISO-STS-extended-1-mathml3-elements.xsd"
   )
+  TBX_XSD = File.join(SCHEMA_DIR, "standard-modules", "module-tbx.xsd")
   PREFIX = /\A.*:/
 
   class << self
@@ -30,7 +31,54 @@ module NisoStsXsdIndex
       model_classes.filter_map { |klass| gaps_of(klass) }.to_h
     end
 
+    # The elements the schema set declares and no Sts model maps: the NISO
+    # STS elements module names by Sts::NisoSts, the TBX module's by
+    # Sts::TbxIsoTml (mml:math is the mml gem's ::Mml::V3::Math). Empty at
+    # parity.
+    def unmodelled_elements
+      declared = elements.map { |element| element["name"] } +
+        tbx_root.xpath("/xsd:schema/xsd:element").map do |e|
+          "tbx:#{e['name']}"
+        end
+      declared - modelled_elements
+    end
+
     private
+
+    def modelled_elements
+      all_sts_namespaces.flat_map do |mod|
+        mod.constants.filter_map do |name|
+          klass = mod.const_get(name)
+          next unless model?(klass)
+
+          mapped_elements(klass, mod)
+        end
+      end.flatten.uniq
+    end
+
+    def mapped_elements(klass, mod)
+      mapping = klass.mappings[:xml]
+      element = mapping.element_name.to_s
+      # A TbxIsoTml class maps its element in the tbx namespace too.
+      tbx_form = mod == Sts::TbxIsoTml ? "tbx:#{element}" : nil
+      mapping.elements.flat_map { |rule| Array(rule.name).map(&:to_s) } +
+        [element, tbx_form].compact
+    end
+
+    # Every Sts namespace models part of the STS set: NisoSts, IsoSts,
+    # TbxIsoTml (the inline elements serve NISO STS too), Jats, …
+    def all_sts_namespaces
+      Sts.constants.filter_map do |name|
+        mod = Sts.const_get(name)
+        mod if mod.is_a?(Module) && mod.constants.any? do |n|
+          model?(mod.const_get(n))
+        end
+      end
+    end
+
+    def tbx_root
+      @tbx_root ||= Moxml.parse(File.read(TBX_XSD)).root
+    end
 
     def model_classes
       Sts::NisoSts.constants.filter_map do |name|
