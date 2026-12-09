@@ -47,6 +47,7 @@ RSpec.describe "Missing attribute additions" do
     it "round-trips XML with assigning-authority and xlink attributes" do
       xml = <<~XML
         <ext-link
+          xmlns:xlink="http://www.w3.org/1999/xlink"
           id="el1"
           assigning-authority="ISO"
           ext-link-type="url"
