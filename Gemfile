@@ -14,3 +14,6 @@ gem "rubocop-performance"
 gem "rubocop-rake"
 gem "rubocop-rspec"
 gem "simplecov", require: false
+# Moxml's XSD layer lazily requires rexml (lutaml/moxml#669); Ruby 4 no
+# longer ships it as a default gem.
+gem "rexml"
