@@ -16,11 +16,6 @@ RSpec.describe Sts do
   shared_examples "a schema-valid document" do |fixture:, model:|
     let(:source) { File.read(fixtures_path(fixture)) }
 
-# The Moxml XSD engine (leptris) rejects the MathML 3 content model and
-# its common attributes and does not find the ISOSTS root declaration
-# (leptris/leptris#2333); libxml2 validated these documents clean.
-before { pending "leptris/leptris#2333: MathML 3 content model and ISOSTS root lookup" }
-
     it "ships a fixture that validates" do
       expect(StsSchemas.errors(validator, source)).to be_empty
     end
@@ -69,6 +64,11 @@ before { pending "leptris/leptris#2333: MathML 3 content model and ISOSTS root l
   end
 
   describe "ISOSTS v1.1" do
+    # skip (not pending): pending still runs the example body, and compiling
+    # ISOSTS.xsd aborts the process natively — the heap is corrupted and the
+    # abort lands at a random later frame (leptris/leptris#2344).
+    before { skip "leptris/leptris#2344: ISOSTS.xsd compile aborts" }
+
     let(:validator) { StsSchemas.isosts }
 
     it_behaves_like "a schema-valid document",
