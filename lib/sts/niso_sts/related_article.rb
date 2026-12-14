@@ -82,7 +82,7 @@ module Sts
       attribute :name, ::Sts::NisoSts::Name, collection: true
       attribute :name_alternatives, ::Sts::NisoSts::NameAlternatives,
                 collection: true
-      attribute :object_id, ::Sts::NisoSts::ObjectId, collection: true
+      attribute :sts_object_id, ::Sts::NisoSts::ObjectId, collection: true
       attribute :page_range, ::Sts::NisoSts::PageRange, collection: true
       attribute :part_title, ::Sts::IsoSts::PartTitle, collection: true
       attribute :patent, ::Sts::NisoSts::Patent, collection: true
@@ -188,7 +188,7 @@ module Sts
         map_element "month", to: :month
         map_element "name", to: :name
         map_element "name-alternatives", to: :name_alternatives
-        map_element "object-id", to: :object_id
+        map_element "object-id", to: :sts_object_id
         map_element "page-range", to: :page_range
         map_element "part-title", to: :part_title
         map_element "patent", to: :patent

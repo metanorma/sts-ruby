@@ -11,7 +11,7 @@ module Sts
       attribute :xml_lang, :string
       attribute :speaker, ::Sts::NisoSts::Speaker
       attribute :paragraphs, ::Sts::NisoSts::Paragraph, collection: true
-      attribute :object_id, ::Sts::NisoSts::ObjectId, collection: true
+      attribute :sts_object_id, ::Sts::NisoSts::ObjectId, collection: true
       attribute :normative_note, ::Sts::NisoSts::NormativeNote, collection: true
       attribute :non_normative_note, ::Sts::NisoSts::NonNormativeNote,
                 collection: true
@@ -34,7 +34,7 @@ module Sts
 
         map_element "speaker", to: :speaker
         map_element "p", to: :paragraphs
-        map_element "object-id", to: :object_id
+        map_element "object-id", to: :sts_object_id
         map_element "normative-note", to: :normative_note
         map_element "non-normative-note", to: :non_normative_note
         map_element "normative-example", to: :normative_example

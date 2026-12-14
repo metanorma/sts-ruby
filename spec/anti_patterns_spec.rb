@@ -30,6 +30,14 @@ RSpec.describe "Anti-patterns" do
     # respond_to? at gem boundaries (IO vs String) is occasionally legitimate;
     # allowlist such cases here.
     stub_const("ALLOWED_RESPOND_TO_USES", [])
+    serializable_methods =
+      Lutaml::Model::Serializable.instance_methods +
+      Lutaml::Model::Serializable.private_instance_methods
+    stub_const(
+      "RESERVED_ATTRIBUTE_NAMES",
+      (serializable_methods & Lutaml::Model::Attribute.warn_on_override_names)
+        .map(&:to_s),
+    )
   end
 
   rb_files.each do |path|
@@ -105,6 +113,15 @@ RSpec.describe "Anti-patterns" do
         msg = "#{rel}: internal require forbidden (use autoload); " \
               "found #{internal.inspect}"
         expect(internal).to be_empty, msg
+      end
+
+      it "has no attribute overriding reserved Ruby or lutaml-model methods" do
+        attrs = source.scan(/^\s*attribute\s+:([a-zA-Z0-9_?!]+)/).flatten
+        violations = attrs & RESERVED_ATTRIBUTE_NAMES
+        msg = "#{rel}: attribute overrides reserved method " \
+              "(rename e.g. :sts_object_id / :object_id_value); " \
+              "found #{violations.inspect}"
+        expect(violations).to be_empty, msg
       end
     end
   end

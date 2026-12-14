@@ -14,7 +14,7 @@ module Sts
       attribute :ref, ::Sts::NisoSts::Reference, collection: true
       attribute :ref_list, ::Sts::NisoSts::ReferenceList, collection: true
       attribute :paragraph, ::Sts::NisoSts::Paragraph, collection: true
-      attribute :object_id, ::Sts::NisoSts::ObjectId, collection: true
+      attribute :sts_object_id, ::Sts::NisoSts::ObjectId, collection: true
       attribute :address, ::Sts::NisoSts::Address, collection: true
       attribute :alternatives, ::Sts::NisoSts::Alternatives, collection: true
       attribute :array, ::Sts::NisoSts::SectionArray, collection: true
@@ -73,7 +73,7 @@ module Sts
         map_element "p", to: :paragraph
         map_element "ref", to: :ref
         map_element "ref-list", to: :ref_list
-        map_element "object-id", to: :object_id
+        map_element "object-id", to: :sts_object_id
         map_element "address", to: :address
         map_element "alternatives", to: :alternatives
         map_element "array", to: :array
