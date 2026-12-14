@@ -6,7 +6,7 @@ module Sts
       attribute :id, :string
       attribute :xml_base, :string
       attribute :originator, :string
-      attribute :object_id, ::Sts::NisoSts::ObjectId, collection: true
+      attribute :sts_object_id, ::Sts::NisoSts::ObjectId, collection: true
       attribute :array, ::Sts::NisoSts::SectionArray, collection: true
       attribute :chem_struct, ::Sts::NisoSts::ChemStruct, collection: true
       attribute :code, ::Sts::NisoSts::Code, collection: true
@@ -27,7 +27,7 @@ module Sts
       attribute :mml_math, ::Mml::V3::Math, collection: true
       xml do
         element "alternatives"
-        map_element "object-id", to: :object_id
+        map_element "object-id", to: :sts_object_id
         map_element "array", to: :array
         map_element "chem-struct", to: :chem_struct
         map_element "code", to: :code

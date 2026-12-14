@@ -31,12 +31,19 @@ module Sts
         attribute :geq, Geq, collection: true
         attribute :bvar, Bvar, collection: true
         attribute :lambda, Lambda, collection: true
-        attribute :logbase, Logbase, collection: true
-        attribute :degree, Degree, collection: true
-        attribute :condition, Condition, collection: true
-        attribute :domainofapplication, Domainofapplication, collection: true
-        attribute :lowlimit, Lowlimit, collection: true
-        attribute :uplimit, Uplimit, collection: true
+        attribute :logbase, "Sts::NisoSts::MmlContent::Logbase",
+                  collection: true
+        attribute :degree, "Sts::NisoSts::MmlContent::Degree",
+                  collection: true
+        attribute :condition, "Sts::NisoSts::MmlContent::Condition",
+                  collection: true
+        attribute :domainofapplication,
+                  "Sts::NisoSts::MmlContent::Domainofapplication",
+                  collection: true
+        attribute :lowlimit, "Sts::NisoSts::MmlContent::Lowlimit",
+                  collection: true
+        attribute :uplimit, "Sts::NisoSts::MmlContent::Uplimit",
+                  collection: true
 
         xml do
           element "apply"

@@ -14,7 +14,7 @@ module Sts
       attribute :document_id_type, :string
       attribute :document_type, :string
       attribute :link_type, :string
-      attribute :object_id, :string
+      attribute :object_id_value, :string
       attribute :object_id_type, :string
       attribute :object_type, :string
       attribute :originator, :string
@@ -131,7 +131,7 @@ module Sts
         map_attribute "document-id-type", to: :document_id_type
         map_attribute "document-type", to: :document_type
         map_attribute "link-type", to: :link_type
-        map_attribute "object-id", to: :object_id
+        map_attribute "object-id", to: :object_id_value
         map_attribute "object-id-type", to: :object_id_type
         map_attribute "object-type", to: :object_type
         map_attribute "originator", to: :originator

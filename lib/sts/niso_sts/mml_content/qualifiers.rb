@@ -26,8 +26,11 @@ module Sts
       end
 
       # condition: Condition qualifier
+      # `apply` is referenced by lazy type name: Apply and the qualifiers
+      # reference each other, so eager constants crash under autoload
+      # depending on load order.
       class Condition < Object
-        attribute :apply, Apply, collection: true
+        attribute :apply, "Sts::NisoSts::MmlContent::Apply", collection: true
         attribute :ci, Ci, collection: true
         attribute :cn, Cn, collection: true
 
@@ -42,7 +45,7 @@ module Sts
 
       # lowlimit: Lower limit qualifier
       class Lowlimit < Object
-        attribute :apply, Apply, collection: true
+        attribute :apply, "Sts::NisoSts::MmlContent::Apply", collection: true
         attribute :ci, Ci, collection: true
         attribute :cn, Cn, collection: true
 
@@ -57,7 +60,7 @@ module Sts
 
       # uplimit: Upper limit qualifier
       class Uplimit < Object
-        attribute :apply, Apply, collection: true
+        attribute :apply, "Sts::NisoSts::MmlContent::Apply", collection: true
         attribute :ci, Ci, collection: true
         attribute :cn, Cn, collection: true
 
@@ -72,7 +75,7 @@ module Sts
 
       # degree: Degree qualifier (for roots, etc.)
       class Degree < Object
-        attribute :apply, Apply, collection: true
+        attribute :apply, "Sts::NisoSts::MmlContent::Apply", collection: true
         attribute :ci, Ci, collection: true
         attribute :cn, Cn, collection: true
 
@@ -94,7 +97,7 @@ module Sts
 
       # logbase: Logarithm base qualifier
       class Logbase < Object
-        attribute :apply, Apply, collection: true
+        attribute :apply, "Sts::NisoSts::MmlContent::Apply", collection: true
         attribute :ci, Ci, collection: true
         attribute :cn, Cn, collection: true
 

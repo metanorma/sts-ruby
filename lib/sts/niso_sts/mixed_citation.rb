@@ -117,7 +117,7 @@ module Sts
       attribute :issue_part, ::Sts::IsoSts::IssuePart, collection: true
       attribute :issue_title, ::Sts::IsoSts::IssueTitle, collection: true
       attribute :month, ::Sts::NisoSts::Month, collection: true
-      attribute :object_id, ::Sts::NisoSts::ObjectId, collection: true
+      attribute :sts_object_id, ::Sts::NisoSts::ObjectId, collection: true
       attribute :part_title, ::Sts::IsoSts::PartTitle, collection: true
       attribute :publisher_loc, ::Sts::NisoSts::PublisherLoc, collection: true
       attribute :publisher_name, ::Sts::NisoSts::PublisherName, collection: true
@@ -245,7 +245,7 @@ module Sts
         map_element "issue-part", to: :issue_part
         map_element "issue-title", to: :issue_title
         map_element "month", to: :month
-        map_element "object-id", to: :object_id
+        map_element "object-id", to: :sts_object_id
         map_element "part-title", to: :part_title
         map_element "publisher-loc", to: :publisher_loc
         map_element "publisher-name", to: :publisher_name

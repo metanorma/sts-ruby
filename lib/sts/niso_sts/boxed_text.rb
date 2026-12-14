@@ -34,7 +34,7 @@ module Sts
       attribute :attrib, ::Sts::NisoSts::Attrib, collection: true
       attribute :permissions, ::Sts::NisoSts::Permissions, collection: true
       attribute :sec_meta, ::Sts::NisoSts::SecMeta, collection: true
-      attribute :object_id, ::Sts::NisoSts::ObjectId, collection: true
+      attribute :sts_object_id, ::Sts::NisoSts::ObjectId, collection: true
       attribute :legend, ::Sts::NisoSts::Legend, collection: true
       attribute :address, ::Sts::NisoSts::Address, collection: true
       attribute :alternatives, ::Sts::NisoSts::Alternatives, collection: true
@@ -104,7 +104,7 @@ module Sts
         map_element "attrib", to: :attrib
         map_element "permissions", to: :permissions
         map_element "sec-meta", to: :sec_meta
-        map_element "object-id", to: :object_id
+        map_element "object-id", to: :sts_object_id
         map_element "legend", to: :legend
         map_element "address", to: :address
         map_element "alternatives", to: :alternatives

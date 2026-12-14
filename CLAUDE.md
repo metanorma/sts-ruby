@@ -101,7 +101,7 @@ Enforced by `spec/anti_patterns_spec.rb`.
 
 ### Anti-patterns (forbidden; enforced by spec)
 
-`spec/anti_patterns_spec.rb` runs 9 per-file checks on every `lib/` file:
+`spec/anti_patterns_spec.rb` runs 10 per-file checks on every `lib/` file:
 
 - `method_missing`, `respond_to_missing?` — forbidden (hides interfaces)
 - `Object.const_get` — forbidden (runtime string lookup)
@@ -115,6 +115,10 @@ Enforced by `spec/anti_patterns_spec.rb`.
 - `require_relative` in lib/ — forbidden (use autoload)
 - `require` with internal library path — forbidden (use autoload;
   external gems like `lutaml/model` are allowlisted)
+- Attributes overriding reserved Ruby or `lutaml-model` methods (e.g.
+  `object_id`, `hash`, `class`, `send`, `to_xml`) — forbidden; map
+  `<object-id>` elements to `:sts_object_id` and `object-id` XML
+  attributes to `:object_id_value`
 
 ### Schema authority
 

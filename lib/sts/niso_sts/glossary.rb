@@ -15,7 +15,7 @@ module Sts
       attribute :def_list, ::Sts::NisoSts::DefList, collection: true
       attribute :glossary, ::Sts::NisoSts::Glossary, collection: true
       attribute :sec, ::Sts::NisoSts::Section, collection: true
-      attribute :object_id, ::Sts::NisoSts::ObjectId, collection: true
+      attribute :sts_object_id, ::Sts::NisoSts::ObjectId, collection: true
       attribute :address, ::Sts::NisoSts::Address, collection: true
       attribute :alternatives, ::Sts::NisoSts::Alternatives, collection: true
       attribute :array, ::Sts::NisoSts::SectionArray, collection: true
@@ -75,7 +75,7 @@ module Sts
         map_element "def-list", to: :def_list
         map_element "glossary", to: :glossary
         map_element "sec", to: :sec
-        map_element "object-id", to: :object_id
+        map_element "object-id", to: :sts_object_id
         map_element "address", to: :address
         map_element "alternatives", to: :alternatives
         map_element "array", to: :array

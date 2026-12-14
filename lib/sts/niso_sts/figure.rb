@@ -32,7 +32,7 @@ module Sts
       attribute :table_wrap, ::Sts::TbxIsoTml::TableWrap, collection: true
       attribute :editing_instruction, ::Sts::NisoSts::EditingInstruction,
                 collection: true
-      attribute :object_id, ::Sts::NisoSts::ObjectId, collection: true
+      attribute :sts_object_id, ::Sts::NisoSts::ObjectId, collection: true
       attribute :legend, ::Sts::NisoSts::Legend, collection: true
       attribute :kwd_group, ::Sts::NisoSts::KwdGroup, collection: true
       attribute :subj_group, ::Sts::NisoSts::SubjGroup, collection: true
@@ -92,7 +92,7 @@ module Sts
         map_element "non-normative-note", to: :non_normative_note
         map_element "table-wrap", to: :table_wrap
         map_element "editing-instruction", to: :editing_instruction
-        map_element "object-id", to: :object_id
+        map_element "object-id", to: :sts_object_id
         map_element "legend", to: :legend
         map_element "kwd-group", to: :kwd_group
         map_element "subj-group", to: :subj_group
