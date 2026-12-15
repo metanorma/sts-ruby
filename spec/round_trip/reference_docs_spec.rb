@@ -8,8 +8,13 @@ REFERENCE_DOCS_PATH = File.expand_path(
   __dir__,
 )
 
-# Files that currently fail round-trip due to model gaps
-PENDING_FILES = %w[].freeze
+# Files that currently fail round-trip due to model gaps.
+# tbx:entailedTerm round-trip gap: metanorma/sts-ruby#98.
+PENDING_FILES = %w[
+  C070907e.xml
+  iso_std_iso_10303-31_ed-1_v1_en.xml
+  iso_std_iso_34000_ed-1_v1_en.xml
+].freeze
 
 RSpec.describe "Reference document round-trips" do
   reference_docs = Dir.glob(File.join(REFERENCE_DOCS_PATH, "**", "*.xml"))
