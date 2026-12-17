@@ -77,8 +77,9 @@ RSpec.describe Sts::IsoSts do
   end
 
   def xml_attributes_for(complex_type)
-    attributes = complex_type.xpath("./xs:attribute")
-                        .map { |attribute| attribute["name"] || attribute["ref"] }
+    attributes = complex_type.xpath("./xs:attribute").map do |attribute|
+      attribute["name"] || attribute["ref"]
+    end
     ["id", *attributes.reject { |name| name == "id" }]
   end
 

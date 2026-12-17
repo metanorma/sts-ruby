@@ -40,7 +40,9 @@ RSpec.describe NisoStsSchema do
     # The XSD engine reports the content-model failure at the parent
     # element rather than naming the unexpected child element.
     expect { expect(invalid).to be_valid_niso_sts }
-      .to raise_error(RSpec::Expectations::ExpectationNotMetError,
-                      /valid NISO STS 1\.2.*children do not match the content model/m)
+      .to raise_error(
+        RSpec::Expectations::ExpectationNotMetError,
+        /valid NISO STS 1\.2.*children do not match the content model/m,
+      )
   end
 end
