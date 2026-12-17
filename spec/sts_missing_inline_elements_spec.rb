@@ -23,7 +23,7 @@ RSpec.describe Sts do
     end
 
     it "round-trips a term containing sub, sup, sc and break" do
-      xml = "<term>10<sup>3</sup> Hz range<sc>rf</sc><break/>end"
+      xml = "<term>10<sup>3</sup> Hz range<sc>rf</sc><break/>end</term>"
       parsed = described_class.from_xml(xml)
 
       expect(parsed.sup.map(&:content)).to eq([["3"]])
