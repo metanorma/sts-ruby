@@ -1,6 +1,5 @@
 # frozen_string_literal: true
 
-
 RSpec.describe Sts::IsoSts do
   describe "Standard" do
     it "can be instantiated" do
