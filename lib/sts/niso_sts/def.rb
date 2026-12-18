@@ -8,7 +8,7 @@ module Sts
       attribute :rid, :string
       attribute :specific_use, :string
       attribute :xml_lang, :string
-      attribute :paragraph, ::Sts::NisoSts::Paragraph
+      attribute :paragraph, ::Sts::NisoSts::Paragraph, collection: true
       attribute :normative_note, ::Sts::NisoSts::NormativeNote, collection: true
       attribute :non_normative_note, ::Sts::NisoSts::NonNormativeNote,
                 collection: true
