@@ -50,6 +50,20 @@ RSpec.describe "Modified element models" do
     end
   end
 
+  describe Sts::NisoSts::Def do
+    it "models multiple paragraphs as a collection and round-trips them" do
+      xml = <<~XML
+        <def><p>First paragraph.</p><p>Second paragraph.</p></def>
+      XML
+
+      parsed = described_class.from_xml(xml)
+      expect(parsed.paragraph.size).to eq(2)
+
+      generated = parsed.to_xml
+      expect(generated).to be_xml_equivalent_to(xml)
+    end
+  end
+
   describe Sts::NisoSts::EditingInstruction do
     it "round-trips XML with content-type, rid, title, and p" do
       xml = <<~XML
