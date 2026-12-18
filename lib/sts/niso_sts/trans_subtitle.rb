@@ -93,7 +93,7 @@ module Sts
         map_element "chem-struct", to: :chem_struct
         map_element "inline-formula", to: :inline_formula
         map_element "tex-math", to: :tex_math
-        map_element "mml:math", to: :mml_math
+        map_element "math", to: :mml_math
         map_element "abbrev", to: :abbrev
         map_element "index-term", to: :index_term
         map_element "index-term-range-end", to: :index_term_range_end
@@ -103,7 +103,7 @@ module Sts
         map_element "styled-content", to: :styled_content
         map_element "fn", to: :fn
         map_element "target", to: :target
-        map_element "tbx:entailedTerm", to: :tbx_entailed_term
+        map_element "entailedTerm", to: :tbx_entailed_term
         map_element "xref", to: :xref
         map_element "sub", to: :sub
         map_element "sup", to: :sup

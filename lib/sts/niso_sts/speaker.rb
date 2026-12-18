@@ -40,7 +40,7 @@ module Sts
         map_element "surname", to: :surname
         map_element "suffix", to: :suffix
         map_element "fn", to: :fn
-        map_element "tbx:entailedTerm", to: :tbx_entailed_term
+        map_element "entailedTerm", to: :tbx_entailed_term
         map_element "xref", to: :xref
       end
     end

@@ -125,7 +125,7 @@ module Sts
         map_element "milestone-end", to: :milestone_end
         map_element "milestone-start", to: :milestone_start
         map_element "fn", to: :fn
-        map_element "tbx:entailedTerm", to: :tbx_entailed_term
+        map_element "entailedTerm", to: :tbx_entailed_term
       end
     end
 
@@ -229,7 +229,7 @@ module Sts
         map_element "milestone-start", to: :milestone_start
         map_element "fn", to: :fn
         map_element "target", to: :target
-        map_element "tbx:entailedTerm", to: :tbx_entailed_term
+        map_element "entailedTerm", to: :tbx_entailed_term
       end
     end
   end

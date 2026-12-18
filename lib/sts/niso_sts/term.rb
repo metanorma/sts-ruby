@@ -19,7 +19,6 @@ module Sts
       attribute :xref, ::Sts::TbxIsoTml::Xref, collection: true
       attribute :std, ::Sts::NisoSts::ReferenceStandard, collection: true
       attribute :ext_link, ::Sts::NisoSts::ExtLink
-      attribute :entailed_term, ::Sts::TbxIsoTml::EntailedTerm
       attribute :sub, ::Sts::NisoSts::Sub, collection: true
       attribute :sup, ::Sts::NisoSts::Sup, collection: true
       attribute :sc, ::Sts::NisoSts::Sc, collection: true
@@ -105,7 +104,6 @@ module Sts
         map_element "inline-formula", to: :inline_formula
         map_element "disp-formula", to: :disp_formula
         map_element "ext-link", to: :ext_link
-        map_element "entailedTerm", to: :entailed_term
         map_element "uri", to: :uri
         map_element "std", to: :std
         map_element "xref", to: :xref
@@ -135,14 +133,14 @@ module Sts
         map_element "private-char", to: :private_char
         map_element "chem-struct", to: :chem_struct
         map_element "tex-math", to: :tex_math
-        map_element "mml:math", to: :mml_math
+        map_element "math", to: :mml_math
         map_element "abbrev", to: :abbrev
         map_element "index-term", to: :index_term
         map_element "index-term-range-end", to: :index_term_range_end
         map_element "milestone-end", to: :milestone_end
         map_element "milestone-start", to: :milestone_start
         map_element "fn", to: :fn
-        map_element "tbx:entailedTerm", to: :tbx_entailed_term
+        map_element "entailedTerm", to: :tbx_entailed_term
         map_element "disp-formula-group", to: :disp_formula_group
         map_element "array", to: :array
         map_element "code", to: :code

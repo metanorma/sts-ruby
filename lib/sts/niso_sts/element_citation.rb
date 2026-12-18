@@ -249,7 +249,7 @@ module Sts
         map_element "year", to: :year
         map_element "fn", to: :fn
         map_element "target", to: :target
-        map_element "tbx:entailedTerm", to: :tbx_entailed_term
+        map_element "entailedTerm", to: :tbx_entailed_term
         map_element "xref", to: :xref
         map_element "sub", to: :sub
         map_element "sup", to: :sup

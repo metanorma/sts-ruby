@@ -8,7 +8,7 @@ module Sts
       attribute :std_id, :string
       attribute :content, :string, collection: true
       attribute :std_ref, ::Sts::NisoSts::StandardRef, collection: true
-      attribute :title, :string
+      attribute :title, ::Sts::NisoSts::Title
       attribute :custom_type, :string
       attribute :hreflang, :string
       attribute :use_type, :string

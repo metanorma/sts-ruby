@@ -58,7 +58,6 @@ module Sts
       attribute :normative_example, ::Sts::NisoSts::NormativeExample,
                 collection: true
       attribute :notes_group, ::Sts::NisoSts::NotesGroup, collection: true
-      attribute :mml_math, ::Mml::V3::Math, collection: true
       attribute :array, ::Sts::NisoSts::SectionArray, collection: true
       attribute :code, ::Sts::NisoSts::Code, collection: true
       attribute :media, ::Sts::NisoSts::Media, collection: true
@@ -120,7 +119,6 @@ module Sts
         map_element "non-normative-example", to: :non_normative_example
         map_element "normative-example", to: :normative_example
         map_element "notes-group", to: :notes_group
-        map_element "mml:math", to: :mml_math
         map_element "array", to: :array
         map_element "code", to: :code
         map_element "media", to: :media

@@ -24,7 +24,6 @@ RSpec.describe Sts do
   end
 
   it "round-trips TBX-ISO-TML example file" do
-    pending "metanorma/sts-ruby#98: tbx:entailedTerm round-trip gap"
     doc = File.read(tbx_example_file_formatted)
     parsed = Sts::NisoSts::Standard.from_xml(doc)
     generated = parsed.to_xml(

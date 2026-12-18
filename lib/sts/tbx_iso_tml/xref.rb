@@ -7,7 +7,7 @@ module Sts
       attribute :ref_type, :string
       attribute :rid, :string
       attribute :value, :string
-      attribute :sup, ::Sts::TbxIsoTml::Sup
+      attribute :sup, ::Sts::NisoSts::Sup
 
       xml do
         element "xref"
