@@ -256,7 +256,7 @@ module Sts
         map_element "version", to: :version
         map_element "volume-id", to: :volume_id
         map_element "volume-series", to: :volume_series
-        map_element "tbx:entailedTerm", to: :tbx_entailed_term
+        map_element "entailedTerm", to: :tbx_entailed_term
       end
     end
   end

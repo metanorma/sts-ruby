@@ -102,7 +102,7 @@ module Sts
         map_element "disp-formula", to: :disp_formula
         map_element "disp-formula-group", to: :disp_formula_group
         map_element "tex-math", to: :tex_math
-        map_element "mml:math", to: :mml_math
+        map_element "math", to: :mml_math
         map_element "related-article", to: :related_article
         map_element "related-object", to: :related_object
         map_element "disp-quote", to: :disp_quote

@@ -26,7 +26,6 @@ module Sts
       attribute :xref, ::Sts::TbxIsoTml::Xref, collection: true
       attribute :std, ::Sts::NisoSts::ReferenceStandard, collection: true
       attribute :ext_link, ::Sts::NisoSts::ExtLink, collection: true
-      attribute :entailed_term, ::Sts::TbxIsoTml::EntailedTerm, collection: true
       attribute :sub, ::Sts::NisoSts::Sub, collection: true
       attribute :sup, ::Sts::NisoSts::Sup, collection: true
       attribute :sc, ::Sts::NisoSts::Sc, collection: true
@@ -126,7 +125,6 @@ module Sts
         map_element "inline-formula", to: :inline_formula
         map_element "disp-formula", to: :disp_formula
         map_element "ext-link", to: :ext_link
-        map_element "entailedTerm", to: :entailed_term
         map_element "uri", to: :uri
         map_element "std", to: :std
         map_element "xref", to: :xref
@@ -181,7 +179,7 @@ module Sts
         map_element "inline-media", to: :inline_media
         map_element "private-char", to: :private_char
         map_element "tex-math", to: :tex_math
-        map_element "mml:math", to: :mml_math
+        map_element "math", to: :mml_math
         map_element "abbrev", to: :abbrev
         map_element "index-term", to: :index_term
         map_element "index-term-range-end", to: :index_term_range_end
@@ -192,7 +190,7 @@ module Sts
         map_element "speech", to: :speech
         map_element "statement", to: :statement
         map_element "verse-group", to: :verse_group
-        map_element "tbx:entailedTerm", to: :tbx_entailed_term
+        map_element "entailedTerm", to: :tbx_entailed_term
       end
     end
   end

@@ -10,7 +10,6 @@ module Sts
       attribute :specific_use, :string
       attribute :xml_lang, :string
       attribute :label, ::Sts::NisoSts::Label
-      attribute :term_entry, ::Sts::TbxIsoTml::TermEntry, collection: true
       attribute :term_display, ::Sts::NisoSts::TermDisplay, collection: true
       attribute :editing_instruction, ::Sts::NisoSts::EditingInstruction,
                 collection: true
@@ -73,9 +72,8 @@ module Sts
 
         map_element "label", to: :label
         map_element "term-display", to: :term_display
-        map_element "termEntry", to: :term_entry
         map_element "editing-instruction", to: :editing_instruction
-        map_element "tbx:termEntry", to: :tbx_term_entry
+        map_element "termEntry", to: :tbx_term_entry
         map_element "p", to: :p
         map_element "address", to: :address
         map_element "alternatives", to: :alternatives
@@ -101,7 +99,7 @@ module Sts
         map_element "def-list", to: :def_list
         map_element "list", to: :list
         map_element "tex-math", to: :tex_math
-        map_element "mml:math", to: :mml_math
+        map_element "math", to: :mml_math
         map_element "related-article", to: :related_article
         map_element "related-object", to: :related_object
         map_element "disp-quote", to: :disp_quote

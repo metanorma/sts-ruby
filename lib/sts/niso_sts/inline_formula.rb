@@ -37,7 +37,6 @@ module Sts
       attribute :inline_media, ::Sts::NisoSts::InlineMedia, collection: true
       attribute :chem_struct, ::Sts::NisoSts::ChemStruct, collection: true
       attribute :tex_math, ::Sts::NisoSts::TexMath, collection: true
-      attribute :mml_math, ::Mml::V3::Math, collection: true
 
       xml do
         element "inline-formula"
@@ -76,7 +75,6 @@ module Sts
         map_element "inline-media", to: :inline_media
         map_element "chem-struct", to: :chem_struct
         map_element "tex-math", to: :tex_math
-        map_element "mml:math", to: :mml_math
       end
     end
   end

@@ -168,7 +168,7 @@ module Sts
         map_element "def-list", to: :def_list
         map_element "list", to: :list
         map_element "tex-math", to: :tex_math
-        map_element "mml:math", to: :mml_math
+        map_element "math", to: :mml_math
         map_element "abbrev", to: :abbrev
         map_element "index-term", to: :index_term
         map_element "index-term-range-end", to: :index_term_range_end
@@ -181,7 +181,7 @@ module Sts
         map_element "statement", to: :statement
         map_element "verse-group", to: :verse_group
         map_element "fn", to: :fn
-        map_element "tbx:entailedTerm", to: :tbx_entailed_term
+        map_element "entailedTerm", to: :tbx_entailed_term
         map_element "xref", to: :xref
         map_element "break", to: :break
         map_element "sub", to: :sub

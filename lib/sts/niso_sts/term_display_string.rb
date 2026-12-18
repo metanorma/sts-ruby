@@ -78,7 +78,7 @@ module Sts
         map_element "inline-code", to: :inline_code
         map_element "inline-media", to: :inline_media
         map_element "tex-math", to: :tex_math
-        map_element "mml:math", to: :mml_math
+        map_element "math", to: :mml_math
         map_element "named-content", to: :named_content
         map_element "styled-content", to: :styled_content
         map_element "sub", to: :sub

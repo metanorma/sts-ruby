@@ -6,7 +6,7 @@ module Sts
       attribute :term, ::Sts::TbxIsoTml::Term
       attribute :pos, ::Sts::TbxIsoTml::PartOfSpeech
       attribute :id, :string
-      attribute :usage_note, :string
+      attribute :usage_note, ::Sts::TbxIsoTml::UsageNote
       attribute :normative_authorization, ::Sts::TbxIsoTml::NormativeAuthorization
       attribute :geographical_usage, ::Sts::TbxIsoTml::GeographicalUsage
       attribute :grammatical_gender, ::Sts::TbxIsoTml::GrammaticalGender

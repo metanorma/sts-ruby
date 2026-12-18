@@ -64,7 +64,7 @@ module Sts
         map_element "institution", to: :institution
         map_element "institution-wrap", to: :institution_wrap
         map_element "fn", to: :fn
-        map_element "tbx:entailedTerm", to: :tbx_entailed_term
+        map_element "entailedTerm", to: :tbx_entailed_term
         map_element "xref", to: :xref
       end
     end

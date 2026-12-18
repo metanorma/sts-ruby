@@ -44,7 +44,7 @@ module Sts
         map_element "table", to: :table
         map_element "textual-form", to: :textual_form
         map_element "tex-math", to: :tex_math
-        map_element "mml:math", to: :mml_math
+        map_element "math", to: :mml_math
         map_attribute "id", to: :id
         map_attribute "xml:base", to: :xml_base
         map_attribute "originator", to: :originator

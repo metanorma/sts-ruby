@@ -10,6 +10,7 @@ module Sts
 
       xml do
         element "usageNote"
+        namespace ::Sts::Namespaces::TbxNamespace
         mixed_content
 
         map_attribute "id", to: :id

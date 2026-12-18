@@ -112,14 +112,14 @@ module Sts
         map_element "private-char", to: :private_char
         map_element "chem-struct", to: :chem_struct
         map_element "tex-math", to: :tex_math
-        map_element "mml:math", to: :mml_math
+        map_element "math", to: :mml_math
         map_element "abbrev", to: :abbrev
         map_element "index-term", to: :index_term
         map_element "index-term-range-end", to: :index_term_range_end
         map_element "milestone-end", to: :milestone_end
         map_element "milestone-start", to: :milestone_start
         map_element "fn", to: :fn
-        map_element "tbx:entailedTerm", to: :tbx_entailed_term
+        map_element "entailedTerm", to: :tbx_entailed_term
         map_element "std-ref", to: :std_ref
       end
     end
