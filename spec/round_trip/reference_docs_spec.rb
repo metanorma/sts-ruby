@@ -8,6 +8,15 @@ REFERENCE_DOCS_PATH = File.expand_path(
   __dir__,
 )
 
+# Documents whose round-trip loses a processing instruction nested in
+# <graphic> (or moves it). The PIs survive elsewhere; only these are dropped.
+# Remove an entry once the upstream lutaml-model/moxml fix is released.
+PENDING_FILES = {
+  "C070908e.xml" => "PI inside <graphic> lost on round-trip (upstream issue pending)",
+  "iso_std_iso_ts_10303-15_ed-1_v1_en.xml" => "PI inside <graphic> lost on round-trip (upstream issue pending)",
+  "iso_std_iso_ts_10303-18_ed-1_v1_en.xml" => "PI inside <graphic> lost on round-trip (upstream issue pending)",
+}.freeze
+
 RSpec.describe "Reference document round-trips" do
   reference_docs = Dir.glob(File.join(REFERENCE_DOCS_PATH, "**", "*.xml"))
 
@@ -26,6 +35,8 @@ RSpec.describe "Reference document round-trips" do
       end
 
       it "round-trips without data loss" do
+        pending PENDING_FILES[basename] if PENDING_FILES.key?(basename)
+
         parsed = standard_class.from_xml(doc)
         generated = parsed.to_xml(
           pretty: true,
@@ -33,11 +44,7 @@ RSpec.describe "Reference document round-trips" do
           encoding: "utf-8",
         )
 
-        # Strip processing instructions — lutaml-model drops them during parse
-        # Preserve XML declaration (<?xml ...?>) — only strip actual PIs
-        original = doc.gsub(/<\?(?!xml)[^?]*\?>/, "")
-
-        expect(generated).to be_xml_equivalent_to(original)
+        expect(generated).to be_xml_equivalent_to(doc)
       end
     end
   end
