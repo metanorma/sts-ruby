@@ -17,3 +17,6 @@ gem "simplecov", require: false
 # Moxml's XSD layer lazily requires rexml (lutaml/moxml#669); Ruby 4 no
 # longer ships it as a default gem.
 gem "rexml"
+# Moxml no longer depends on nokogiri, but it falls back to its adapter for
+# serialising the large reference documents the specs round-trip.
+gem "nokogiri"
