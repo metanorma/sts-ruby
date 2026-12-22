@@ -21,4 +21,13 @@ RSpec.describe "sts.gemspec dependency bounds" do # rubocop:disable RSpec/Descri
   it "still accepts mml releases that work with lutaml 0.12.x" do
     expect(mml_requirement).to be_satisfied_by(Gem::Version.new("2.4.14"))
   end
+
+  # Moxml no longer depends on nokogiri, yet it falls back to its nokogiri
+  # adapter when no other adapter is usable (moxml lib/moxml/config.rb), so
+  # every from_xml/to_xml in lib/ needs nokogiri at runtime.
+  it "declares nokogiri as a runtime dependency for moxml's fallback adapter" do
+    runtime = gemspec.runtime_dependencies.map(&:name)
+
+    expect(runtime).to include("nokogiri")
+  end
 end

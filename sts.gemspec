@@ -35,6 +35,10 @@ Gem::Specification.new do |spec|
   # released lutaml defines. Drop the exclusion once mml raises its lutaml
   # floor or lutaml ships that method.
   spec.add_dependency "mml", "~> 2.4.0", "!= 2.4.16"
+  # Moxml no longer depends on nokogiri but falls back to its nokogiri
+  # adapter when no other adapter is usable, so parsing and serialising
+  # need it at runtime.
+  spec.add_dependency "nokogiri", ">= 1.16"
 
   # spec.add_dependency "thor"
   spec.metadata["rubygems_mfa_required"] = "true"
