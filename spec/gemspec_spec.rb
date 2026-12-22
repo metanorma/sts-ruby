@@ -1,0 +1,24 @@
+# frozen_string_literal: true
+
+require "spec_helper"
+
+RSpec.describe "sts.gemspec dependency bounds" do
+  let(:gemspec) do
+    Gem::Specification.load(File.expand_path("../sts.gemspec", __dir__))
+  end
+  let(:mml_requirement) do
+    gemspec.dependencies.find { |dep| dep.name == "mml" }.requirement
+  end
+
+  # mml 2.4.16 calls Lutaml::Model::GlobalContext.publish_snapshot!
+  # (lib/mml/definition_time_types.rb:69), which no released lutaml 0.12.x
+  # defines, so loading Mml::V3 raises NoMethodError and every NisoSts spec
+  # fails to load.
+  it "excludes mml 2.4.16, which needs a lutaml API that is not released" do
+    expect(mml_requirement).not_to be_satisfied_by(Gem::Version.new("2.4.16"))
+  end
+
+  it "still accepts mml releases that work with lutaml 0.12.x" do
+    expect(mml_requirement).to be_satisfied_by(Gem::Version.new("2.4.14"))
+  end
+end

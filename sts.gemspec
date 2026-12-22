@@ -31,7 +31,10 @@ Gem::Specification.new do |spec|
 
   spec.add_dependency "bigdecimal"
   spec.add_dependency "lutaml", "~> 0.12.20"
-  spec.add_dependency "mml", "~> 2.4.0"
+  # mml 2.4.16 calls Lutaml::Model::GlobalContext.publish_snapshot!, which no
+  # released lutaml defines. Drop the exclusion once mml raises its lutaml
+  # floor or lutaml ships that method.
+  spec.add_dependency "mml", "~> 2.4.0", "!= 2.4.16"
 
   # spec.add_dependency "thor"
   spec.metadata["rubygems_mfa_required"] = "true"
