@@ -2,7 +2,7 @@
 
 require "spec_helper"
 
-RSpec.describe "sts.gemspec dependency bounds" do
+RSpec.describe "sts.gemspec dependency bounds" do # rubocop:disable RSpec/DescribeClass
   let(:gemspec) do
     Gem::Specification.load(File.expand_path("../sts.gemspec", __dir__))
   end

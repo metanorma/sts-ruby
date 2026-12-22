@@ -33,11 +33,7 @@ RSpec.describe "Reference document round-trips" do
           encoding: "utf-8",
         )
 
-        # Strip processing instructions — lutaml-model drops them during parse
-        # Preserve XML declaration (<?xml ...?>) — only strip actual PIs
-        original = doc.gsub(/<\?(?!xml)[^?]*\?>/, "")
-
-        expect(generated).to be_xml_equivalent_to(original)
+        expect(generated).to be_xml_equivalent_to(doc)
       end
     end
   end
