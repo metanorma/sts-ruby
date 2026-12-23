@@ -27,7 +27,19 @@ RSpec.describe Sts do
       script << "print(RUBY_VERSION.start_with?('3.') ? " \
                 "ractor.take : ractor.value)\n"
 
-      out, err, status = Open3.capture3(RbConfig.ruby, "-Ilib", "-e", script)
+      # lutaml-model builds a model's transformation rules recursively and
+      # the ISOSTS content closure is recursive, so a fresh worker thread
+      # needs several hundred KB of stack. A Ractor thread gets 1 MB of
+      # machine stack by default (Windows ruby.exe's main thread has 4 MB),
+      # which overflows, so give the child's worker thread some room.
+      env = {
+        "RUBY_THREAD_MACHINE_STACK_SIZE" => (8 * 1024 * 1024).to_s,
+        "RUBY_THREAD_VM_STACK_SIZE" => (8 * 1024 * 1024).to_s,
+      }
+
+      out, err, status = Open3.capture3(
+        env, RbConfig.ruby, "-Ilib", "-e", script
+      )
       raise "#{err}#{out}" unless status.success?
 
       out
