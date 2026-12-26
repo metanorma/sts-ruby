@@ -24,6 +24,15 @@ RSpec.describe Sts do
     end
   end
 
+  describe Sts::NisoSts::ProcessingMeta do
+    it "serializes mathml-version before math-representation" do
+      xml = described_class.new(mathml_version: "3.0",
+                                math_representation: "mathml").to_xml
+      expect(xml.index('mathml-version="3.0"'))
+        .to be < xml.index('math-representation="mathml"')
+    end
+  end
+
   describe Sts::TbxIsoTml::Xref do
     it "writes and reads custom-type" do
       xref = described_class.new(
