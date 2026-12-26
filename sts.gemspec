@@ -30,7 +30,7 @@ Gem::Specification.new do |spec|
   spec.require_paths = ["lib"]
 
   spec.add_dependency "bigdecimal"
-  spec.add_dependency "lutaml", "~> 0.12.20"
+  spec.add_dependency "lutaml", "~> 0.12.48"
   # mml 2.4.16 calls Lutaml::Model::GlobalContext.publish_snapshot!, which no
   # released lutaml defines. Drop the exclusion once mml raises its lutaml
   # floor or lutaml ships that method.
