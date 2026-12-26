@@ -21,11 +21,13 @@ module Sts
       xml do
         element "standard"
         ordered
+        # MathML and XLink are declared on <standard> whether or not the
+        # document uses them (the NISO STS interchange form); TBX is
+        # declared where a terminology section uses it.
         namespace_scope [
-          ::Mml::Namespace,
-          ::Mml::Namespace,
+          { namespace: ::Mml::Namespace, declare: :always },
           ::Sts::Namespaces::TbxNamespace,
-          ::Lutaml::Xml::W3c::XlinkNamespace,
+          { namespace: ::Lutaml::Xml::W3c::XlinkNamespace, declare: :always },
         ]
 
         map_attribute "id", to: :id
