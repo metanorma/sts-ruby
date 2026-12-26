@@ -17,6 +17,11 @@ RSpec.describe Sts do
       xml = std.to_xml
       expect(xml.index("<processing-meta")).to be < xml.index("<front")
     end
+
+    it "serializes xml:lang before dtd-version" do
+      xml = described_class.new(xml_lang: "en", dtd_version: "1.2").to_xml
+      expect(xml.index('xml:lang="en"')).to be < xml.index('dtd-version="1.2"')
+    end
   end
 
   describe Sts::TbxIsoTml::Xref do
