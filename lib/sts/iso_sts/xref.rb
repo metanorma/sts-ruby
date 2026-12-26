@@ -6,6 +6,7 @@ module Sts
       attribute :alt, :string
       attribute :id, :string
       attribute :ref_type, :string
+      attribute :custom_type, :string
       attribute :rid, :string
       attribute :specific_use, :string
       attribute :xml_lang, :string
@@ -23,6 +24,8 @@ module Sts
         map_attribute "alt", to: :alt
         map_attribute "id", to: :id
         map_attribute "ref-type", to: :ref_type
+        # Names the target kind when ref-type is "custom" (NISO STS).
+        map_attribute "custom-type", to: :custom_type
         map_attribute "rid", to: :rid
         map_attribute "specific-use", to: :specific_use
         map_attribute "xml:lang", to: :xml_lang

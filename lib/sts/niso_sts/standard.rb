@@ -36,10 +36,12 @@ module Sts
         map_attribute "xml:base", to: :xml_base
         map_attribute "specific-use", to: :specific_use
         map_attribute "xml:lang", to: :xml_lang
+        # NISO STS 1.2 sequence: processing-meta?, front, body, back* — a
+        # built model serializes in mapping order, so processing-meta leads.
+        map_element "processing-meta", to: :processing_meta
         map_element "front", to: :front
         map_element "body", to: :body
         map_element "back", to: :back
-        map_element "processing-meta", to: :processing_meta
       end
     end
   end
