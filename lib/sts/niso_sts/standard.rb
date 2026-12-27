@@ -21,23 +21,29 @@ module Sts
       xml do
         element "standard"
         ordered
+        # MathML and XLink are declared on <standard> whether or not the
+        # document uses them (the NISO STS interchange form); TBX is
+        # declared where a terminology section uses it.
         namespace_scope [
-          ::Mml::Namespace,
-          ::Mml::Namespace,
+          { namespace: ::Mml::Namespace, declare: :always },
           ::Sts::Namespaces::TbxNamespace,
-          ::Lutaml::Xml::W3c::XlinkNamespace,
+          { namespace: ::Lutaml::Xml::W3c::XlinkNamespace, declare: :always },
         ]
 
         map_attribute "id", to: :id
         map_attribute "lang", to: :lang
+        # xml:lang follows lang so a built model keeps the conventional
+        # attribute order (xml:lang before dtd-version).
+        map_attribute "xml:lang", to: :xml_lang
         map_attribute "dtd-version", to: :dtd_version
         map_attribute "xml:base", to: :xml_base
         map_attribute "specific-use", to: :specific_use
-        map_attribute "xml:lang", to: :xml_lang
+        # NISO STS 1.2 sequence: processing-meta?, front, body, back* — a
+        # built model serializes in mapping order, so processing-meta leads.
+        map_element "processing-meta", to: :processing_meta
         map_element "front", to: :front
         map_element "body", to: :body
         map_element "back", to: :back
-        map_element "processing-meta", to: :processing_meta
       end
     end
   end

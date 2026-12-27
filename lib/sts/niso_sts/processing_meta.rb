@@ -103,8 +103,10 @@ module Sts
         map_attribute "tagset-family", to: :tagset_family
         map_attribute "base-tagset", to: :base_tagset
         map_attribute "table-model", to: :table_model
-        map_attribute "math-representation", to: :math_representation
+        # mathml-version precedes math-representation: the serialized
+        # attribute order the authored NISO STS outputs use.
         map_attribute "mathml-version", to: :mathml_version
+        map_attribute "math-representation", to: :math_representation
         map_attribute "terminology-model", to: :terminology_model
         map_attribute "xml:base", to: :xml_base
         map_element "restricted-by", to: :restricted_by

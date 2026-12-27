@@ -5,6 +5,8 @@ module Sts
     class LangSet < Lutaml::Model::Serializable
       attribute :id, :string
       attribute :lang, Lutaml::Xml::W3c::XmlLangType
+      # TBX ISO-TML spells the language on <langSet> as xml:lang.
+      attribute :xml_lang, :string
       attribute :definition, ::Sts::TbxIsoTml::Definition, collection: true
       attribute :note, ::Sts::TbxIsoTml::Note, collection: true
       attribute :example, ::Sts::TbxIsoTml::Example, collection: true
@@ -24,6 +26,7 @@ module Sts
         namespace ::Sts::Namespaces::TbxNamespace
 
         map_attribute "lang", to: :lang
+        map_attribute "xml:lang", to: :xml_lang
         # Declaration order drives built-model serialization: the NISO STS
         # langSet content model puts subjectField BEFORE the tig sequence.
         map_element "subjectField", to: :subject_field
