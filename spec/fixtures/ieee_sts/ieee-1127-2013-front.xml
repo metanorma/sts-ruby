@@ -1,0 +1,491 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<standard xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:tbx="urn:iso:std:iso:30042:ed-1" xmlns:ali="http://www.niso.org/schemas/ali/1.0/" dtd-version="IEEE-2.0" revision="yes">
+<front>
+<std-meta>
+<title-wrap>
+<main>IEEE Guide for the Design, Construction, and Operation of Electric Power Substations for Community Acceptance and Environmental Compatibility</main><full/></title-wrap>
+<std-ident>
+<std-id-group>
+<std-id std-id-type="doi"/>
+<std-id std-id-type="full">IEEE Std 1127-2013</std-id>
+<std-id std-id-type="std-num">1127-2013</std-id>
+<std-id std-id-type="std-num-tm">1127&#x2122;-2013</std-id>
+<std-id std-id-type="norm"/>
+<std-id std-id-type="full-tm">IEEE Std 1127&#x2122;-2013</std-id>
+</std-id-group>
+<isbn publication-format="online" specific-use="ISBN-13">978-0-7381-8880-5</isbn>
+<isbn publication-format="print" specific-use="ISBN-13">978-0-7381-8881-2</isbn></std-ident>
+<content-language/>
+<std-ref/>
+<doc-ref/>
+<pub-date date-type="published" iso-8601-date="2014-01-30">30 January 2014</pub-date><release-date/>
+<comm-ref>
+</comm-ref>
+<page-count count="0"/>
+<counts>
+<fig-count count="2"/>
+<table-count count="2"/>
+<equation-count count="9"/>
+<ref-count count="25"/></counts>
+<std-xref type="revises">
+<std-ref>(Revision of IEEE&#x00A0;Std&#x00A0;1127-1998)</std-ref>
+</std-xref>
+<permissions>
+<copyright-statement>Copyright &#x00A9; 2014 by The Institute of Electrical and Electronics Engineers, Inc. All rights reserved. Published 30 January 2014. Printed in the United States of America.</copyright-statement>
+<copyright-year>2014</copyright-year>
+<copyright-holder>IEEE</copyright-holder>
+<license>
+<license-p>IEEE, National Electrical Safety Code, and NESC are registered trademarks in the U.S. Patent &amp; Trademark Office, owned by The Institute of Electrical and Electronics Engineers, Incorporated.</license-p>
+<license-p>
+<supplementary-material>
+<p>IEEE prohibits discrimination, harassment, and bullying. <break/>For more information, visit <ext-link ext-link-type="uri" xlink:href="http://www.ieee.org/web/aboutus/whatis/policies/p9-26.html">http://www.ieee.org/web/aboutus/whatis/policies/p9-26.html</ext-link>.</p>
+<p>No part of this publication may be reproduced in any form, in an electronic retrieval system or otherwise, without the prior written permission of the publisher.</p></supplementary-material></license-p>
+</license></permissions>
+<abstract abstract-type="short">
+<p>Significant community acceptance and environmental compatibility items to be considered during the planning and design phases, the construction period, and the operation of electric supply substations are identified, and ways to address these concerns to obtain community acceptance and environmental compatibility are documented. On-site generation and telecommunication facilities are not considered.</p>
+</abstract>
+<kwd-group kwd-group-type="AuthorFree"><kwd>A-weighted sound level</kwd><kwd>commercial zone</kwd><kwd>community involvement</kwd><kwd>hazardous material</kwd><kwd>IEEE&#x00A0;1127&#x2122;</kwd><kwd>industrial zone</kwd><kwd>noise</kwd><kwd>permitting process</kwd><kwd>residential zone</kwd><kwd>wetlands</kwd></kwd-group>
+<xplore-article-id/>
+<xplore-issue/>
+<xplore-pub-id/>
+<product-num publication-format="online">STD98512</product-num>
+<product-num publication-format="print">STDPD98512</product-num>
+<contrib-group content-type="Working Group">
+<contrib id="contrib1" contrib-type="chair"><name-alternatives><string-name><given-names>Diane</given-names><surname>Watkins</surname></string-name></name-alternatives><role><italic>Chair</italic></role></contrib>
+<contrib id="contrib2" contrib-type="vice-chair"><name-alternatives><string-name><given-names>Joseph</given-names><surname>Gravelle</surname></string-name></name-alternatives><role><italic>Vice Chair</italic></role></contrib>
+<contrib id="contrib3" contrib-type="member"><name-alternatives><string-name><given-names>Michael</given-names><surname>Chavis</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib4" contrib-type="member"><name-alternatives><string-name><given-names>W. Bruce</given-names><surname>Dietzman</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib5" contrib-type="member"><name-alternatives><string-name><given-names>Alan</given-names><surname>Gaetz</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib6" contrib-type="member"><name-alternatives><string-name><given-names>Charles</given-names><surname>Haahr</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib7" contrib-type="member"><name-alternatives><string-name><given-names>David</given-names><surname>Harris</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib8" contrib-type="member"><name-alternatives><string-name><given-names>Charles</given-names><surname>McShane</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib9" contrib-type="member"><name-alternatives><string-name><given-names>Donnie</given-names><surname>Moreau</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib10" contrib-type="member"><name-alternatives><string-name><given-names>Mike</given-names><surname>Noori</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib11" contrib-type="member"><name-alternatives><string-name><given-names>John</given-names><surname>Randolph</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib12" contrib-type="member"><name-alternatives><string-name><given-names>Hamid</given-names><surname>Sharifnia</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib13" contrib-type="member"><name-alternatives><string-name><given-names>James</given-names><surname>Sosinski</surname></string-name></name-alternatives></contrib>
+</contrib-group>
+<contrib-group content-type="individual balloting committee">
+<contrib id="contrib14" contrib-type="member"><name-alternatives><string-name><given-names>Ali</given-names><surname>Al Awazi</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib15" contrib-type="member"><name-alternatives><string-name><given-names>Thomas</given-names><surname>Barnes</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib16" contrib-type="member"><name-alternatives><string-name><given-names>W. J. (Bill)</given-names><surname>Bergman</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib17" contrib-type="member"><name-alternatives><string-name><given-names>Wallace</given-names><surname>Binder</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib18" contrib-type="member"><name-alternatives><string-name><given-names>Michael</given-names><surname>Bio</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib19" contrib-type="member"><name-alternatives><string-name><given-names>William</given-names><surname>Byrd</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib20" contrib-type="member"><name-alternatives><string-name><given-names>Thomas</given-names><surname>Callsen</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib21" contrib-type="member"><name-alternatives><string-name><given-names>Robert</given-names><surname>Christman</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib22" contrib-type="member"><name-alternatives><string-name><given-names>Randy</given-names><surname>Clelland</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib23" contrib-type="member"><name-alternatives><string-name><given-names>Ray</given-names><surname>Davis</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib24" contrib-type="member"><name-alternatives><string-name><given-names>W. Bruce</given-names><surname>Dietzman</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib25" contrib-type="member"><name-alternatives><string-name><given-names>Gary</given-names><surname>Donner</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib26" contrib-type="member"><name-alternatives><string-name><given-names>David</given-names><surname>Giegel</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib27" contrib-type="member"><name-alternatives><string-name><given-names>Jalal</given-names><surname>Gohari</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib28" contrib-type="member"><name-alternatives><string-name><given-names>James</given-names><surname>Graham</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib29" contrib-type="member"><name-alternatives><string-name><given-names>Joseph</given-names><surname>Gravelle</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib30" contrib-type="member"><name-alternatives><string-name><given-names>Randall C.</given-names><surname>Groves</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib31" contrib-type="member"><name-alternatives><string-name><given-names>Charles</given-names><surname>Haahr</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib32" contrib-type="member"><name-alternatives><string-name><given-names>Charles</given-names><surname>Hand</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib33" contrib-type="member"><name-alternatives><string-name><given-names>David</given-names><surname>Harris</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib34" contrib-type="member"><name-alternatives><string-name><given-names>Lee</given-names><surname>Herron</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib35" contrib-type="member"><name-alternatives><string-name><given-names>Gary</given-names><surname>Heuston</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib36" contrib-type="member"><name-alternatives><string-name><given-names>Gael</given-names><surname>Kennedy</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib37" contrib-type="member"><name-alternatives><string-name><given-names>Yuri</given-names><surname>Khersonsky</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib38" contrib-type="member"><name-alternatives><string-name><given-names>James</given-names><surname>Kinney</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib39" contrib-type="member"><name-alternatives><string-name><given-names>Hermann</given-names><surname>Koch</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib40" contrib-type="member"><name-alternatives><string-name><given-names>Jim</given-names><surname>Kulchisky</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib41" contrib-type="member"><name-alternatives><string-name><given-names>Saumen</given-names><surname>Kundu</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib42" contrib-type="member"><name-alternatives><string-name><given-names>Chung-Yiu</given-names><surname>Lam</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib43" contrib-type="member"><name-alternatives><string-name><given-names>Benjamin</given-names><surname>Lanz</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib44" contrib-type="member"><name-alternatives><string-name><given-names>Debra</given-names><surname>Longtin</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib45" contrib-type="member"><name-alternatives><string-name><given-names>Jorge</given-names><surname>Marquez</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib46" contrib-type="member"><name-alternatives><string-name><given-names>Charles</given-names><surname>McShane</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib47" contrib-type="member"><name-alternatives><string-name><given-names>Daleep</given-names><surname>Mohla</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib48" contrib-type="member"><name-alternatives><string-name><given-names>Georges</given-names><surname>Montillet</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib49" contrib-type="member"><name-alternatives><string-name><given-names>Donnie</given-names><surname>Moreau</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib50" contrib-type="member"><name-alternatives><string-name><given-names>Kimberly</given-names><surname>Mosley</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib51" contrib-type="member"><name-alternatives><string-name><given-names>Jerry</given-names><surname>Murphy</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib52" contrib-type="member"><name-alternatives><string-name><given-names>Michael</given-names><surname>Newman</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib53" contrib-type="member"><name-alternatives><string-name><given-names>Joe</given-names><surname>Nims</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib54" contrib-type="member"><name-alternatives><string-name><given-names>Gearoid</given-names><surname>O&#x2019;hEidhin</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib55" contrib-type="member"><name-alternatives><string-name><given-names>Lorraine</given-names><surname>Padden</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib56" contrib-type="member"><name-alternatives><string-name><given-names>Thomas</given-names><surname>Proios</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib57" contrib-type="member"><name-alternatives><string-name><given-names>Moises</given-names><surname>Ramos</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib58" contrib-type="member"><name-alternatives><string-name><given-names>John</given-names><surname>Randolph</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib59" contrib-type="member"><name-alternatives><string-name><given-names>Michael</given-names><surname>Roberts</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib60" contrib-type="member"><name-alternatives><string-name><given-names>Anne-Ma</given-names><surname>Sahazizian</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib61" contrib-type="member"><name-alternatives><string-name><given-names>Bartien</given-names><surname>Sayogo</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib62" contrib-type="member"><name-alternatives><string-name><given-names>Hamid</given-names><surname>Sharifnia</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib63" contrib-type="member"><name-alternatives><string-name><given-names>Devki</given-names><surname>Sharma</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib64" contrib-type="member"><name-alternatives><string-name><given-names>David</given-names><surname>Singleton</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib65" contrib-type="member"><name-alternatives><string-name><given-names>James</given-names><surname>Smith</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib66" contrib-type="member"><name-alternatives><string-name><given-names>Jerry</given-names><surname>Smith</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib67" contrib-type="member"><name-alternatives><string-name><given-names>John</given-names><surname>Spare</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib68" contrib-type="member"><name-alternatives><string-name><given-names>Gary</given-names><surname>Stoedter</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib69" contrib-type="member"><name-alternatives><string-name><given-names>Michael</given-names><surname>Swearingen</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib70" contrib-type="member"><name-alternatives><string-name><given-names>Malcolm</given-names><surname>Thaden</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib71" contrib-type="member"><name-alternatives><string-name><given-names>John</given-names><surname>Toth</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib72" contrib-type="member"><name-alternatives><string-name><given-names>John</given-names><surname>Vergis</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib73" contrib-type="member"><name-alternatives><string-name><given-names>Jane</given-names><surname>Verner</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib74" contrib-type="member"><name-alternatives><string-name><given-names>Diane</given-names><surname>Watkins</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib75" contrib-type="member"><name-alternatives><string-name><given-names>Yingli</given-names><surname>Wen</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib76" contrib-type="member"><name-alternatives><string-name><given-names>Donald</given-names><surname>Wengerter</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib77" contrib-type="member"><name-alternatives><string-name><given-names>Kenneth</given-names><surname>White</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib78" contrib-type="member"><name-alternatives><string-name><given-names>Jonathan</given-names><surname>Woodworth</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib79" contrib-type="member"><name-alternatives><string-name><given-names>Roland</given-names><surname>Youngberg</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib80" contrib-type="member"><name-alternatives><string-name><given-names>Luis</given-names><surname>Zambrano</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib81" contrib-type="member"><name-alternatives><string-name><given-names>Daidi</given-names><surname>Zhong</surname></string-name></name-alternatives></contrib>
+</contrib-group>
+<contrib-group content-type="IEEE-SA Standards Board">
+<contrib id="contrib82" contrib-type="chair"><name-alternatives><string-name><given-names>John</given-names><surname>Kulick</surname></string-name></name-alternatives><role><italic>Chair</italic></role></contrib>
+<contrib id="contrib83" contrib-type="vice-chair"><name-alternatives><string-name><given-names>David J.</given-names><surname>Law</surname></string-name></name-alternatives><role><italic>Vice Chair</italic></role></contrib>
+<contrib id="contrib84" contrib-type="past-chair"><name-alternatives><string-name><given-names>Richard H.</given-names><surname>Hulett</surname></string-name></name-alternatives><role><italic>Past Chair</italic></role></contrib>
+<contrib id="contrib85" contrib-type="-secretary"><name-alternatives><string-name><given-names>Konstantinos</given-names><surname>Karachalios</surname></string-name></name-alternatives><role><italic>Secretary</italic></role></contrib>
+<contrib id="contrib86" contrib-type="member"><name-alternatives><string-name><given-names>Masayuki</given-names><surname>Ariyoshi</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib87" contrib-type="member"><name-alternatives><string-name><given-names>Peter</given-names><surname>Balma</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib88" contrib-type="member"><name-alternatives><string-name><given-names>Farooq</given-names><surname>Bari</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib89" contrib-type="member"><name-alternatives><string-name><given-names>Ted</given-names><surname>Burse</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib90" contrib-type="member"><name-alternatives><string-name><given-names>Stephen</given-names><surname>Dukes</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib91" contrib-type="member"><name-alternatives><string-name><given-names>Jean-Philippe</given-names><surname>Faure</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib92" contrib-type="member"><name-alternatives><string-name><given-names>Alexander</given-names><surname>Gelman</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib93" contrib-type="member"><name-alternatives><string-name><given-names>Mark</given-names><surname>Halpin</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib94" contrib-type="member"><name-alternatives><string-name><given-names>Gary</given-names><surname>Hoffman</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib95" contrib-type="member"><name-alternatives><string-name><given-names>Paul</given-names><surname>Houz&#x00E9;</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib96" contrib-type="member"><name-alternatives><string-name><given-names>Jim</given-names><surname>Hughes</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib97" contrib-type="member"><name-alternatives><string-name><given-names>Michael</given-names><surname>Janezic</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib98" contrib-type="member" emeritus="yes"><name-alternatives><string-name><given-names>Joseph L.</given-names><surname>Koepfinger</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib99" contrib-type="member"><name-alternatives><string-name><given-names>Oleg</given-names><surname>Logvinov</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib100" contrib-type="member"><name-alternatives><string-name><given-names>Ron</given-names><surname>Petersen</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib101" contrib-type="member"><name-alternatives><string-name><given-names>Gary</given-names><surname>Robinson</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib102" contrib-type="member"><name-alternatives><string-name><given-names>Jon Walter</given-names><surname>Rosdahl</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib103" contrib-type="member"><name-alternatives><string-name><given-names>Adrian</given-names><surname>Stephens</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib104" contrib-type="member"><name-alternatives><string-name><given-names>Peter</given-names><surname>Sutherland</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib105" contrib-type="member"><name-alternatives><string-name><given-names>Yatin</given-names><surname>Trivedi</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib106" contrib-type="member"><name-alternatives><string-name><given-names>Phil</given-names><surname>Winston</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib107" contrib-type="member"><name-alternatives><string-name><given-names>Yu</given-names><surname>Yuan</surname></string-name></name-alternatives></contrib>
+</contrib-group>
+<publisher>
+<publisher-name>The Institute of Electrical and Electronics Engineers, Inc.</publisher-name>
+<publisher-loc>3 Park Avenue, New York, NY 10016-5997, USA</publisher-loc>
+</publisher>
+<std-sponsor>Sponsor 
+<committee>Substations Committee</committee> of the 
+<society>IEEE Power and Energy Society</society>
+</std-sponsor>
+<approval>
+<approval-date date-type="received" iso-8601-date="2013-12-11">
+<day>11</day>
+<month>December</month>
+<year>2013</year>
+</approval-date>
+<std-org-name>IEEE-SA Standards Board</std-org-name>
+</approval>
+</std-meta>
+<notes>
+<sec>
+<title>Important Notices and Disclaimers Concerning IEEE Standards Documents</title>
+<p>IEEE documents are made available for use subject to important notices and legal disclaimers. These notices and disclaimers, or a reference to this page, appear in all standards and may be found under the heading &#x201C;Important Notice&#x201D; or &#x201C;Important Notices and Disclaimers Concerning IEEE Standards Documents.&#x201D;</p>
+<sec>
+<title>Notice and Disclaimer of Liability Concerning the Use of IEEE Standards Documents</title>
+<p>IEEE Standards documents (standards, recommended practices, and guides), both full-use and trial-use, are developed within IEEE Societies and the Standards Coordinating Committees of the IEEE Standards Association (&#x201C;IEEE-SA&#x201D;) Standards Board. IEEE (&#x201C;the Institute&#x201D;) develops its standards through a consensus development process, approved by the American National Standards Institute (&#x201C;ANSI&#x201D;), which brings together volunteers representing varied viewpoints and interests to achieve the final product. Volunteers are not necessarily members of the Institute and participate without compensation from IEEE. While IEEE administers the process and establishes rules to promote fairness in the consensus development process, IEEE does not independently evaluate, test, or verify the accuracy of any of the information or the soundness of any judgments contained in its standards.</p>
+<p>IEEE does not warrant or represent the accuracy or content of the material contained in its standards, and expressly disclaims all warranties (express, implied and statutory) not included in this or any other document relating to the standard, including, but not limited to, the warranties of: merchantability; fitness for a particular purpose; non-infringement; and quality, accuracy, effectiveness, currency, or completeness of material. In addition, IEEE disclaims any and all conditions relating to: results; and workmanlike effort. IEEE standards documents are supplied &#x201C;AS IS&#x201D; and &#x201C;WITH ALL FAULTS.&#x201D;</p>
+<p>Use of an IEEE standard is wholly voluntary. The existence of an IEEE standard does not imply that there are no other ways to produce, test, measure, purchase, market, or provide other goods and services related to the scope of the IEEE standard. Furthermore, the viewpoint expressed at the time a standard is approved and issued is subject to change brought about through developments in the state of the art and comments received from users of the standard.</p>
+<p>In publishing and making its standards available, IEEE is not suggesting or rendering professional or other services for, or on behalf of, any person or entity nor is IEEE undertaking to perform any duty owed by any other person or entity to another. Any person utilizing any IEEE Standards document, should rely upon his or her own independent judgment in the exercise of reasonable care in any given circumstances or, as appropriate, seek the advice of a competent professional in determining the appropriateness of a given IEEE standard.</p>
+<p>IN NO EVENT SHALL IEEE BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO: PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE PUBLICATION, USE OF, OR RELIANCE UPON ANY STANDARD, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE AND REGARDLESS OF WHETHER SUCH DAMAGE WAS FORESEEABLE.</p>
+</sec>
+<sec>
+<title>Translations</title>
+<p>The IEEE consensus development process involves the review of documents in English only. In the event that an IEEE standard is translated, only the English version published by IEEE should be considered the approved IEEE standard.</p>
+</sec>
+<sec>
+<title>Official statements</title>
+<p>A statement, written or oral, that is not processed in accordance with the IEEE-SA Standards Board Operations Manual shall not be considered or inferred to be the official position of IEEE or any of its committees and shall not be considered to be, or be relied upon as, a formal position of IEEE. At lectures, symposia, seminars, or educational courses, an individual presenting information on IEEE standards shall make it clear that his or her views should be considered the personal views of that individual rather than the formal position of IEEE.</p>
+</sec>
+<sec>
+<title>Comments on standards</title>
+<p>Comments for revision of IEEE Standards documents are welcome from any interested party, regardless of membership affiliation with IEEE. However, IEEE does not provide consulting information or advice pertaining to IEEE Standards documents. Suggestions for changes in documents should be in the form of a proposed change of text, together with appropriate supporting comments. Since IEEE standards represent a consensus of concerned interests, it is important that any responses to comments and questions also receive the concurrence of a balance of interests. For this reason, IEEE and the members of its societies and Standards Coordinating Committees are not able to provide an instant response to comments or questions except in those cases where the matter has previously been addressed. For the same reason, IEEE does not respond to interpretation requests. Any person who would like to participate in revisions to an IEEE standard is welcome to join the relevant IEEE working group.</p>
+<p>Comments on standards should be submitted to the following address:</p>
+<list list-type="simple">
+<list-item><p><address><addr-line>Secretary, IEEE-SA Standards Board</addr-line><addr-line>445 Hoes Lane</addr-line><addr-line>Piscataway, NJ 08854 <country>USA</country></addr-line></address></p>
+</list-item>
+</list>
+</sec>
+<sec>
+<title>Laws and regulations</title>
+<p>Users of IEEE Standards documents should consult all applicable laws and regulations. Compliance with the provisions of any IEEE Standards document does not imply compliance to any applicable regulatory requirements. Implementers of the standard are responsible for observing or referring to the applicable regulatory requirements. IEEE does not, by the publication of its standards, intend to urge action that is not in compliance with applicable laws, and these documents may not be construed as doing so.</p>
+</sec>
+<sec>
+<title>Copyrights</title>
+<p>IEEE draft and approved standards are copyrighted by IEEE under US and international copyright laws. They are made available by IEEE and are adopted for a wide variety of both public and private uses. These include both use, by reference, in laws and regulations, and use in private self-regulation, standardization, and the promotion of engineering practices and methods. By making these documents available for use and adoption by public authorities and private users, IEEE does not waive any rights in copyright to the documents.</p>
+</sec>
+<sec>
+<title>Photocopies</title>
+<p>Subject to payment of the appropriate fee, IEEE will grant users a limited, non-exclusive license to photocopy portions of any individual standard for company or organizational internal use or individual, non-commercial use only. To arrange for payment of licensing fees, please contact Copyright Clearance Center, Customer Service, 222 Rosewood Drive, Danvers, MA 01923 USA; +1 978 750 8400. Permission to photocopy portions of any individual standard for educational classroom use can also be obtained through the Copyright Clearance Center.</p>
+</sec>
+<sec>
+<title>Updating of IEEE Standards documents</title>
+<p>Users of IEEE Standards documents should be aware that these documents may be superseded at any time by the issuance of new editions or may be amended from time to time through the issuance of amendments, corrigenda, or errata. An official IEEE document at any point in time consists of the current edition of the document together with any amendments, corrigenda, or errata then in effect.</p>
+<p>Every IEEE standard is subjected to review at least every 10 years. When a document is more than 10 years old and has not undergone a revision process, it is reasonable to conclude that its contents, although still of some value, do not wholly reflect the present state of the art. Users are cautioned to check to determine that they have the latest edition of any IEEE standard.</p>
+<p>In order to determine whether a given document is the current edition and whether it has been amended through the issuance of amendments, corrigenda, or errata, visit the IEEE-SA Website at <ext-link ext-link-type="uri" xlink:href="http://ieeexplore.ieee.org/xpl/standards.jsp">https://ieeexplore.ieee.org/xpl/standards.jsp</ext-link> or contact IEEE at the address listed previously. For more information about the IEEE SA or IEEE&#x2019;s standards development process, visit the IEEE-SA Website at <uri>http://standards.ieee.org</uri>.</p>
+</sec>
+<sec>
+<title>Errata</title>
+<p><ext-link ext-link-type="uri" xlink:href="http://standards.ieee.org/findstds/errata/index.html">Errata</ext-link>, if any, for all IEEE standards can be accessed on the IEEE-SA Website at the following URL: <uri>http://standards.ieee.org/findstds/errata/index.html</uri>. Users are encouraged to check this URL for errata periodically.</p>
+</sec>
+<sec>
+<title>Patents</title>
+<p>Attention is called to the possibility that implementation of this standard may require use of subject matter covered by patent rights. By publication of this standard, no position is taken by the IEEE with respect to the existence or validity of any patent rights in connection therewith. If a patent holder or patent applicant has filed a statement of assurance via an Accepted Letter of Assurance, then the statement is listed on the IEEE-SA Website at <ext-link ext-link-type="uri" xlink:href="http://standards.ieee.org/about/sasb/patcom/patents.html">https://standards.ieee.org/about/sasb/patcom/patents.html</ext-link>. Letters of Assurance may indicate whether the Submitter is willing or unwilling to grant licenses under patent rights without compensation or under reasonable rates, with reasonable terms and conditions that are demonstrably free of any unfair discrimination to applicants desiring to obtain such licenses.</p>
+<p>Essential Patent Claims may exist for which a Letter of Assurance has not been received. The IEEE is not responsible for identifying Essential Patent Claims for which a license may be required, for conducting inquiries into the legal validity or scope of Patents Claims, or determining whether any licensing terms or conditions provided in connection with submission of a Letter of Assurance, if any, or in any licensing agreements are reasonable or non-discriminatory. Users of this standard are expressly advised that determination of the validity of any patent rights, and the risk of infringement of such rights, is entirely their own responsibility. Further information may be obtained from the IEEE Standards Association.</p>
+</sec>
+</sec></notes>
+<sec sec-type="participants1">
+<title>Participants</title>
+<sec sec-type="participants-sec">
+<title/>
+<p>At the time this IEEE guide was completed, the Community Acceptance Working Group had the following membership:</p>
+<list list-content="officers" list-type="simple">
+<list-item><p><xref ref-type="contrib" rid="contrib1">Diane Watkins, <italic>Chair</italic></xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib2">Joseph Gravelle, <italic>Vice Chair</italic></xref></p>
+</list-item>
+</list>
+<list list-type="simple">
+<list-item><p><xref ref-type="contrib" rid="contrib3">Michael Chavis</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib4">W. Bruce Dietzman</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib5">Alan Gaetz</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib6">Charles Haahr</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib7">David Harris</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib8">Charles McShane</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib9">Donnie Moreau</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib10">Mike Noori</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib11">John Randolph</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib12">Hamid Sharifnia</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib13">James Sosinski</xref></p>
+</list-item>
+</list>
+</sec>
+<sec sec-type="participants-sec">
+<title/>
+<p>The following members of the individual balloting committee voted on this guide. Balloters may have voted for approval, disapproval, or abstention.</p>
+<list list-type="simple">
+<list-item><p><xref ref-type="contrib" rid="contrib14">Ali Al Awazi</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib15">Thomas Barnes</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib16">W. J. (Bill) Bergman</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib17">Wallace Binder</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib18">Michael Bio</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib19">William Byrd</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib20">Thomas Callsen</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib21">Robert Christman</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib22">Randy Clelland</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib23">Ray Davis</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib24">W. Bruce Dietzman</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib25">Gary Donner</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib26">David Giegel</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib27">Jalal Gohari</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib28">James Graham</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib29">Joseph Gravelle</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib30">Randall C. Groves</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib31">Charles Haahr</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib32">Charles Hand</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib33">David Harris</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib34">Lee Herron</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib35">Gary Heuston</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib36">Gael Kennedy</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib37">Yuri Khersonsky</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib38">James Kinney</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib39">Hermann Koch</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib40">Jim Kulchisky</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib41">Saumen Kundu</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib42">Chung-Yiu Lam</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib43">Benjamin Lanz</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib44">Debra Longtin</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib45">Jorge Marquez</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib46">Charles McShane</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib47">Daleep Mohla</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib48">Georges Montillet</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib49">Donnie Moreau</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib50">Kimberly Mosley</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib51">Jerry Murphy</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib52">Michael Newman</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib53">Joe Nims</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib54">Gearoid O&#x2019;hEidhin</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib55">Lorraine Padden</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib56">Thomas Proios</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib57">Moises Ramos</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib58">John Randolph</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib59">Michael Roberts</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib60">Anne-Ma Sahazizian</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib61">Bartien Sayogo</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib62">Hamid Sharifnia</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib63">Devki Sharma</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib64">David Singleton</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib65">James Smith</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib66">Jerry Smith</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib67">John Spare</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib68">Gary Stoedter</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib69">Michael Swearingen</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib70">Malcolm Thaden</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib71">John Toth</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib72">John Vergis</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib73">Jane Verner</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib74">Diane Watkins</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib75">Yingli Wen</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib76">Donald Wengerter</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib77">Kenneth White</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib78">Jonathan Woodworth</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib79">Roland Youngberg</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib80">Luis Zambrano</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib81">Daidi Zhong</xref></p>
+</list-item>
+</list>
+</sec>
+<sec sec-type="participants-sec">
+<title/>
+<p>When the IEEE-SA Standards Board approved this guide on 11 December 2013, it had the following membership:</p>
+<list list-content="officers" list-type="simple">
+<list-item><p><xref ref-type="contrib" rid="contrib82">John Kulick, <italic>Chair</italic></xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib83">David J. Law, <italic>Vice Chair</italic></xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib84">Richard H. Hulett, <italic>Past Chair</italic></xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib85">Konstantinos Karachalios, <italic>Secretary</italic></xref></p>
+</list-item>
+</list>
+<list list-type="simple">
+<list-item><p><xref ref-type="contrib" rid="contrib86">Masayuki Ariyoshi</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib87">Peter Balma</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib88">Farooq Bari</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib89">Ted Burse</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib90">Stephen Dukes</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib91">Jean-Philippe Faure</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib92">Alexander Gelman</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib93">Mark Halpin</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib94">Gary Hoffman</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib95">Paul Houz&#x00E9;</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib96">Jim Hughes</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib97">Michael Janezic</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib98">Joseph L. Koepfinger*</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib99">Oleg Logvinov</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib100">Ron Petersen</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib101">Gary Robinson</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib102">Jon Walter Rosdahl</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib103">Adrian Stephens</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib104">Peter Sutherland</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib105">Yatin Trivedi</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib106">Phil Winston</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib107">Yu Yuan</xref></p>
+</list-item>
+</list>
+</sec>
+</sec>
+<sec id="front-intro1">
+<title>Introduction</title>
+<boxed-text>
+<p>This introduction is not part of <mixed-citation publication-type="standard"><std><std-ref type="short">IEEE&#x00A0;Std&#x00A0;1127-2013</std-ref></std></mixed-citation>, IEEE Guide for the Design, Construction, and Operation of Electric Power Substations for Community Acceptance and Environmental Compatibility.</p>
+</boxed-text>
+<p><mixed-citation publication-type="standard"><std><std-ref type="short">IEEE&#x00A0;Std&#x00A0;1127-2013</std-ref></std></mixed-citation> was revised by members of Working Group E1 and is under the sponsorship of the Transmission and Distribution Substations Operations Subcommittee of the Substations Committee of the IEEE Power and Energy Society. This guide provides guidance and information to substation engineers on factors to consider for the public acceptance and environmental compatibility of electric substations. Major changes in this revision include reformatting of the document so that community involvement is discussed under each phase of project development instead of a stand-alone clause. The site-selection clause <break/>(<xref ref-type="sec" rid="sec4">Clause&#x00A0;4</xref>) has also been significantly expanded. Finally, a separate design clause (<xref ref-type="sec" rid="sec6">Clause&#x00A0;6</xref>) has been added.</p>
+<sec>
+<title>Acknowledgments</title>
+<p><xref ref-type="table" rid="table2">Table&#x00A0;2</xref> of this standard is printed with permission from BBN Corporation.</p>
+</sec>
+</sec>
+</front>
+</standard>

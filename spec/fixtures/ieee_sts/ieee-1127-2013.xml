@@ -1,0 +1,1699 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE standard PUBLIC "-//IEEE//DTD IEEE Standards DTD with MathML 3.0 v2.0 20230831//EN" "IEEE-standards-2-0-mathml3.dtd">
+<standard xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:tbx="urn:iso:std:iso:30042:ed-1" xmlns:ali="http://www.niso.org/schemas/ali/1.0/" dtd-version="IEEE-2.0" revision="yes">
+<front>
+<std-meta>
+<title-wrap>
+<main>IEEE Guide for the Design, Construction, and Operation of Electric Power Substations for Community Acceptance and Environmental Compatibility</main><full/></title-wrap>
+<std-ident>
+<std-id-group>
+<std-id std-id-type="doi"/>
+<std-id std-id-type="full">IEEE Std 1127-2013</std-id>
+<std-id std-id-type="std-num">1127-2013</std-id>
+<std-id std-id-type="std-num-tm">1127&#x2122;-2013</std-id>
+<std-id std-id-type="norm"/>
+<std-id std-id-type="full-tm">IEEE Std 1127&#x2122;-2013</std-id>
+</std-id-group>
+<isbn publication-format="online" specific-use="ISBN-13">978-0-7381-8880-5</isbn>
+<isbn publication-format="print" specific-use="ISBN-13">978-0-7381-8881-2</isbn></std-ident>
+<content-language/>
+<std-ref/>
+<doc-ref/>
+<pub-date date-type="published" iso-8601-date="2014-01-30">30 January 2014</pub-date><release-date/>
+<comm-ref>
+</comm-ref>
+<page-count count="0"/>
+<counts>
+<fig-count count="2"/>
+<table-count count="2"/>
+<equation-count count="9"/>
+<ref-count count="25"/></counts>
+<std-xref type="revises">
+<std-ref>(Revision of IEEE&#x00A0;Std&#x00A0;1127-1998)</std-ref>
+</std-xref>
+<permissions>
+<copyright-statement>Copyright &#x00A9; 2014 by The Institute of Electrical and Electronics Engineers, Inc. All rights reserved. Published 30 January 2014. Printed in the United States of America.</copyright-statement>
+<copyright-year>2014</copyright-year>
+<copyright-holder>IEEE</copyright-holder>
+<license>
+<license-p>IEEE, National Electrical Safety Code, and NESC are registered trademarks in the U.S. Patent &amp; Trademark Office, owned by The Institute of Electrical and Electronics Engineers, Incorporated.</license-p>
+<license-p>
+<supplementary-material>
+<p>IEEE prohibits discrimination, harassment, and bullying. <break/>For more information, visit <ext-link ext-link-type="uri" xlink:href="http://www.ieee.org/web/aboutus/whatis/policies/p9-26.html">http://www.ieee.org/web/aboutus/whatis/policies/p9-26.html</ext-link>.</p>
+<p>No part of this publication may be reproduced in any form, in an electronic retrieval system or otherwise, without the prior written permission of the publisher.</p></supplementary-material></license-p>
+</license></permissions>
+<abstract abstract-type="short">
+<p>Significant community acceptance and environmental compatibility items to be considered during the planning and design phases, the construction period, and the operation of electric supply substations are identified, and ways to address these concerns to obtain community acceptance and environmental compatibility are documented. On-site generation and telecommunication facilities are not considered.</p>
+</abstract>
+<kwd-group kwd-group-type="AuthorFree"><kwd>A-weighted sound level</kwd><kwd>commercial zone</kwd><kwd>community involvement</kwd><kwd>hazardous material</kwd><kwd>IEEE&#x00A0;1127&#x2122;</kwd><kwd>industrial zone</kwd><kwd>noise</kwd><kwd>permitting process</kwd><kwd>residential zone</kwd><kwd>wetlands</kwd></kwd-group>
+<xplore-article-id/>
+<xplore-issue/>
+<xplore-pub-id/>
+<product-num publication-format="online">STD98512</product-num>
+<product-num publication-format="print">STDPD98512</product-num>
+<contrib-group content-type="Working Group">
+<contrib id="contrib1" contrib-type="chair"><name-alternatives><string-name><given-names>Diane</given-names><surname>Watkins</surname></string-name></name-alternatives><role><italic>Chair</italic></role></contrib>
+<contrib id="contrib2" contrib-type="vice-chair"><name-alternatives><string-name><given-names>Joseph</given-names><surname>Gravelle</surname></string-name></name-alternatives><role><italic>Vice Chair</italic></role></contrib>
+<contrib id="contrib3" contrib-type="member"><name-alternatives><string-name><given-names>Michael</given-names><surname>Chavis</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib4" contrib-type="member"><name-alternatives><string-name><given-names>W. Bruce</given-names><surname>Dietzman</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib5" contrib-type="member"><name-alternatives><string-name><given-names>Alan</given-names><surname>Gaetz</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib6" contrib-type="member"><name-alternatives><string-name><given-names>Charles</given-names><surname>Haahr</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib7" contrib-type="member"><name-alternatives><string-name><given-names>David</given-names><surname>Harris</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib8" contrib-type="member"><name-alternatives><string-name><given-names>Charles</given-names><surname>McShane</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib9" contrib-type="member"><name-alternatives><string-name><given-names>Donnie</given-names><surname>Moreau</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib10" contrib-type="member"><name-alternatives><string-name><given-names>Mike</given-names><surname>Noori</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib11" contrib-type="member"><name-alternatives><string-name><given-names>John</given-names><surname>Randolph</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib12" contrib-type="member"><name-alternatives><string-name><given-names>Hamid</given-names><surname>Sharifnia</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib13" contrib-type="member"><name-alternatives><string-name><given-names>James</given-names><surname>Sosinski</surname></string-name></name-alternatives></contrib>
+</contrib-group>
+<contrib-group content-type="individual balloting committee">
+<contrib id="contrib14" contrib-type="member"><name-alternatives><string-name><given-names>Ali</given-names><surname>Al Awazi</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib15" contrib-type="member"><name-alternatives><string-name><given-names>Thomas</given-names><surname>Barnes</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib16" contrib-type="member"><name-alternatives><string-name><given-names>W. J. (Bill)</given-names><surname>Bergman</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib17" contrib-type="member"><name-alternatives><string-name><given-names>Wallace</given-names><surname>Binder</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib18" contrib-type="member"><name-alternatives><string-name><given-names>Michael</given-names><surname>Bio</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib19" contrib-type="member"><name-alternatives><string-name><given-names>William</given-names><surname>Byrd</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib20" contrib-type="member"><name-alternatives><string-name><given-names>Thomas</given-names><surname>Callsen</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib21" contrib-type="member"><name-alternatives><string-name><given-names>Robert</given-names><surname>Christman</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib22" contrib-type="member"><name-alternatives><string-name><given-names>Randy</given-names><surname>Clelland</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib23" contrib-type="member"><name-alternatives><string-name><given-names>Ray</given-names><surname>Davis</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib24" contrib-type="member"><name-alternatives><string-name><given-names>W. Bruce</given-names><surname>Dietzman</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib25" contrib-type="member"><name-alternatives><string-name><given-names>Gary</given-names><surname>Donner</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib26" contrib-type="member"><name-alternatives><string-name><given-names>David</given-names><surname>Giegel</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib27" contrib-type="member"><name-alternatives><string-name><given-names>Jalal</given-names><surname>Gohari</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib28" contrib-type="member"><name-alternatives><string-name><given-names>James</given-names><surname>Graham</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib29" contrib-type="member"><name-alternatives><string-name><given-names>Joseph</given-names><surname>Gravelle</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib30" contrib-type="member"><name-alternatives><string-name><given-names>Randall C.</given-names><surname>Groves</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib31" contrib-type="member"><name-alternatives><string-name><given-names>Charles</given-names><surname>Haahr</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib32" contrib-type="member"><name-alternatives><string-name><given-names>Charles</given-names><surname>Hand</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib33" contrib-type="member"><name-alternatives><string-name><given-names>David</given-names><surname>Harris</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib34" contrib-type="member"><name-alternatives><string-name><given-names>Lee</given-names><surname>Herron</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib35" contrib-type="member"><name-alternatives><string-name><given-names>Gary</given-names><surname>Heuston</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib36" contrib-type="member"><name-alternatives><string-name><given-names>Gael</given-names><surname>Kennedy</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib37" contrib-type="member"><name-alternatives><string-name><given-names>Yuri</given-names><surname>Khersonsky</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib38" contrib-type="member"><name-alternatives><string-name><given-names>James</given-names><surname>Kinney</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib39" contrib-type="member"><name-alternatives><string-name><given-names>Hermann</given-names><surname>Koch</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib40" contrib-type="member"><name-alternatives><string-name><given-names>Jim</given-names><surname>Kulchisky</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib41" contrib-type="member"><name-alternatives><string-name><given-names>Saumen</given-names><surname>Kundu</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib42" contrib-type="member"><name-alternatives><string-name><given-names>Chung-Yiu</given-names><surname>Lam</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib43" contrib-type="member"><name-alternatives><string-name><given-names>Benjamin</given-names><surname>Lanz</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib44" contrib-type="member"><name-alternatives><string-name><given-names>Debra</given-names><surname>Longtin</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib45" contrib-type="member"><name-alternatives><string-name><given-names>Jorge</given-names><surname>Marquez</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib46" contrib-type="member"><name-alternatives><string-name><given-names>Charles</given-names><surname>McShane</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib47" contrib-type="member"><name-alternatives><string-name><given-names>Daleep</given-names><surname>Mohla</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib48" contrib-type="member"><name-alternatives><string-name><given-names>Georges</given-names><surname>Montillet</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib49" contrib-type="member"><name-alternatives><string-name><given-names>Donnie</given-names><surname>Moreau</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib50" contrib-type="member"><name-alternatives><string-name><given-names>Kimberly</given-names><surname>Mosley</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib51" contrib-type="member"><name-alternatives><string-name><given-names>Jerry</given-names><surname>Murphy</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib52" contrib-type="member"><name-alternatives><string-name><given-names>Michael</given-names><surname>Newman</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib53" contrib-type="member"><name-alternatives><string-name><given-names>Joe</given-names><surname>Nims</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib54" contrib-type="member"><name-alternatives><string-name><given-names>Gearoid</given-names><surname>O&#x2019;hEidhin</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib55" contrib-type="member"><name-alternatives><string-name><given-names>Lorraine</given-names><surname>Padden</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib56" contrib-type="member"><name-alternatives><string-name><given-names>Thomas</given-names><surname>Proios</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib57" contrib-type="member"><name-alternatives><string-name><given-names>Moises</given-names><surname>Ramos</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib58" contrib-type="member"><name-alternatives><string-name><given-names>John</given-names><surname>Randolph</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib59" contrib-type="member"><name-alternatives><string-name><given-names>Michael</given-names><surname>Roberts</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib60" contrib-type="member"><name-alternatives><string-name><given-names>Anne-Ma</given-names><surname>Sahazizian</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib61" contrib-type="member"><name-alternatives><string-name><given-names>Bartien</given-names><surname>Sayogo</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib62" contrib-type="member"><name-alternatives><string-name><given-names>Hamid</given-names><surname>Sharifnia</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib63" contrib-type="member"><name-alternatives><string-name><given-names>Devki</given-names><surname>Sharma</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib64" contrib-type="member"><name-alternatives><string-name><given-names>David</given-names><surname>Singleton</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib65" contrib-type="member"><name-alternatives><string-name><given-names>James</given-names><surname>Smith</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib66" contrib-type="member"><name-alternatives><string-name><given-names>Jerry</given-names><surname>Smith</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib67" contrib-type="member"><name-alternatives><string-name><given-names>John</given-names><surname>Spare</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib68" contrib-type="member"><name-alternatives><string-name><given-names>Gary</given-names><surname>Stoedter</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib69" contrib-type="member"><name-alternatives><string-name><given-names>Michael</given-names><surname>Swearingen</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib70" contrib-type="member"><name-alternatives><string-name><given-names>Malcolm</given-names><surname>Thaden</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib71" contrib-type="member"><name-alternatives><string-name><given-names>John</given-names><surname>Toth</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib72" contrib-type="member"><name-alternatives><string-name><given-names>John</given-names><surname>Vergis</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib73" contrib-type="member"><name-alternatives><string-name><given-names>Jane</given-names><surname>Verner</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib74" contrib-type="member"><name-alternatives><string-name><given-names>Diane</given-names><surname>Watkins</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib75" contrib-type="member"><name-alternatives><string-name><given-names>Yingli</given-names><surname>Wen</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib76" contrib-type="member"><name-alternatives><string-name><given-names>Donald</given-names><surname>Wengerter</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib77" contrib-type="member"><name-alternatives><string-name><given-names>Kenneth</given-names><surname>White</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib78" contrib-type="member"><name-alternatives><string-name><given-names>Jonathan</given-names><surname>Woodworth</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib79" contrib-type="member"><name-alternatives><string-name><given-names>Roland</given-names><surname>Youngberg</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib80" contrib-type="member"><name-alternatives><string-name><given-names>Luis</given-names><surname>Zambrano</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib81" contrib-type="member"><name-alternatives><string-name><given-names>Daidi</given-names><surname>Zhong</surname></string-name></name-alternatives></contrib>
+</contrib-group>
+<contrib-group content-type="IEEE-SA Standards Board">
+<contrib id="contrib82" contrib-type="chair"><name-alternatives><string-name><given-names>John</given-names><surname>Kulick</surname></string-name></name-alternatives><role><italic>Chair</italic></role></contrib>
+<contrib id="contrib83" contrib-type="vice-chair"><name-alternatives><string-name><given-names>David J.</given-names><surname>Law</surname></string-name></name-alternatives><role><italic>Vice Chair</italic></role></contrib>
+<contrib id="contrib84" contrib-type="past-chair"><name-alternatives><string-name><given-names>Richard H.</given-names><surname>Hulett</surname></string-name></name-alternatives><role><italic>Past Chair</italic></role></contrib>
+<contrib id="contrib85" contrib-type="-secretary"><name-alternatives><string-name><given-names>Konstantinos</given-names><surname>Karachalios</surname></string-name></name-alternatives><role><italic>Secretary</italic></role></contrib>
+<contrib id="contrib86" contrib-type="member"><name-alternatives><string-name><given-names>Masayuki</given-names><surname>Ariyoshi</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib87" contrib-type="member"><name-alternatives><string-name><given-names>Peter</given-names><surname>Balma</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib88" contrib-type="member"><name-alternatives><string-name><given-names>Farooq</given-names><surname>Bari</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib89" contrib-type="member"><name-alternatives><string-name><given-names>Ted</given-names><surname>Burse</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib90" contrib-type="member"><name-alternatives><string-name><given-names>Stephen</given-names><surname>Dukes</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib91" contrib-type="member"><name-alternatives><string-name><given-names>Jean-Philippe</given-names><surname>Faure</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib92" contrib-type="member"><name-alternatives><string-name><given-names>Alexander</given-names><surname>Gelman</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib93" contrib-type="member"><name-alternatives><string-name><given-names>Mark</given-names><surname>Halpin</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib94" contrib-type="member"><name-alternatives><string-name><given-names>Gary</given-names><surname>Hoffman</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib95" contrib-type="member"><name-alternatives><string-name><given-names>Paul</given-names><surname>Houz&#x00E9;</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib96" contrib-type="member"><name-alternatives><string-name><given-names>Jim</given-names><surname>Hughes</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib97" contrib-type="member"><name-alternatives><string-name><given-names>Michael</given-names><surname>Janezic</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib98" contrib-type="member" emeritus="yes"><name-alternatives><string-name><given-names>Joseph L.</given-names><surname>Koepfinger</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib99" contrib-type="member"><name-alternatives><string-name><given-names>Oleg</given-names><surname>Logvinov</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib100" contrib-type="member"><name-alternatives><string-name><given-names>Ron</given-names><surname>Petersen</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib101" contrib-type="member"><name-alternatives><string-name><given-names>Gary</given-names><surname>Robinson</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib102" contrib-type="member"><name-alternatives><string-name><given-names>Jon Walter</given-names><surname>Rosdahl</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib103" contrib-type="member"><name-alternatives><string-name><given-names>Adrian</given-names><surname>Stephens</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib104" contrib-type="member"><name-alternatives><string-name><given-names>Peter</given-names><surname>Sutherland</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib105" contrib-type="member"><name-alternatives><string-name><given-names>Yatin</given-names><surname>Trivedi</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib106" contrib-type="member"><name-alternatives><string-name><given-names>Phil</given-names><surname>Winston</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib107" contrib-type="member"><name-alternatives><string-name><given-names>Yu</given-names><surname>Yuan</surname></string-name></name-alternatives></contrib>
+</contrib-group>
+<publisher>
+<publisher-name>The Institute of Electrical and Electronics Engineers, Inc.</publisher-name>
+<publisher-loc>3 Park Avenue, New York, NY 10016-5997, USA</publisher-loc>
+</publisher>
+<std-sponsor>Sponsor 
+<committee>Substations Committee</committee> of the 
+<society>IEEE Power and Energy Society</society>
+</std-sponsor>
+<approval>
+<approval-date date-type="received" iso-8601-date="2013-12-11">
+<day>11</day>
+<month>December</month>
+<year>2013</year>
+</approval-date>
+<std-org-name>IEEE-SA Standards Board</std-org-name>
+</approval>
+</std-meta>
+<notes>
+<sec>
+<title>Important Notices and Disclaimers Concerning IEEE Standards Documents</title>
+<p>IEEE documents are made available for use subject to important notices and legal disclaimers. These notices and disclaimers, or a reference to this page, appear in all standards and may be found under the heading &#x201C;Important Notice&#x201D; or &#x201C;Important Notices and Disclaimers Concerning IEEE Standards Documents.&#x201D;</p>
+<sec>
+<title>Notice and Disclaimer of Liability Concerning the Use of IEEE Standards Documents</title>
+<p>IEEE Standards documents (standards, recommended practices, and guides), both full-use and trial-use, are developed within IEEE Societies and the Standards Coordinating Committees of the IEEE Standards Association (&#x201C;IEEE-SA&#x201D;) Standards Board. IEEE (&#x201C;the Institute&#x201D;) develops its standards through a consensus development process, approved by the American National Standards Institute (&#x201C;ANSI&#x201D;), which brings together volunteers representing varied viewpoints and interests to achieve the final product. Volunteers are not necessarily members of the Institute and participate without compensation from IEEE. While IEEE administers the process and establishes rules to promote fairness in the consensus development process, IEEE does not independently evaluate, test, or verify the accuracy of any of the information or the soundness of any judgments contained in its standards.</p>
+<p>IEEE does not warrant or represent the accuracy or content of the material contained in its standards, and expressly disclaims all warranties (express, implied and statutory) not included in this or any other document relating to the standard, including, but not limited to, the warranties of: merchantability; fitness for a particular purpose; non-infringement; and quality, accuracy, effectiveness, currency, or completeness of material. In addition, IEEE disclaims any and all conditions relating to: results; and workmanlike effort. IEEE standards documents are supplied &#x201C;AS IS&#x201D; and &#x201C;WITH ALL FAULTS.&#x201D;</p>
+<p>Use of an IEEE standard is wholly voluntary. The existence of an IEEE standard does not imply that there are no other ways to produce, test, measure, purchase, market, or provide other goods and services related to the scope of the IEEE standard. Furthermore, the viewpoint expressed at the time a standard is approved and issued is subject to change brought about through developments in the state of the art and comments received from users of the standard.</p>
+<p>In publishing and making its standards available, IEEE is not suggesting or rendering professional or other services for, or on behalf of, any person or entity nor is IEEE undertaking to perform any duty owed by any other person or entity to another. Any person utilizing any IEEE Standards document, should rely upon his or her own independent judgment in the exercise of reasonable care in any given circumstances or, as appropriate, seek the advice of a competent professional in determining the appropriateness of a given IEEE standard.</p>
+<p>IN NO EVENT SHALL IEEE BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO: PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE PUBLICATION, USE OF, OR RELIANCE UPON ANY STANDARD, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE AND REGARDLESS OF WHETHER SUCH DAMAGE WAS FORESEEABLE.</p>
+</sec>
+<sec>
+<title>Translations</title>
+<p>The IEEE consensus development process involves the review of documents in English only. In the event that an IEEE standard is translated, only the English version published by IEEE should be considered the approved IEEE standard.</p>
+</sec>
+<sec>
+<title>Official statements</title>
+<p>A statement, written or oral, that is not processed in accordance with the IEEE-SA Standards Board Operations Manual shall not be considered or inferred to be the official position of IEEE or any of its committees and shall not be considered to be, or be relied upon as, a formal position of IEEE. At lectures, symposia, seminars, or educational courses, an individual presenting information on IEEE standards shall make it clear that his or her views should be considered the personal views of that individual rather than the formal position of IEEE.</p>
+</sec>
+<sec>
+<title>Comments on standards</title>
+<p>Comments for revision of IEEE Standards documents are welcome from any interested party, regardless of membership affiliation with IEEE. However, IEEE does not provide consulting information or advice pertaining to IEEE Standards documents. Suggestions for changes in documents should be in the form of a proposed change of text, together with appropriate supporting comments. Since IEEE standards represent a consensus of concerned interests, it is important that any responses to comments and questions also receive the concurrence of a balance of interests. For this reason, IEEE and the members of its societies and Standards Coordinating Committees are not able to provide an instant response to comments or questions except in those cases where the matter has previously been addressed. For the same reason, IEEE does not respond to interpretation requests. Any person who would like to participate in revisions to an IEEE standard is welcome to join the relevant IEEE working group.</p>
+<p>Comments on standards should be submitted to the following address:</p>
+<list list-type="simple">
+<list-item><p><address><addr-line>Secretary, IEEE-SA Standards Board</addr-line><addr-line>445 Hoes Lane</addr-line><addr-line>Piscataway, NJ 08854 <country>USA</country></addr-line></address></p>
+</list-item>
+</list>
+</sec>
+<sec>
+<title>Laws and regulations</title>
+<p>Users of IEEE Standards documents should consult all applicable laws and regulations. Compliance with the provisions of any IEEE Standards document does not imply compliance to any applicable regulatory requirements. Implementers of the standard are responsible for observing or referring to the applicable regulatory requirements. IEEE does not, by the publication of its standards, intend to urge action that is not in compliance with applicable laws, and these documents may not be construed as doing so.</p>
+</sec>
+<sec>
+<title>Copyrights</title>
+<p>IEEE draft and approved standards are copyrighted by IEEE under US and international copyright laws. They are made available by IEEE and are adopted for a wide variety of both public and private uses. These include both use, by reference, in laws and regulations, and use in private self-regulation, standardization, and the promotion of engineering practices and methods. By making these documents available for use and adoption by public authorities and private users, IEEE does not waive any rights in copyright to the documents.</p>
+</sec>
+<sec>
+<title>Photocopies</title>
+<p>Subject to payment of the appropriate fee, IEEE will grant users a limited, non-exclusive license to photocopy portions of any individual standard for company or organizational internal use or individual, non-commercial use only. To arrange for payment of licensing fees, please contact Copyright Clearance Center, Customer Service, 222 Rosewood Drive, Danvers, MA 01923 USA; +1 978 750 8400. Permission to photocopy portions of any individual standard for educational classroom use can also be obtained through the Copyright Clearance Center.</p>
+</sec>
+<sec>
+<title>Updating of IEEE Standards documents</title>
+<p>Users of IEEE Standards documents should be aware that these documents may be superseded at any time by the issuance of new editions or may be amended from time to time through the issuance of amendments, corrigenda, or errata. An official IEEE document at any point in time consists of the current edition of the document together with any amendments, corrigenda, or errata then in effect.</p>
+<p>Every IEEE standard is subjected to review at least every 10 years. When a document is more than 10 years old and has not undergone a revision process, it is reasonable to conclude that its contents, although still of some value, do not wholly reflect the present state of the art. Users are cautioned to check to determine that they have the latest edition of any IEEE standard.</p>
+<p>In order to determine whether a given document is the current edition and whether it has been amended through the issuance of amendments, corrigenda, or errata, visit the IEEE-SA Website at <ext-link ext-link-type="uri" xlink:href="http://ieeexplore.ieee.org/xpl/standards.jsp">https://ieeexplore.ieee.org/xpl/standards.jsp</ext-link> or contact IEEE at the address listed previously. For more information about the IEEE SA or IEEE&#x2019;s standards development process, visit the IEEE-SA Website at <uri>http://standards.ieee.org</uri>.</p>
+</sec>
+<sec>
+<title>Errata</title>
+<p><ext-link ext-link-type="uri" xlink:href="http://standards.ieee.org/findstds/errata/index.html">Errata</ext-link>, if any, for all IEEE standards can be accessed on the IEEE-SA Website at the following URL: <uri>http://standards.ieee.org/findstds/errata/index.html</uri>. Users are encouraged to check this URL for errata periodically.</p>
+</sec>
+<sec>
+<title>Patents</title>
+<p>Attention is called to the possibility that implementation of this standard may require use of subject matter covered by patent rights. By publication of this standard, no position is taken by the IEEE with respect to the existence or validity of any patent rights in connection therewith. If a patent holder or patent applicant has filed a statement of assurance via an Accepted Letter of Assurance, then the statement is listed on the IEEE-SA Website at <ext-link ext-link-type="uri" xlink:href="http://standards.ieee.org/about/sasb/patcom/patents.html">https://standards.ieee.org/about/sasb/patcom/patents.html</ext-link>. Letters of Assurance may indicate whether the Submitter is willing or unwilling to grant licenses under patent rights without compensation or under reasonable rates, with reasonable terms and conditions that are demonstrably free of any unfair discrimination to applicants desiring to obtain such licenses.</p>
+<p>Essential Patent Claims may exist for which a Letter of Assurance has not been received. The IEEE is not responsible for identifying Essential Patent Claims for which a license may be required, for conducting inquiries into the legal validity or scope of Patents Claims, or determining whether any licensing terms or conditions provided in connection with submission of a Letter of Assurance, if any, or in any licensing agreements are reasonable or non-discriminatory. Users of this standard are expressly advised that determination of the validity of any patent rights, and the risk of infringement of such rights, is entirely their own responsibility. Further information may be obtained from the IEEE Standards Association.</p>
+</sec>
+</sec></notes>
+<sec sec-type="participants1">
+<title>Participants</title>
+<sec sec-type="participants-sec">
+<title/>
+<p>At the time this IEEE guide was completed, the Community Acceptance Working Group had the following membership:</p>
+<list list-content="officers" list-type="simple">
+<list-item><p><xref ref-type="contrib" rid="contrib1">Diane Watkins, <italic>Chair</italic></xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib2">Joseph Gravelle, <italic>Vice Chair</italic></xref></p>
+</list-item>
+</list>
+<list list-type="simple">
+<list-item><p><xref ref-type="contrib" rid="contrib3">Michael Chavis</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib4">W. Bruce Dietzman</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib5">Alan Gaetz</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib6">Charles Haahr</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib7">David Harris</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib8">Charles McShane</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib9">Donnie Moreau</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib10">Mike Noori</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib11">John Randolph</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib12">Hamid Sharifnia</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib13">James Sosinski</xref></p>
+</list-item>
+</list>
+</sec>
+<sec sec-type="participants-sec">
+<title/>
+<p>The following members of the individual balloting committee voted on this guide. Balloters may have voted for approval, disapproval, or abstention.</p>
+<list list-type="simple">
+<list-item><p><xref ref-type="contrib" rid="contrib14">Ali Al Awazi</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib15">Thomas Barnes</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib16">W. J. (Bill) Bergman</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib17">Wallace Binder</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib18">Michael Bio</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib19">William Byrd</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib20">Thomas Callsen</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib21">Robert Christman</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib22">Randy Clelland</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib23">Ray Davis</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib24">W. Bruce Dietzman</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib25">Gary Donner</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib26">David Giegel</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib27">Jalal Gohari</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib28">James Graham</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib29">Joseph Gravelle</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib30">Randall C. Groves</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib31">Charles Haahr</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib32">Charles Hand</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib33">David Harris</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib34">Lee Herron</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib35">Gary Heuston</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib36">Gael Kennedy</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib37">Yuri Khersonsky</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib38">James Kinney</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib39">Hermann Koch</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib40">Jim Kulchisky</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib41">Saumen Kundu</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib42">Chung-Yiu Lam</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib43">Benjamin Lanz</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib44">Debra Longtin</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib45">Jorge Marquez</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib46">Charles McShane</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib47">Daleep Mohla</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib48">Georges Montillet</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib49">Donnie Moreau</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib50">Kimberly Mosley</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib51">Jerry Murphy</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib52">Michael Newman</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib53">Joe Nims</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib54">Gearoid O&#x2019;hEidhin</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib55">Lorraine Padden</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib56">Thomas Proios</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib57">Moises Ramos</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib58">John Randolph</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib59">Michael Roberts</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib60">Anne-Ma Sahazizian</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib61">Bartien Sayogo</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib62">Hamid Sharifnia</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib63">Devki Sharma</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib64">David Singleton</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib65">James Smith</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib66">Jerry Smith</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib67">John Spare</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib68">Gary Stoedter</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib69">Michael Swearingen</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib70">Malcolm Thaden</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib71">John Toth</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib72">John Vergis</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib73">Jane Verner</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib74">Diane Watkins</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib75">Yingli Wen</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib76">Donald Wengerter</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib77">Kenneth White</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib78">Jonathan Woodworth</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib79">Roland Youngberg</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib80">Luis Zambrano</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib81">Daidi Zhong</xref></p>
+</list-item>
+</list>
+</sec>
+<sec sec-type="participants-sec">
+<title/>
+<p>When the IEEE-SA Standards Board approved this guide on 11 December 2013, it had the following membership:</p>
+<list list-content="officers" list-type="simple">
+<list-item><p><xref ref-type="contrib" rid="contrib82">John Kulick, <italic>Chair</italic></xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib83">David J. Law, <italic>Vice Chair</italic></xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib84">Richard H. Hulett, <italic>Past Chair</italic></xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib85">Konstantinos Karachalios, <italic>Secretary</italic></xref></p>
+</list-item>
+</list>
+<list list-type="simple">
+<list-item><p><xref ref-type="contrib" rid="contrib86">Masayuki Ariyoshi</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib87">Peter Balma</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib88">Farooq Bari</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib89">Ted Burse</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib90">Stephen Dukes</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib91">Jean-Philippe Faure</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib92">Alexander Gelman</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib93">Mark Halpin</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib94">Gary Hoffman</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib95">Paul Houz&#x00E9;</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib96">Jim Hughes</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib97">Michael Janezic</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib98">Joseph L. Koepfinger*</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib99">Oleg Logvinov</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib100">Ron Petersen</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib101">Gary Robinson</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib102">Jon Walter Rosdahl</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib103">Adrian Stephens</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib104">Peter Sutherland</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib105">Yatin Trivedi</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib106">Phil Winston</xref></p>
+</list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib107">Yu Yuan</xref></p>
+</list-item>
+</list>
+</sec>
+</sec>
+<sec id="front-intro1">
+<title>Introduction</title>
+<boxed-text>
+<p>This introduction is not part of <mixed-citation publication-type="standard"><std><std-ref type="short">IEEE&#x00A0;Std&#x00A0;1127-2013</std-ref></std></mixed-citation>, IEEE Guide for the Design, Construction, and Operation of Electric Power Substations for Community Acceptance and Environmental Compatibility.</p>
+</boxed-text>
+<p><mixed-citation publication-type="standard"><std><std-ref type="short">IEEE&#x00A0;Std&#x00A0;1127-2013</std-ref></std></mixed-citation> was revised by members of Working Group E1 and is under the sponsorship of the Transmission and Distribution Substations Operations Subcommittee of the Substations Committee of the IEEE Power and Energy Society. This guide provides guidance and information to substation engineers on factors to consider for the public acceptance and environmental compatibility of electric substations. Major changes in this revision include reformatting of the document so that community involvement is discussed under each phase of project development instead of a stand-alone clause. The site-selection clause <break/>(<xref ref-type="sec" rid="sec4">Clause&#x00A0;4</xref>) has also been significantly expanded. Finally, a separate design clause (<xref ref-type="sec" rid="sec6">Clause&#x00A0;6</xref>) has been added.</p>
+<sec>
+<title>Acknowledgments</title>
+<p><xref ref-type="table" rid="table2">Table&#x00A0;2</xref> of this standard is printed with permission from BBN Corporation.</p>
+</sec>
+</sec>
+</front>
+<body>
+<sec sec-type="warning">
+<title/>
+<p>IMPORTANT NOTICE: 	IEEE Standards documents are not intended to ensure safety, health, or environmental protection, or ensure against interference with or from other devices or networks. Implementers of IEEE Standards documents are responsible for determining and complying with all appropriate safety, security, environmental, health, and interference protection practices and all applicable laws and regulations.</p>
+<p>This IEEE document is made available for use subject to important notices and legal disclaimers. <break/>These notices and disclaimers appear in all publications containing this document and may <break/>be found under the heading &#x201C;Important Notice&#x201D; or &#x201C;Important Notices and Disclaimers <break/>Concerning IEEE Documents.&#x201D; They can also be obtained on request from IEEE or viewed at <ext-link ext-link-type="uri" xlink:href="http://standards.ieee.org/IPR/disclaimers.html">https://standards.ieee.org/IPR/disclaimers.html</ext-link>.</p>
+</sec>
+<sec id="sec1"><label>1.</label>
+<title>Overview</title>
+<sec id="sec1.1"><label>1.1</label>
+<title>Scope</title>
+<p>This guide identifies significant community acceptance and environmental compatibility items to be considered during the planning and design phases, the construction period, and the operation of electric supply substations, and documents ways to address these concerns to obtain community acceptance and environmental compatibility. On-site generation and telecommunication facilities are not considered.</p>
+</sec>
+<sec id="sec1.2"><label>1.2</label>
+<title>Purpose</title>
+<p>This guide provides guidance on community acceptance and environmental compatibility for new substations or substation expansions.</p>
+</sec>
+<sec id="sec1.3"><label>1.3</label>
+<title>Organization</title>
+<p>The guide is generally organized in chronological order from <italic>site selection</italic> to <italic>design</italic> and <italic>construction</italic> and finally <italic>operations and maintenance</italic>; however, many of the activities discussed in the guide overlap. For example, the permitting activities in <xref ref-type="sec" rid="sec5">Clause&#x00A0;5</xref> occur throughout the process with some permit considerations occurring at the beginning of site selection and others taking place during construction. Also, many design considerations require more of an iterative process rather than a chronological one. Therefore, users of this guide should be aware that some overlap of information exists between clauses.</p>
+</sec>
+</sec>
+<sec id="sec2"><label>2.</label>
+<title>Normative references</title>
+<p>The following referenced documents are indispensable for the application of this document (i.e., they must be understood and used, so each referenced document is cited in text and its relationship to this document is explained). For dated references, only the edition cited applies. For undated references, the latest edition of the referenced document (including any amendments or corrigenda) applies.</p>
+<list list-content="normative-references" list-type="simple">
+<list-item><p><mixed-citation publication-format="print" publication-type="standard"><std><std-ref type="short">Accredited Standards Committee C2</std-ref>, <title>National Electrical Safety Code<sup>&#x00AE;</sup> (NESC<sup>&#x00AE;</sup>)</title>.</std></mixed-citation>
+<xref ref-type="fn" rid="fn1"><sup>1</sup></xref>
+<fn id="fn1"><label><sup>1</sup></label><p> The NESC is available from The Institute of Electrical and Electronics Engineers (<uri>https://standards.ieee.org/</uri>).</p></fn><xref ref-type="fn" rid="fn2"><sup>2</sup></xref>
+<fn id="fn2"><label><sup>2</sup></label><p> National Electrical Safety Code and NESC are registered trademarks in the U.S. Patent &amp; Trademark Office, owned by The Institute of Electrical and Electronics Engineers, Incorporated.</p></fn></p>
+</list-item>
+</list>
+</sec>
+<sec id="sec3"><label>3.</label>
+<title>Definitions</title>
+<p>For the purposes of this document, the following terms and definitions apply. The <italic>IEEE Standards Dictionary Online</italic> should be consulted for terms not defined in this clause. <xref ref-type="fn" rid="fn3"><sup>3</sup></xref>
+<fn id="fn3"><label><sup>3</sup></label><p><italic>IEEE Standards Dictionary Online</italic> subscription is available at: <uri>http://www.ieee.org/portal/innovate/products/standard/standards_dictionary.html</uri>.</p></fn></p>
+<term-sec>
+<term-display>
+<term>A-weighted sound level (dBA)</term>
+<def><p>The representation of the sound pressure level that has as much as 40 dB of the sound below 100 Hz and a similar amount above 10 000 Hz filtered out. This level best approximates the response of the average young ear when listening to most ordinary, everyday sounds. Generally designated in dBA.</p></def>
+</term-display>
+<term-display>
+<term>commercial zone</term>
+<def><p>A zone that includes offices, shops, hotels, motels, service establishments, or other retail/commercial facilities as defined by local ordinances.</p></def>
+</term-display>
+<term-display>
+<term>hazardous material</term>
+<def><p>Any material that has been so designated by governmental agencies or adversely impacts human health or the environment.</p></def>
+</term-display>
+<term-display>
+<term>industrial zone</term>
+<def><p>A zone that includes manufacturing plants where fabrication or original manufacturing is done, as defined by local ordinances.</p></def>
+</term-display>
+<term-display>
+<term>noise</term>
+<def><p>Undesirable sound emissions or undesirable electromagnetic signals/emissions.</p></def>
+</term-display>
+<term-display>
+<term>residential zone</term>
+<def><p>A zone that includes single-family and multi-family residential units, as defined by local ordinances.</p></def>
+</term-display>
+<term-display>
+<term>wetlands</term>
+<def><p>Any land that has been so designated by governmental agencies. Characteristically, such land contains vegetation associated with saturated types of soil.</p></def>
+</term-display>
+</term-sec>
+</sec>
+<sec id="sec4"><label>4.</label>
+<title>Site selection</title>
+<sec id="sec4.1"><label>4.1</label>
+<title>General</title>
+<p>A project to successfully design, construct, and operate a substation begins with proper planning. Site selection can significantly impact the ability to achieve community acceptance and environmental compatibility. Public perceptions and attitudes toward both real and perceived issues can affect the ability to obtain necessary approvals and permits.</p>
+<p>These issues can be addressed through presentations to the governmental officials and the public. Deciding on the location of the site and where to place equipment on that site, inspections of the proposed site for potential environmental impacts, and measurement of ambient noise and electromagnetic field (EMF) levels are some of the steps that can be initiated early in the project. Failure to obtain community acceptance can delay the schedule or, ultimately, stop a project completely.</p>
+<sec id="sec4.1.1"><label>4.1.1</label>
+<title>Site location and selection</title>
+<p>The best site location and placement of the substation on a project site are influenced by several factors, each of which can affect the time and cost required to construct the substation project, including but not limited to the following:</p>
+<list list-type="ordered">
+<list-item><label>a)</label><p>Proximity to electric load or generation</p>
+</list-item>
+<list-item><label>b)</label><p>Proximity to transmission and distribution lines and availability of access for future lines</p>
+</list-item>
+<list-item><label>c)</label><p>Substation size requirements&#x2015;initial and ultimate layout (future expansion)</p>
+</list-item>
+<list-item><label>d)</label><p>Availability of adequate property and willing seller</p>
+</list-item>
+<list-item><label>e)</label><p>Vegetation&#x2015;clearing requirements</p>
+</list-item>
+<list-item><label>f)</label><p>Community attitudes and perceptions</p>
+</list-item>
+<list-item><label>g)</label><p>Location of nearby wetlands or bodies of water or environmentally sensitive areas</p>
+</list-item>
+<list-item><label>h)</label><p>Topography and soil conditions</p>
+</list-item>
+<list-item><label>i)</label><p>Site contamination (obvious or hidden)</p>
+</list-item>
+<list-item><label>j)</label><p>Seismic considerations</p>
+</list-item>
+<list-item><label>k)</label><p>Proximity to airports</p>
+</list-item>
+<list-item><label>l)</label><p>Local zoning, commercial, industrial, and residential neighbors</p>
+</list-item>
+<list-item><label>m)</label><p>Permit requirements and ordinances</p>
+</list-item>
+<list-item><label>n)</label><p>Proximity to other utilities&#x2015;phone, water, and sewer</p>
+</list-item>
+<list-item><label>o)</label><p>Drainage patterns and storm-water management</p>
+</list-item>
+<list-item><label>p)</label><p>Disturbance of archeological, historical, or culturally significant sites</p>
+</list-item>
+<list-item><label>q)</label><p>Site accessibility - proximity to roads and railways</p>
+</list-item>
+<list-item><label>r)</label><p>Aesthetic and screening considerations</p>
+</list-item>
+</list>
+<sec id="sec4.1.1.1"><label>4.1.1.1</label>
+<title>Proximity to electric load or generation</title>
+<p>There are benefits to both community acceptance and the electrical system in locating substations near the electrical load or generation site due to shorter lines required. Typically the overhead lines (both transmission and distribution) provide more concerns to the public than the substation. However, location of the substation dictates some line routing considerations.</p>
+</sec>
+<sec id="sec4.1.1.2"><label>4.1.1.2</label>
+<title>Proximity to transmission and distribution lines and availability of access for future lines</title>
+<p>The substation site selection affects the line routing for both transmission and distribution lines. The line routing and right-of-way (ROW) requirements typically have a significantly larger impact on the public than the substation as the ROW is adjacent to much more area. Siting a new substation in an area where all the lines enter and leave the substation in the same direction can create a new transmission corridor with several lines constructed in the same area. This not only impacts the public with the corridor area with many lines, but it may have system reliability issues as well.</p>
+<p>Substation layout considerations also may have an impact on line routing. Space limitations inside the substation can limit where specific lines enter the substation and the substation layout may require unwanted line crossings or additional ROW requirements outside the substation.</p>
+<p>Some transmission line designs utilize double-circuit structures to carry two transmission lines on the same structure. This can have permit approval and system reliability implications. Some governmental agencies are aware of the reliability issues and limit the amount of double-circuit installation on high-voltage transmission lines. This can create the need for wider transmission corridors to accommodate the number of lines entering a substation.</p>
+</sec>
+<sec id="sec4.1.1.3"><label>4.1.1.3</label>
+<title>Substation size requirements</title>
+<p>It is important to consider the initial substation construction requirements as well as future substation expansion per the ultimate design in order to determine the substation size requirements. The ultimate substation may require more area than what is inside the initial fenced area. It is important to be aware of the number of existing and future transmission and distribution lines and associated ROW requirements. There may be storm-water runoff requirements to consider such as construction of a retention pond based on permitting. Accessibility to and from the site location with respect to access roads is also a key factor. The transmission or distribution lines may require additional ROW. There are benefits for substation design engineers to have more space to accommodate different layouts or configurations to reduce ROW requirements from line routing.</p>
+</sec>
+<sec id="sec4.1.1.4"><label>4.1.1.4</label>
+<title>Availability of adequate property and willing seller</title>
+<p>The availability of adequately sized property with a willing seller can be an important aspect in site selection. This may provide the utility with a partner in the community and may be a crucial aspect of the ability to obtain permit approval to construct the substation on a preferred site. This will also provide a communication point for developing community acceptance at any public hearings.</p>
+</sec>
+<sec id="sec4.1.1.5"><label>4.1.1.5</label>
+<title>Site vegetation</title>
+<p>Proposed sites with heavy vegetation or a large number of trees should be evaluated for several issues other than the cost of clearing. If the site is large enough to retain the vegetation as screening around the site, consideration should also be given to the concern for security of a site that is not readily visible for observation. An evaluation of the fire hazard created by the retention of such vegetation should also be included. Permitting requirements and mitigation methods for the removal of the vegetation or trees may be required. Water runoff considerations and the possible need to permit the creation of wetlands should also be considered if clearing is required. In initial site evaluation, the abundance of heavy vegetation may hinder the ability to provide a valid assessment of the acceptability of the site due to the unknown topography behind or under the vegetation. In cases where vegetation is left to screen the substation, transmission and/or distribution line ROW clearing requirements should be considered to avoid future conflicts.</p>
+</sec>
+<sec id="sec4.1.1.6"><label>4.1.1.6</label>
+<title>Community attitudes and perceptions</title>
+<p>Consulting local community representatives helps develop a sense of their values and concerns, providing important information for the site selection team to consider. In addition this assists in developing a good working relationship with the community.</p>
+</sec>
+<sec id="sec4.1.1.7"><label>4.1.1.7</label>
+<title>Wetlands</title>
+<p>The design of any new substation should consider the protection of wetlands and groundwater from sedimentation runoff, insulating fluid, and changes in storm-water discharge flows. Mapping wetland boundaries and designing a facility that will minimize construction activities within or adjacent to designated wetlands should be a priority. Use of an alternative site, when available, may be considered, as government agencies may prohibit any disturbance to a designated wetland area. The development of wetland delineation maps for the area may require field inspection during the growing season. In northern areas snow can cover wetland areas and the delineation of wetlands cannot be determined until warmer weather allows for vegetation and soil analysis.</p>
+<p>A site-development plan is necessary for a substation project that borders wetlands. Such a plan for the site and its immediate surroundings may include but is not limited to the following:</p>
+<list list-type="ordered">
+<list-item><label>a)</label><p>Land-use description</p>
+</list-item>
+<list-item><label>b)</label><p>Grades and contours</p>
+</list-item>
+<list-item><label>c)</label><p>Location of any wetland boundaries and stream-channel encroachment lines</p>
+</list-item>
+<list-item><label>d)</label><p>Indication of flood-prone areas and vertical distance or access to groundwater</p>
+</list-item>
+<list-item><label>e)</label><p>Indication of existing wildlife habitats and migratory patterns</p>
+</list-item>
+</list>
+<p>The plan should describe how site preparation will modify or otherwise impact these areas and what permanent control measures will be employed, including groundwater protection.</p>
+</sec>
+<sec id="sec4.1.1.8"><label>4.1.1.8</label>
+<title>Topography</title>
+<p>The selection of an elevation for a substation yard should include consideration of environmental factors in addition to accessibility, construction, and cost factors. A lower elevation in relation to surrounding terrain and vegetation may improve concealment. This, however, can significantly increase the impact on construction if the water table is high, if there is a ledge to be excavated and removed, or if there is a flooding potential at the lower elevation. Also consideration should be given to balancing cut and fill quantities, to minimize export and/or import of soil.</p>
+<p>A flat substation yard is most desirable when considering substation design and operability. When steep slopes are encountered, a stepped substation of two or more levels can be designed to achieve flat areas within the yard. The slope of a substation yard should be designed to minimize erosion and sedimentation potentials and should retard oil-spill containment in the more impermeable soils. A sloped yard or swale will also lessen the extent to which side-sloped or retaining walls are required to provide yard transition to the existing grade. Minimized slopes allow easier access of vehicles and maintenance equipment required for effective operation and maintenance of facilities.</p>
+<p>The soil conditions can have significant effects on the substation construction and resulting grading design requirements. If there is a large amount of topsoil to be removed to provide adequate support for the substation equipment, there may be benefits to purchase adequate property to spread the unusable topsoil, or foundation spoils, outside the substation graded area.</p>
+<p>Sedimentation potential is likely to exist on sites. For exterior side slopes, the erosion potential increases with both the length and the steepness of the slope. Because slope length decreases as the steepness increases, a common solution for overall economy and minimal environmental impact is to provide the steepest structurally stable slope, thus minimizing slope length. This is especially the case where existing tree screening is important. Secondary measures to curb slope erosion include the installation of top-slope diversion channels and intermediate benches cut into the slopes. Both of these measures require additional cleared space. A solution that does not take space is the placement of a layer of medium to coarse sand over the finer materials and beneath the topsoil. This solution also assists in reducing the amount of moisture that could facilitate the growth of unwanted vegetation.</p>
+</sec>
+<sec id="sec4.1.1.9"><label>4.1.1.9</label>
+<title>Site contamination</title>
+<p>There are many substances that if found on or under a substation site would make the site unusable or require excessive funds to remediate the site before it would be usable. Some of the substances under consideration are as follows:</p>
+<list list-type="ordered">
+<list-item><label>a)</label><p>Polychlorinated biphenyls (PCBs)</p>
+</list-item>
+<list-item><label>b)</label><p>Asbestos</p>
+</list-item>
+<list-item><label>c)</label><p>Lead and other heavy metals</p>
+</list-item>
+<list-item><label>d)</label><p>Pesticides and herbicides</p>
+</list-item>
+<list-item><label>e)</label><p>Radioactive materials</p>
+</list-item>
+<list-item><label>f)</label><p>Petrochemicals</p>
+</list-item>
+<list-item><label>g)</label><p>Dioxin</p>
+</list-item>
+<list-item><label>h)</label><p>Oil</p>
+</list-item>
+</list>
+<p>In addition to the preceding list, any substance that a government agency has determined to be a hazardous material should be considered. Governmental guidelines for the levels of these substances should be used to determine if the substance is present in large enough quantities to be of concern.</p>
+<p>All potential sites should have a historical review completed to review prior landowners and prior use. In addition, all potential sites should be visited by personnel trained to identify potential contamination sources at the site and from nearby areas. Soil samples from a substation site, as well as samples of the materials used in the construction of any existing buildings or structures, should be tested before acquiring or developing the site to determine if any substance listed above is present in large enough concentration to require removal. It should be recognized that substantial excavation and soil removal and disposal are normally required due to the installation of foundations for new equipment and structures.</p>
+<p>The cost of this removal and disposal should be considered before acquiring or developing the site. If a cleanup is needed, the acquisition of another site should be considered since governmental regulations can hold the current owner or user of a site responsible for clean up of any contamination present, even if substances were deposited prior to acquisition. If a cleanup is initiated, all applicable governmental guidelines and procedures should be followed.</p>
+</sec>
+<sec id="sec4.1.1.10"><label>4.1.1.10</label>
+<title>Seismic considerations</title>
+<p>Although the risk for seismic activity will likely be the same for the general area requiring a substation, soil type and distance from the fault line are two key considerations to reduce the response impact from an event.</p>
+</sec>
+<sec id="sec4.1.1.11"><label>4.1.1.11</label>
+<title>Proximity to airports</title>
+<p>The proximity of a substation and associated overhead lines can be negatively affected by their proximity to airports. The airport location will require height limitations on both substation and overhead line structures. These limitations can impact the number and height of transmission line structures and the line route. Consideration should be given to potential interference with air navigation system facilities.</p>
+</sec>
+<sec id="sec4.1.1.12"><label>4.1.1.12</label>
+<title>Local zoning</title>
+<p>Local zoning ordinances may place limitations on property usage or require zoning revisions to property prior to obtaining approval to construct substation facilities. Other area property zoning or property usage may also affect the permit approval process. For more information on permitting refer to <xref ref-type="sec" rid="sec5">Clause&#x00A0;5</xref>.</p>
+<p>The number of residences or other buildings and structures within a certain distance of the proposed substation may have an impact on site selection. Where several sites are selected as may be required by permit requirements, governmental agencies may require documentation of affected commercial properties, industrial properties, and residential properties as well as environmental areas affected by the different solutions in order to select a site for permit approval.</p>
+</sec>
+<sec id="sec4.1.1.13"><label>4.1.1.13</label>
+<title>Permit requirements and ordinances</title>
+<p>There are federal, state, and local permit requirements that vary greatly. It is very important for the site selection team to include someone familiar with the permit requirements for the area to be considered prior to selecting a substation site. Refer to <xref ref-type="sec" rid="sec5">Clause&#x00A0;5</xref> for further permitting details.</p>
+</sec>
+<sec id="sec4.1.1.14"><label>4.1.1.14</label>
+<title>Proximity to other utilities</title>
+<p>The substation site may need phone service, potable water, or sewage disposal facilities.</p>
+<p>The proximity of a substation to local phone lines or access to communications systems can impact obtaining service, and providing the Zone of Influence for isolation.</p>
+<p>Water may be obtained from municipal or cooperative water utilities or from private wells. The quality of water supplied by municipal or cooperative water utilities is beyond the control of the substation owner. The quality of water from private wells, however, can be controlled by location, depth, and treatment. The limits on contaminants in well water should be in compliance with any applicable governmental agency regulations before the well water is used.</p>
+<p>Sewage may be disposed of by municipal services or septic systems, or the site could be routinely serviced by portable toilet facilities, which are often used during construction. Where municipal services are used for either water or sewer service, the requirements of that municipality should be met. The municipality may consider the substation owner as a developer and apply the same requirements for water or sewer main extensions that would be required of a typical developer before service taps can be made.</p>
+<p>Septic systems, when used, should meet all applicable governmental regulations.</p>
+</sec>
+<sec id="sec4.1.1.15"><label>4.1.1.15</label>
+<title>Environmentally sensitive areas</title>
+<p>Substation site selection should consider the impacts of sites near any navigable waterways or other environmentally sensitive areas and may need special considerations to control water runoff and contain oil spills from existing waterways.</p>
+</sec>
+<sec id="sec4.1.1.16"><label>4.1.1.16</label>
+<title>Archaeological, historical, or culturally significant sites</title>
+<p>Substation site selection should attempt to avoid disturbance to identified archeological, historical or culturally significant areas. If unavoidable, permits may require documentation and mitigation of these areas.</p>
+</sec>
+<sec id="sec4.1.1.17"><label>4.1.1.17</label>
+<title>Site accessibility</title>
+<p>Site selection should consider the existing roads and new access requirements for the installation and removal of the longest piece of equipment including maximum slope and turning radius for the transporting equipment. An equipment removal plan should be prepared for all major equipment in the substation prior to deciding upon appropriate access roads.</p>
+<p>It is important that substation access for construction, operation, and maintenance equipment minimizes the effects on the local traffic flow. Blind road access can create traffic issues. The provision of off-road parking for operations and maintenance vehicles can facilitate community acceptance by promoting considerations of safety for both the public as well as the maintenance and operations personnel who travel to the substation worksite.</p>
+<p>Where tree screening is available, horizontal curves can be provided to block the view of the substation from the street. Long access roads have been known to become meeting sites for illegal activities and dumping of solid or hazardous wastes. These activities can be a concern to the nearby residents. The installation of locked gates and fencing or vehicular barriers at access road entrances may be helpful in this situation.</p>
+</sec>
+<sec id="sec4.1.1.18"><label>4.1.1.18</label>
+<title>Aesthetic and screening considerations</title>
+<p>Some substation site requirements require special considerations to provide screening from the public for new substations. This may be a permit requirement.</p>
+<p>There are many aesthetic considerations that may benefit the site selection team to provide a priority or preference rating on one site over another.</p>
+<p>The aesthetic considerations are covered in detail in <xref ref-type="sec" rid="sec6.1">6.1</xref>.</p>
+</sec>
+</sec>
+<sec id="sec4.1.2"><label>4.1.2</label>
+<title>Storm-water management</title>
+<p>Where rapid scour by storm-water flow entering or leaving a substation yard is not a problem, sedimentation-control features of substation design will be adequate by themselves. Where this is a potential problem, site design should, to the extent possible, minimize changes to the natural flow of storm water entering and leaving the site. Open storm-water flows across the substation yard should be avoided. Drainage should be designed to route water runoff from the substation to designated places to avoid flooding of access roads and nearby areas. Storm-water management should conform to governmental agency requirements.</p>
+<sec id="sec4.1.2.1"><label>4.1.2.1</label>
+<title>Upstream considerations</title>
+<p>Most, if not all, communities have flood maps prepared under the auspices of governmental agencies. These maps indicate stream floodways where construction is discouraged or prohibited, and floodway fringes where construction is limited and subject to the approval of some governing agency. If the substation site is outside of these floodway zones, the most frequent source of concern is when the site includes stream control measures for a wetland that should be maintained. Lowering or raising the elevation of this control affects the water level in the wetland. Since the position of the control may, in the future, vary with the quantity of flow, the control should be located, and its position preserved, throughout the entire range of stream flows. A substation yard should not be situated where control would be affected. However, the access road may sometimes be permitted to remain in the general area of the control if it is situated exactly at existing grade and any stream crossing is made with a bridge. For wetland preservation, such a bridge and its abutments need to be outside of the watercourse during normal flows, but not necessarily outside of the stream&#x2019;s floodway. This same bridge concept can be used to help preserve existing conditions downstream.</p>
+</sec>
+<sec id="sec4.1.2.2"><label>4.1.2.2</label>
+<title>Downstream considerations</title>
+<p>It is often necessary to select those aspects of drainage changes least likely to adversely affect critical downstream activities. The design should hold changes to a minimum at the point of these activities, even at the expense of greater changes for less sensitive areas. The most common problem is the acceleration of runoff due to pipe flow channelization, elimination of natural hills by smooth grading, and hard paving. Corrective flow-retarding measures include providing rough channel bottoms, usually in the form of large angular rocks, lengthening channels and thereby decreasing slopes, and retention basins. Excessive retention will rarely cause a downstream problem except in extremely arid areas where evaporation is significant.</p>
+</sec>
+<sec id="sec4.1.2.3"><label>4.1.2.3</label>
+<title>General design considerations</title>
+<p>Where space permits, open ditch storm-water systems are generally preferable to pipe systems because they are less costly, minimize blockage problems, and usually provide better retardation of runoff. The possibility of oil spills or the contribution of degreasers or solvents should be considered in storm-water system designs. The consequences of not having adequate storm drainage within a working area are usually limited to temporary shallow flooding and ice hazards. Both of these consequences can be mitigated by applying additional crushed stone to problem areas. Underground storage systems may be a cost-effective alternative when space is a concern.</p>
+</sec>
+</sec>
+</sec>
+<sec id="sec4.2"><label>4.2</label>
+<title>Community considerations</title>
+<p>Consider the optimal timing for meeting with local government and community officials to inform them of the community need or electrical system need. These meetings are an excellent method of soliciting feedback to determine critical issues regarding substation site selection, and help strengthen working relationships with the local community.</p>
+<p>If appropriate or necessary, public open houses may be beneficial. The open house process should be well planned and the team attending or presenting information should be well informed on the project needs and requirements prior to the event.</p>
+</sec>
+</sec>
+<sec id="sec5"><label>5.</label>
+<title>Permits</title>
+<sec id="sec5.1"><label>5.1</label>
+<title>General</title>
+<p>A variety of permits may be required by governing bodies before construction of a substation may begin. For the permitting process to be successful, the impact of the following factors on the community and the environment may have to be addressed:</p>
+<list list-type="ordered">
+<list-item><label>a)</label><p>Site location</p>
+</list-item>
+<list-item><label>b)</label><p>Level of groundwater</p>
+</list-item>
+<list-item><label>c)</label><p>Proximity of wetlands and other bodies of water</p>
+</list-item>
+<list-item><label>d)</label><p>Potential of existing hazardous materials</p>
+</list-item>
+<list-item><label>e)</label><p>Need for potable water and sewage</p>
+</list-item>
+<list-item><label>f)</label><p>Noise sound level</p>
+</list-item>
+<list-item><label>g)</label><p>Proximity to airports</p>
+</list-item>
+<list-item><label>h)</label><p>Aesthetics</p>
+</list-item>
+<list-item><label>i)</label><p>EMF</p>
+</list-item>
+</list>
+<p>Additional factors influencing the number of permits required and complexity of the permitting process for a project include (1) if the project is a new substation, (2) if it is an addition to an existing facility, (3) if the substation is to be built within existing property boundaries, and (4) if the substation is associated with a larger project, such as a transmission line, generating plant, or other facility. For new substations, part of the site selection process should be to find, when possible, a location where substations fall within acceptable land uses based on local zoning codes.</p>
+<p>Specific permitting requirements may vary widely based on the location of the facility. While federal permitting requirements generally apply, state and local jurisdictions will also have permitting requirements. Engagement of a local environmental permitting specialist or consultant early in the project development process is an important step toward a successful project. The local specialist will be familiar with the myriad permitting requirements of the area impacted by the development of the substation project.</p>
+<p><xref ref-type="table" rid="table1">Table&#x00A0;1</xref> shows a listing of representative permits that are often required for the development and construction of a new substation project. This table is meant to summarize possible permits that are often necessary in the US but may not be a comprehensive list. Similar requirements may exist in other countries as well.</p>
+<table-wrap id="table1" position="anchor"><label>Table 1&#x2014;</label><caption>
+<title>&#x2015;Representative permits</title></caption>
+<table width="6.150in" cellpadding="5" rules="all" frame="box">
+<col width="35.78%"/>
+<col width="30.89%"/>
+<col width="33.33%"/>
+<thead>
+<tr>
+<th valign="middle" align="center" scope="col" style="border-left: solid 1pt; border-top: solid 1pt; border-right: solid 0.50pt; border-bottom: solid 1pt">Triggering action</th>
+<th valign="middle" align="center" scope="col" style="border-left: solid 0.50pt; border-top: solid 1pt; border-right: solid 0.50pt; border-bottom: solid 1pt">Permit/approval</th>
+<th valign="middle" align="center" scope="col" style="border-left: solid 0.50pt; border-top: solid 1pt; border-right: solid 1pt; border-bottom: solid 1pt">Accepting authority/<break/>approving agency</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td colspan="3" valign="top" align="left" style="border-left: solid 1pt; border-top: solid 1pt; border-right: solid 1pt; border-bottom: solid 1pt" scope="col"><bold>National</bold></td>
+</tr>
+<tr>
+<td valign="top" align="left" style="border-left: solid 1pt; border-top: solid 1pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt" scope="row">Proposed construction and operation would occur in part on lands under management of a Federal agency</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 1pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt">National Environmental Policy Act (NEPA)&#x2015;Environmental Impact Statement (EIS)</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 1pt; border-right: solid 1pt; border-bottom: solid 0.50pt">Federal Lead Agency</td>
+</tr>
+<tr>
+<td valign="top" align="left" style="border-left: solid 1pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt" scope="row">Proposed construction and operation would occur in part on lands under US. Forest Service (USFS) management</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt">Special Use Authorization Permit or Easement</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 1pt; border-bottom: solid 0.50pt">US. Forest Service (USFS)</td>
+</tr>
+<tr>
+<td valign="top" align="left" style="border-left: solid 1pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt" scope="row">Proposed construction and operation would occur in part on lands under Bureau of Land Management (BLM) management</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt">Grant of Right of Way (ROW) and Temporary Use Permit</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 1pt; border-bottom: solid 0.50pt">Bureau of Land Management (BLM)</td>
+</tr>
+<tr>
+<td valign="top" align="left" style="border-left: solid 1pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt" scope="row">Grant of Special Use Authorization Permit or Easement by USFS and ROW by BLM</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt">Biological Assessment (BA), and Biological Opinion (BO)</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 1pt; border-bottom: solid 0.50pt">US. Fish and Wildlife Service (USFWS), BLM</td>
+</tr>
+<tr>
+<td valign="top" align="left" style="border-left: solid 1pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt" scope="row">Grant of Special Use Authorization Permit or Easement by USFS and ROW by BLM</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt">National Historic Preservation Act (NHPA) compliance, Section 106</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 1pt; border-bottom: solid 0.50pt">USFS, BLM, and State Historic Preservation Office (SHPO)</td>
+</tr>
+<tr>
+<td valign="top" align="left" style="border-left: solid 1pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt" scope="row">Proposed construction and operation may occur across or within federal highway ROWs</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt">Permit to cross Federal Aid Highway</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 1pt; border-bottom: solid 0.50pt">Federal Highway Administration (FHWA)</td>
+</tr>
+<tr>
+<td valign="top" align="left" style="border-left: solid 1pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt" scope="row">Proposed construction and operation may occur near or within air traffic corridors</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt">Notice of Proposed Construction or Alteration</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 1pt; border-bottom: solid 0.50pt">Federal Aviation Administration (FAA)</td>
+</tr>
+<tr>
+<td valign="top" align="left" style="border-left: solid 1pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt" scope="row">Proposed construction may occur in part within a floodplain and/or wetland</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt">Floodplain Assessment and Findings</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 1pt; border-bottom: solid 0.50pt">USFS and BLM</td>
+</tr>
+<tr>
+<td valign="top" align="left" style="border-left: solid 1pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 1pt" scope="row">Proposed construction may involve discharge of dredged or fill materials in waters of the US and/or wetlands</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 1pt">Clean Water Act (CWA) 404 Permit (Individual or Nationwide)</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 1pt; border-bottom: solid 1pt">US. Army Corps of Engineers</td>
+</tr>
+<tr>
+<td valign="middle" colspan="3" align="left" style="border-left: solid 1pt; border-top: solid 1pt; border-right: solid 1pt; border-bottom: solid 1pt" scope="col"><bold>State</bold></td>
+</tr>
+<tr>
+<td valign="top" align="left" style="border-left: solid 1pt; border-top: solid 1pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt" scope="row">Proposed construction and operation may occur in part on lands under State Lands Commission management</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 1pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt">ROW Grant and/or Use Permit</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 1pt; border-right: solid 1pt; border-bottom: solid 0.50pt">State Lands Commission or Department</td>
+</tr>
+<tr>
+<td valign="top" align="left" style="border-left: solid 1pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt" scope="row">Proposed construction would cause air emissions</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt">Permit to Construct</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 1pt; border-bottom: solid 0.50pt">Regional Air Quality Management District</td>
+</tr>
+<tr>
+<td valign="top" align="left" style="border-left: solid 1pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt" scope="row">Proposed construction and operation may result take of endangered or threatened species</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt">Incidental Take Permit</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 1pt; border-bottom: solid 0.50pt">Department of Fish and Game (Regional Office)</td>
+</tr>
+<tr>
+<td valign="top" align="left" style="border-left: solid 1pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt" scope="row">Proposed construction may involve the alteration of bank or riparian zone of a river, stream, or lake</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt">Streambed Alteration Agreement</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 1pt; border-bottom: solid 0.50pt">Department of Fish and Game (Regional Office)</td>
+</tr>
+<tr>
+<td valign="top" align="left" style="border-left: solid 1pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt" scope="row">Proposed construction may impact cultural resources that are listed in or eligible for listing in the National Register of Historic Places (NRHP)</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt">Consultation pursuant to Section 106 of the NHPA</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 1pt; border-bottom: solid 0.50pt">State Historic Preservation Office</td>
+</tr>
+<tr>
+<td valign="top" align="left" style="border-left: solid 1pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt" scope="row">Proposed construction and operation may occur across or within state highway ROWs</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt">Encroachment Permit</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 1pt; border-bottom: solid 0.50pt">State, Department of Transportation,</td>
+</tr>
+<tr>
+<td valign="top" align="left" style="border-left: solid 1pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt" scope="row">Proposed project may involve point discharge of waste water into waters of the state</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt">State Waste Discharge Requirements (WDRs)</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 1pt; border-bottom: solid 0.50pt">State Water Resources Control Board &#x2015;Regional Boards</td>
+</tr>
+<tr>
+<td valign="top" align="left" style="border-left: solid 1pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt" scope="row">Proposed construction may involve storm-water discharges to surface waters of the state</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt">General Discharge Permits for Storm Water Associated with Construction Activity</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 1pt; border-bottom: solid 0.50pt">State Water Resources Control Board &#x2015;Regional Boards</td>
+</tr>
+<tr>
+<td valign="top" align="left" style="border-left: solid 1pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 1pt" scope="row">Proposed action, undertaking, or project which may result in discharge to waters of the state</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 1pt">Water Quality Certification</td>
+<td valign="top" align="left" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 1pt; border-bottom: solid 1pt">State Water Resources Control Board</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="sec5.2"><label>5.2</label>
+<title>Public involvement</title>
+<p>Timing for the permit application is a critical factor because permit applications may trigger public opposition. If it is determined that the situation requires public involvement, the preparation and implementation of a detailed plan using public participation can reduce the delays and costs associated with political controversy and litigation. In these situations, public involvement prior to permit application can help to build a positive relationship with those affected by the project, identify political and community concerns, obtain an informed consensus from project stakeholders, and provide a basis to increase credibility and reputation as a good neighbor.</p>
+<p>Public participation can be defined as the process of communicating with interested or affected individuals, organizations, and government entities before permit applications are filed. This approach seeks out the public&#x2019;s thoughts, concerns, fears, and opinions before decisions are made.</p>
+<p>Public participation differs from public relations or public information programs where information flows only outward from the constructing entity by providing two-way communication and collaborative problem solving with the goal of achieving better and more acceptable decisions. Every effective public participation program does, however, include a public information component. Public participation is mutual problem solving between the community and the constructing entity in an effort to reach a decision that achieves public acceptance.</p>
+<p>Common goals of a public participation plan are as follows:</p>
+<list list-type="ordered">
+<list-item><label>a)</label><p>Informing the public</p>
+</list-item>
+<list-item><label>b)</label><p>Information gathering</p>
+</list-item>
+<list-item><label>c)</label><p>Identifying public concerns and values</p>
+</list-item>
+<list-item><label>d)</label><p>Developing a consensus</p>
+</list-item>
+<list-item><label>e)</label><p>Achieving acceptance</p>
+</list-item>
+<list-item><label>f)</label><p>Developing and maintaining credibility</p>
+</list-item>
+<list-item><label>g)</label><p>Developing relationships with the community</p>
+</list-item>
+</list>
+<p>Some governmental agencies have enacted laws that require public participation prior to the permit application.</p>
+</sec>
+</sec>
+<sec id="sec6"><label>6.</label>
+<title>Design</title>
+<sec id="sec6.1"><label>6.1</label>
+<title>Aesthetics</title>
+<p>It is helpful to develop an aesthetic image of the substation so that it can be accepted by the community. Sites can be selected that fit into the context of present and future community patterns.</p>
+<p>Community acceptability of a site is influenced by the following:</p>
+<list list-type="ordered">
+<list-item><label>a)</label><p>Concerns about compatibility with present and future land uses</p>
+</list-item>
+<list-item><label>b)</label><p>Building styles in the surrounding environment</p>
+</list-item>
+<list-item><label>c)</label><p>Landscape of the site terrain</p>
+</list-item>
+<list-item><label>d)</label><p>Allowance for buffer zones for effective blending and landscaping, if required</p>
+</list-item>
+<list-item><label>e)</label><p>Site access that harmonizes with the community</p>
+</list-item>
+</list>
+<sec id="sec6.1.1"><label>6.1.1</label>
+<title>Visual simulation</title>
+<p>Traditionally, site rendering was an artist&#x2019;s sketch, drawing, painting, or photomontage with airbrush retouching, preferably in color, as accurate and realistic as possible. In recent years, these traditional techniques, although still employed, have given way to two- and three-dimensional computer-generated images, photorealism, modeling, and animation to simulate and predict the impact of proposed developments at the completion of the project. Also, in recent years with the satellite and aerial imagery, in addition to the substation itself an entire area has been driven or flown by in computer generated videos.</p>
+<p>This has led to increased accuracy and speed of image generation in the portrayal of new facilities for multiple-viewing (observer) positions, allowing changes to be made early in the decision-making process while avoiding costly alterations that sometimes occur later during construction.</p>
+<p>The level of the effort to provide visual simulation depends on the extent of detail that is requested for permitting or public meetings.</p>
+</sec>
+<sec id="sec6.1.2"><label>6.1.2</label>
+<title>Landscaping and topography</title>
+<sec id="sec6.1.2.1"><label>6.1.2.1</label>
+<title>Landscaping</title>
+<p>Landscaping, as a supplement to natural vegetation screening, may be a very effective aesthetic treatment where buffer spacing exists on site to provide vegetation concealment of a substation site. On a site with little natural screening, plantings can be used in concert with architectural features to complement and soften the visual effect.</p>
+<p>Shrubs, hedges, and other small plantings are useful for low coverage, fill-in, and accent. These may be employed informally and with variety. Low ground cover and grasses are effective on berms and in ditches. When planted on top of a berm, the impact of the landscaping plantings can be immediate for screening purposes. Coniferous trees give excellent coverage and color, and can be used in clusters, in hedges, or spaced apart. Size should be sufficient for the screening purpose but not so large as to impact clearances of overhead lines. Species selection may avoid animal or bird attractant types that create a hazard to the function and operation of equipment or personnel.</p>
+<p>All plantings may be locally available and compatible types, and may require minimum maintenance. Ongoing maintenance needs, such as irrigation and trimming, may also be considered.</p>
+<p>Landscape locations near walls and fences should not compromise substation grounding, maintenance access, or security.</p>
+</sec>
+<sec id="sec6.1.2.2"><label>6.1.2.2</label>
+<title>Topography</title>
+<p>Topography or land form, whether shaped by nature or by man, can be a useful element of the site to solve aesthetic and functional site development problems.</p>
+<p>The initial consideration is to carefully examine the immediate environment of the substation site to discover natural land forms that can influence how the site itself is molded and landscaped. For example, some sites may have a hillside backdrop that would absorb the skyline view or foreground slopes that influence the primary observation zone. Environmental topography design may consider the effect of screening, horizontal setback, and the background screen on the primary observation. Aesthetically, the land form within the site may reflect or blend with the topography of its environment. The use of land form may be evaluated in combination with plant materials. The sensitive blending of these two important elements can result in a meaningful site development. Trees and shrubs can be less massive and numerous when combined with ground forms of various shapes.</p>
+<p>The shape of topography will vary with each situation. The gentle soft forms might be entirely fitting for the wide open countryside, whereas more tailored, sculptured forms might be compatible with an urban setting.</p>
+<p>Functionally, earth forms can be permanent, visual screens constructed from normal on-site excavating operations. When combined with plantings of grass, bushes, or evergreens and a planned setback of the substation, berms can effectively shield the substation from nearby roads and residents. The design of earth forms should incorporate the water patterns to allow the water flow to leave the property within acceptable parameters. Appreciable cost savings can be realized by utilizing cut material spoil on the site for earth forms rather than removing it from the site. A layer of medium to coarse sand or geotextile fabric beneath a crushed stone surface can minimize the potential for sedimentation potential within a substation yard area that is long and steeply sloped. A satisfactory surfacing material is a well-graded, crushed aggregate. Roads can be hard paved if</p>
+<list list-type="ordered">
+<list-item><label>a)</label><p>Matching the appearance of neighboring entryways is important</p>
+</list-item>
+<list-item><label>b)</label><p>Required by local ordinance</p>
+</list-item>
+<list-item><label>c)</label><p>On a steep grade subject to erosion</p>
+</list-item>
+<list-item><label>d)</label><p>Required for equipment transportation</p>
+</list-item>
+</list>
+<p>Roads should be provided with appropriate surface drainage control.</p>
+</sec>
+</sec>
+<sec id="sec6.1.3"><label>6.1.3</label>
+<title>Fences and walls</title>
+<p>The primary means of limiting public access to substations is by the erection of a suitable barrier, such as a fence or a wall with warning signs. The National Electrical Safety Code<sup>&#x00AE;</sup> (NESC<sup>&#x00AE;</sup>) (<mixed-citation publication-type="standard"><std><std-ref type="short">Accredited Standards Committee C2</std-ref></std></mixed-citation>) requires that fences, screens, partitions, or walls be employed to keep unauthorized persons away from substation equipment.<xref ref-type="fn" rid="fn4"><sup>4</sup></xref>
+<fn id="fn4"><label><sup>4</sup></label><p> Information on references can be found in <xref ref-type="sec" rid="sec2">Clause&#x00A0;2</xref>.</p></fn> At a minimum, the barrier should meet the requirements of <break/><mixed-citation publication-type="standard"><std><std-ref type="short">IEEE&#x00A0;Std&#x00A0;80</std-ref></std></mixed-citation>&#x2122; <xref ref-type="bibr" rid="B4">[B4]</xref> and other applicable electrical safety codes and standards.<xref ref-type="fn" rid="fn5"><sup>5</sup></xref>
+<fn id="fn5"><label><sup>5</sup></label><p> The numbers in brackets correspond to those of the bibliography in <xref ref-type="app" rid="annex-A">Annex A</xref>.</p></fn></p>
+<p>Recommended clearances from substation live parts to the fence are specified in the NESC, and security methods are described in <mixed-citation publication-type="standard"><std><std-ref type="short">IEEE&#x00A0;Std&#x00A0;1402</std-ref></std></mixed-citation>&#x2122; <xref ref-type="bibr" rid="B8">[B8]</xref>.</p>
+<sec id="sec6.1.3.1"><label>6.1.3.1</label>
+<title>Chain-link fences</title>
+<p>This type of fence is the least vulnerable to graffiti and is generally the lowest-cost option. Chain-link fences can be galvanized or painted with neutral colors to minimize their visibility, or they can be obtained with vinyl cladding. They can also be installed with wooden slats or colored strips woven into the fence fabric. Grounding and maintenance considerations should be reviewed before selecting such options.</p>
+</sec>
+<sec id="sec6.1.3.2"><label>6.1.3.2</label>
+<title>Wood fences</title>
+<p>This type of fence should be constructed using naturally rot-resistant or pressure-treated wood, in natural color or stained for durability and appearance. A wood fence can be visually overpowering in some settings. Wood fences should be applied with caution because wood is more susceptible to deterioration or security breaches than masonry or metal.</p>
+</sec>
+<sec id="sec6.1.3.3"><label>6.1.3.3</label>
+<title>Walls</title>
+<p>Although metal panel and concrete block masonry walls cost considerably more than chain-link and wood fences, they deserve consideration where natural or landscaped screening does not provide a sufficient aesthetic treatment. Concrete or masonry walls also provide the benefit of noise suppression for urban locations. Each of these options is available in a range of types, shapes, and colors, and can be used in combination for an attractive architectural appearance. Brick and precast concrete can also be used in solid walls, but these materials can be far more expensive. These materials may be considered where necessary for architectural compatibility with neighboring facilities. Walls can be subject to graffiti, and this may be part of the consideration of their use. Access to substation equipment should be considered carefully.</p>
+</sec>
+</sec>
+<sec id="sec6.1.4"><label>6.1.4</label>
+<title>Color</title>
+<p>When substations are not well screened from the community, coloring may be considered to improve the visual effects.</p>
+<p>Above the skyline, the function of color is usually confined to eliminating reflective glare from bright metal surfaces. Because the sun&#x2019;s direction and the brightness of the background sky vary, no one color can soften the appearance of substation structures in the course of changing daylight.</p>
+<p>Below the skyline, color can be used in three aesthetic capacities, as follows:</p>
+<list list-type="ordered">
+<list-item><label>a)</label><p>Drab coloring, using earth tones and achromatic hues, is a technique that masks the metallic sheen of such objects as chain-link fences and steel structures, and reduces visual contrast with the surrounding landscape. Such coloring may have very limited variation in hues, but contrast by varying paint saturation is often more effective than a monotone coating. Colors and screening can often be used synergistically.</p>
+</list-item>
+<list-item><label>b)</label><p>Using color to direct visual attention to more aesthetically pleasing items, such as decorative walls and enclosures. In this use, some brightness is warranted, but highly saturated or contrasting hues may be avoided.</p>
+</list-item>
+<list-item><label>c)</label><p>Brightly colored equipment and structures can provide for an intensive visual impact.</p>
+</list-item>
+</list>
+<p>Use of non-industry standard color can be more expensive and may create maintenance issues in case of failure.</p>
+</sec>
+<sec id="sec6.1.5"><label>6.1.5</label>
+<title>Lighting</title>
+<p>In a residential area, lighting that differs from the lighting used on neighboring residential properties or unnecessarily focuses attention on the substation is likely to be unwelcome. Although all-night lighting can enhance substation security and access at night, it should be applied with due concern for nearby residences. Local jurisdictions may have additional lighting requirements.</p>
+<p>Interior lighting may also be used to enhance security and allow equipment status inspections. A lighting system should provide adequate ground-level lighting intensity around equipment and the control building area for security purposes without disruption to the surrounding community. High levels of nightly illumination will often result in complaints.</p>
+</sec>
+<sec id="sec6.1.6"><label>6.1.6</label>
+<title>Structures</title>
+<p>The importance of aesthetic structure design increases for structures that extend into the skyline. The skyline profile typically ranges from 6 m to 10 m aboveground. Transmission line termination structures are usually the tallest and most obvious. Use of underground line exits may have the greatest impact on the substation&#x2019;s skyline profile. Where underground exits are not feasible, low-profile station designs should be considered. The visual impact of the structures may be reduced if a low-profile design is used. Often the substation with low-profile structures can be brought below the nearby tree line profile. However, low-profile structures may impact the space requirements.</p>
+<p>For additional cost, the most efficient structure design can be modified to change the appearance of the steel for aesthetic purposes. Some ideas include the following:</p>
+<list list-type="ordered">
+<list-item><label>a)</label><p>Low-profile construction</p>
+</list-item>
+<list-item><label>b)</label><p>Climbing devices not visible in profile</p>
+</list-item>
+<list-item><label>c)</label><p>No splices in the skyline zone</p>
+</list-item>
+<list-item><label>d)</label><p>Limiting member aspect ratio for slimmer appearance</p>
+</list-item>
+<list-item><label>e)</label><p>Use of splices other than pipe-flange type</p>
+</list-item>
+<list-item><label>f)</label><p>Use of gusset plates with right angle corners not visible in profile</p>
+</list-item>
+<list-item><label>g)</label><p>Tapering ends of cantilevers</p>
+</list-item>
+<list-item><label>h)</label><p>Equal length of truss panel</p>
+</list-item>
+<list-item><label>i)</label><p>Making truss diagonals with an approximate 60&#x00B0; angle to chords</p>
+</list-item>
+<list-item><label>j)</label><p>Use of short knee braces or moment-resistant connections instead of full-height diagonal braces</p>
+</list-item>
+<list-item><label>k)</label><p>Use of lap splice plates only on the insides of H-section flanges</p>
+</list-item>
+<list-item><label>l)</label><p>Use of weathered or painted steel</p>
+</list-item>
+</list>
+</sec>
+<sec id="sec6.1.7"><label>6.1.7</label>
+<title>Enclosures</title>
+<p>Total enclosure of a substation, within a building that may serve other non-utility needs, is an option in urban settings where underground cables are used as supply and feeder lines. Enclosure by high walls, however, may be preferred if enclosure-type concealment is necessary for community acceptance.</p>
+<p>A less costly design alternative in non-urban locales that are served by overhead power lines is to take advantage of equipment enclosures to modify visual impacts. Relay and control equipment, station batteries, and indoor power switchgear all require enclosures. These enclosures can be aesthetically designed and strategically located to supplement landscape concealment of other substation equipment. The exterior appearance of these enclosures can also be designed (size, color, materials, shape) to match neighboring homes or buildings.</p>
+<p>Industrial-type, pre-engineered metal enclosures are a versatile and economic choice for substation equipment enclosures. Concrete block construction is also a common choice, for which special shaped and colored blocks may be selected to achieve a desired architectural effect. Brick, architectural metal panels, and precast concrete can also be used.</p>
+</sec>
+<sec id="sec6.1.8"><label>6.1.8</label>
+<title>Bus design</title>
+<p>Substations can be constructed partly or entirely within aboveground or belowground enclosures. However, cost is high and complexity is increased by fire-protection and heat-removal needs. Bus design for such facilities is not a community aesthetic concern, so this subclause is limited to aboveground substations.</p>
+<sec id="sec6.1.8.1"><label>6.1.8.1</label>
+<title>Air-insulated substations</title>
+<p>When chain-link fencing is used, the bus and associated substation equipment are exposed and directly visible. An outdoor bus may be multi-tiered or spread out at one level. Metal, wood, or concrete structures with insulators support such bus and power line terminations. Space permitting, a low-profile bus layout is generally best for aesthetics and is the easiest to conceal with landscaping, walls, and enclosures. Overhead transmission line terminating structures are taller and more difficult to conceal in such a layout. In dry climates, a low-profile bus can be achieved by excavating the earth area to install outdoor bus facilities. In substation sites with limited space it may be more acceptable to consider a high-profile design in order to limit the area required for the substation. This can provide benefits to customers who need a substation to accommodate new load but want to limit the substation footprint.</p>
+</sec>
+<sec id="sec6.1.8.2"><label>6.1.8.2</label>
+<title>Switchgear</title>
+<p>Metal-enclosed or metal-clad switchgear designs that employ either air or other insulation systems and enclose the bus and associated equipment in a metal enclosure are an alternative design for distribution voltages. These designs provide a compact low-profile installation that may be aesthetically acceptable.</p>
+</sec>
+<sec id="sec6.1.8.3"><label>6.1.8.3</label>
+<title>Gas-insulated substations (GIS)</title>
+<p>Bus and associated equipment can be enclosed within pipe-type enclosures using sulfur hexafluoride or another similar gas for insulation. Not only can this achieve considerable compactness and reduced site preparation for higher voltages, but it can also be installed lower to the ground. A GIS can be an economically attractive design where space is at a premium, especially if a building-type enclosure will be used to house substation equipment (see <mixed-citation publication-type="standard"><std><std-ref type="short">IEEE&#x00A0;Std&#x00A0;C37.123</std-ref></std></mixed-citation>&#x2122; <xref ref-type="bibr" rid="B10">[B10]</xref>). GIS systems should be economically evaluated verses air-insulated bus design.</p>
+</sec>
+</sec>
+</sec>
+<sec id="sec6.2"><label>6.2</label>
+<title>Noise</title>
+<p>Audible noise, particularly continuously radiated discrete tones (e.g., from power transformers), is the type of noise the community may find unacceptable. Community guidelines that establish acceptable noise levels can take the form of governmental regulations or individual/community reaction (permit denial, threat of complaint to utility regulators, etc.). Where noise is a potential concern, field measurements of the area ambient noise levels and computer simulations predicting the impact of the substation may be required. The cost implications of the mitigation methods (low-noise equipment, barriers or walls, noise cancellation techniques, etc.) may become a significant factor when a site is selected.</p>
+<p>Noise can be transmitted as a pressure wave either through the air or through solids. The majority of cases involving the observation and measurement of noise have dealt with noise being propagated through the air. However, there are reported cases of audible transformer noise appearing at distant observation points by propagating through the transformer foundation and underground solid rock formations. Since the occurrence of this is rare, there is no technical analysis or empirical data available to predict the likelihood of occurrence. It is best to avoid the situation by isolating the foundation from bedrock where the conditions are thought to favor transmission of vibrations.</p>
+<sec id="sec6.2.1"><label>6.2.1</label>
+<title>Noise sources</title>
+<sec id="sec6.2.1.1"><label>6.2.1.1</label>
+<title>Continuous audible sources</title>
+<p>The most noticeable audible noise generated by normal substation operation consists of continuously radiated audible discrete tones. Noise of this type is generated primarily by power transformers. Regulating transformers, reactors, and emergency generators, however, can also be sources. This noise is the type most likely to be subject to governmental regulation. Another source of audible noise in substations, in particular extra high voltage (EHV) substations, is corona from the bus and conductors.</p>
+</sec>
+<sec id="sec6.2.1.2"><label>6.2.1.2</label>
+<title>Continuous radio frequency (RF) sources</title>
+<p>Another type of continuously radiated noise that can be generated during normal operation is RF noise. These emissions can be broadband and can cause interference to radio and television signal reception on properties adjacent to the substation site. Objectionable RF noise is generally a product of unintended sparking, but can also be produced by corona.</p>
+</sec>
+<sec id="sec6.2.1.3"><label>6.2.1.3</label>
+<title>Impulse sources</title>
+<p>While continuously radiated noise is generally the most noticeable to substation neighbors, significant values of impulse noise can also accompany normal operation. Switching operations will cause both impulse audible and RF noise with the magnitude varying with voltage, load, and operation speed. Circuit-breaker operations will cause audible noise, particularly operation of air-blast breakers.</p>
+</sec>
+</sec>
+<sec id="sec6.2.2"><label>6.2.2</label>
+<title>Typical noise levels</title>
+<sec id="sec6.2.2.1"><label>6.2.2.1</label>
+<title>Equipment noise levels</title>
+<p>Equipment noise levels may be obtained from manufacturers, equipment tendering documents, or test results.</p>
+<p>Transformer noise will &#x201C;transmit&#x201D; and attenuate at different rates depending on the transformer size, voltage rating, loading, and design. Few complaints from nearby residents are typically received concerning substations with small transformers (e.g., less than 10 MVA), except in urban areas with little or no buffers. Complaints are more common as transformer size increases, especially within the first 170 m to 200 m. However, in very quiet rural areas where the nighttime ambient can reach 20 dBA to 25 dBA, the noise from the transformers of this size can be audible at distances of 305 m or more. Substations constructed on large parcels of land often have not resulted in many noise complaints because the transformer is further away from the public.</p>
+</sec>
+<sec id="sec6.2.2.2"><label>6.2.2.2</label>
+<title>Ambient noise levels</title>
+<p>The degree of annoyance with continuous audible noise is dependent in a large part upon the relative level of the ambient noise. The human ear will normally only notice the more dominant of several noises.</p>
+<p>Sources of ambient noise in the community include vehicular or railway traffic, factories, aircraft, animals, and appliances such as attic fans, air conditioners, and lawn mowers. If ambient noise is very low, even a small amount of wind can override the other noise sources and become the dominant ambient noise.</p>
+<p>The human ear distinguishes a particular sound source and establishes whether it is objectionable or not by comparing it to the general background or ambient noise to which it has become accustomed. Ambient noise is generally a broadband noise that covers a large range of frequencies, with no pronounced or outstanding tones. The addition of another broadband noise source, such as a fan, would not likely be distinguishable by the human ear. Car horns, gun shots, and transformer noise, being more or less of a pure tone, can readily be distinguished by the human ear if loud enough. Some jurisdictions may have additional requirements related to pure tones.</p>
+<p>Common outdoor noise levels are shown in <xref ref-type="table" rid="table2">Table&#x00A0;2</xref>.</p>
+<table-wrap id="table2" position="anchor"><label>Table 2&#x2014;</label><caption>
+<title>Common outdoor noise levels</title></caption>
+<table width="4.231in" cellpadding="5" rules="all" frame="box">
+<col width="51.26%"/>
+<col width="48.74%"/>
+<thead>
+<tr>
+<th valign="top" align="center" scope="col" style="border-left: solid 1pt; border-top: solid 1pt; border-right: solid 0.50pt; border-bottom: solid 1pt">Type</th>
+<th valign="top" align="center" scope="col" style="border-left: solid 0.50pt; border-top: solid 1pt; border-right: solid 1pt; border-bottom: solid 1pt">Noise level (dBA)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td valign="top" align="left" style="border-left: solid 1pt; border-top: solid 1pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt" scope="row">Jet flyover at 305 m</td>
+<td valign="top" align="center" style="border-left: solid 0.50pt; border-top: solid 1pt; border-right: solid 1pt; border-bottom: solid 0.50pt">110</td>
+</tr>
+<tr>
+<td valign="top" align="left" style="border-left: solid 1pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt" scope="row">Gasoline lawn mower at 0.9 m</td>
+<td valign="top" align="center" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 1pt; border-bottom: solid 0.50pt">100</td>
+</tr>
+<tr>
+<td valign="top" align="left" style="border-left: solid 1pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt" scope="row">Diesel truck at 15 m</td>
+<td valign="top" align="center" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 1pt; border-bottom: solid 0.50pt">90</td>
+</tr>
+<tr>
+<td valign="top" align="left" style="border-left: solid 1pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt" scope="row">Noisy urban daytime</td>
+<td valign="top" align="center" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 1pt; border-bottom: solid 0.50pt">80</td>
+</tr>
+<tr>
+<td valign="top" align="left" style="border-left: solid 1pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt" scope="row">Gasoline lawn mower at 30.5 m</td>
+<td valign="top" align="center" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 1pt; border-bottom: solid 0.50pt">70</td>
+</tr>
+<tr>
+<td valign="top" align="left" style="border-left: solid 1pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt" scope="row">Commercial area heavy traffic at 90 m</td>
+<td valign="top" align="center" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 1pt; border-bottom: solid 0.50pt">60</td>
+</tr>
+<tr>
+<td valign="top" align="left" style="border-left: solid 1pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt" scope="row">Quiet urban daytime</td>
+<td valign="top" align="center" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 1pt; border-bottom: solid 0.50pt">50</td>
+</tr>
+<tr>
+<td valign="top" align="left" style="border-left: solid 1pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt" scope="row">Quiet urban nighttime</td>
+<td valign="top" align="center" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 1pt; border-bottom: solid 0.50pt">40</td>
+</tr>
+<tr>
+<td valign="top" align="left" style="border-left: solid 1pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt" scope="row">Quiet suburban nighttime</td>
+<td valign="top" align="center" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 1pt; border-bottom: solid 0.50pt">30</td>
+</tr>
+<tr>
+<td valign="top" align="left" style="border-left: solid 1pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt" scope="row">Quiet rural nighttime</td>
+<td valign="top" align="center" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 1pt; border-bottom: solid 0.50pt">20</td>
+</tr>
+<tr>
+<td valign="top" align="left" style="border-left: solid 1pt; border-top: solid 0.50pt; border-right: solid 0.50pt; border-bottom: solid 0.50pt" scope="row">Threshold of hearing</td>
+<td valign="top" align="center" style="border-left: solid 0.50pt; border-top: solid 0.50pt; border-right: solid 1pt; border-bottom: solid 0.50pt">10</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot><attrib>Source: Fundamental and Abatement of Highway Traffic Noise. By permission of BBN Corporation.</attrib>
+</table-wrap-foot>
+</table-wrap>
+<p>Highway traffic can provide a base ambient noise that can help shield substation noise. While it is easy to measure traffic noises near the highway, it becomes increasingly difficult to measure them at distances of 1.5 km to 3 km. A substation could benefit from the shielding effect of highway noise if it is located less than 3 km from a highway.</p>
+</sec>
+<sec id="sec6.2.2.3"><label>6.2.2.3</label>
+<title>Attenuation of noise with distance</title>
+<p>The rate of attenuation of noise varies with distance for different types of sound sources depending on their characteristics. Point sound sources that radiate equally in all directions will decrease at a rate of 6 dB for each doubling of distance. Cylindrical sources vibrating uniformly in a radial direction will act like long source lines and the sound pressure will drop 3 dB for each doubling of distance. Flat planar surfaces will produce a sound wave with all parts of the wave tracking in the same direction (zero divergence). Hence, there will be no decay of the pressure level due to distance only. To determine the effect distance will have requires the designer to first identify the characteristics of the source before proceeding with the design.</p>
+<p>A transformer will exhibit combinations of all of the above sound sources depending on the distance and location of the observation point. Because of its height and width, which can be one or more wavelengths, and its non-uniform configuration, the sound pressure waves will have directional characteristics with very complex patterns. Close to the transformer (near field), these vibrations will result in lobes with variable pressure levels. Hence the attenuation of the noise level will be very small. If the width (<italic>W</italic>) and height (<italic>H</italic>) of the transformer are known then the near field is defined, from observation, as any distance less than <inline-formula><alternatives><tex-math notation="LaTeX">$2\sqrt {WH} $</tex-math><inline-graphic xlink:href="1127-2013_mml_m1.eps"/></alternatives></inline-formula>from the transformer.</p>
+<p>Further from the transformer (far field), the noise will attenuate in a manner similar to the noise emitted from a point source. The attenuation is approximately equal to 6 dB for every doubling of the distance. It never becomes a true point source since it retains some directional planar and cylindrical wave characteristics. Consequently, the noise level will still vary with direction (i.e., full side view versus an edge view) even if distance remains constant. Studies have shown that the sound pressure in a given direction can deviate as much as 4 dB above or below the average noise level. The deviation will occur over less than 10% of the circumference of the transformer. For overexcited transformers, the noise at the tank and hence any observation point can be significantly higher than the noise level at rated voltage.</p>
+<p>For far field effect, <xref ref-type="disp-formula" rid="deqn1">Equation&#x00A0;(1)</xref> has been developed to represent the attenuation of sound for transformers as a function of the height and width of the main transformer tank. Since height and width are generally proportional to the transformer voltage and capacity ratings, <xref ref-type="disp-formula" rid="deqn2">Equation&#x00A0;(2)</xref> has been further modified to relate attenuation to these transformer ratings. Both equations can be readily plotted graphically for comparison to ambient noise levels.</p><disp-formula id="deqn1"><alternatives><tex-math notation="LaTeX">\[N =  - 4.4 + dBT - 20\log (\frac{D}{{\sqrt {WH} }})\]</tex-math><inline-graphic xlink:href="1127-2013_mml_m2.eps"/></alternatives><label>(1)</label></disp-formula>
+<p>or</p><disp-formula id="deqn2"><alternatives><tex-math notation="LaTeX">\[N = 4.1 + dBT + 2.08\log \{ (kV)(kVA)\}  - 20\log D\]</tex-math><inline-graphic xlink:href="1127-2013_mml_m3.eps"/></alternatives><label>(2)</label></disp-formula>
+<p>In both cases, far field is defined as follows:</p><disp-formula><alternatives><tex-math notation="LaTeX">\[D &gt; 2\sqrt {WH} \]</tex-math><inline-graphic xlink:href="1127-2013_mml_m4.eps"/></alternatives><legend>
+<p>where</p>
+<def-list><def-item><term><inline-formula><alternatives><tex-math notation="LaTeX">$N$</tex-math><inline-graphic xlink:href="1127-2013_mml_m5.eps"/></alternatives></inline-formula></term>
+<def><p>is noise (dBA) at a point distance D from the transformer</p></def></def-item><def-item><term><inline-formula><alternatives><tex-math notation="LaTeX">$dBT$</tex-math><inline-graphic xlink:href="1127-2013_mml_m6.eps"/></alternatives></inline-formula></term>
+<def><p>is specified noise level at the transformer (dBA)</p></def></def-item><def-item><term><inline-formula><alternatives><tex-math notation="LaTeX">$kVA$</tex-math><inline-graphic xlink:href="1127-2013_mml_m7.eps"/></alternatives></inline-formula></term>
+<def><p>is transformer size (self-cooled rating)</p></def></def-item><def-item><term><inline-formula><alternatives><tex-math notation="LaTeX">$kV$</tex-math><inline-graphic xlink:href="1127-2013_mml_m8.eps"/></alternatives></inline-formula></term>
+<def><p>is high-voltage winding (phase-to-phase)</p></def></def-item><def-item><term><inline-formula><alternatives><tex-math notation="LaTeX">$W$</tex-math><inline-graphic xlink:href="1127-2013_mml_m9.eps"/></alternatives></inline-formula></term>
+<def><p>is width of main tank (ft)</p></def></def-item><def-item><term><inline-formula><alternatives><tex-math notation="LaTeX">$H$</tex-math><inline-graphic xlink:href="1127-2013_mml_m10.eps"/></alternatives></inline-formula></term>
+<def><p>is height of main tank (ft)</p></def></def-item><def-item><term><inline-formula><alternatives><tex-math notation="LaTeX">$D$</tex-math><inline-graphic xlink:href="1127-2013_mml_m11.eps"/></alternatives></inline-formula></term>
+<def><p>is distance from the transformer to the point of interest (ft)</p></def></def-item>
+</def-list></legend></disp-formula>
+<p>If <italic>W</italic>, <italic>H</italic>, and <italic>D</italic> are expressed in meters, <xref ref-type="disp-formula" rid="deqn1">Equation&#x00A0;(1)</xref> remains unchanged as it is dimensionless. <break/><xref ref-type="disp-formula" rid="deqn2">Equation&#x00A0;(2)</xref> becomes <xref ref-type="disp-formula" rid="deqn3">Equation&#x00A0;(3)</xref>:</p><disp-formula id="deqn3"><alternatives><tex-math notation="LaTeX">\[N =  - 6.2 + dBT + 2.08\log [(kV)(kVA)] - 20\log D(m)\]</tex-math><inline-graphic xlink:href="1127-2013_mml_m12.eps"/></alternatives><label>(3)</label></disp-formula>
+<p>With respect to more than one transformer, the contribution of each source at the point of observation should be calculated separately. The value of each is combined as the logarithmic sum of the two. <xref ref-type="fig" rid="fig1">Figure&#x00A0;1</xref> may be used to approximate this logarithmic sum. If a transformer has a fan array, the noise contribution of the fans can be calculated using the same equation where <italic>W</italic> and <italic>H</italic> are the fan array dimensions. A designer should determine the need to add design margin to the layout of a new station if transformer noise will be a concern.</p>
+<p>For a distance less than <inline-formula><alternatives><tex-math notation="LaTeX">$2\sqrt {WH} $</tex-math><inline-graphic xlink:href="1127-2013_mml_m13.eps"/></alternatives></inline-formula>, these equations will not apply as the sound pressure attenuation is influenced by factors other than logarithmic reduction.</p>
+<fig id="fig1" position="float"><label>Figure 1&#x2014;</label><caption><p>Nomograph for determining combination sound levels</p></caption><graphic xlink:href="1127-2013_fig1.tif"/></fig>
+</sec>
+<sec id="sec6.2.2.4"><label>6.2.2.4</label>
+<title>Governmental regulations</title>
+<p>Governmental regulations may impose absolute limits on emissions, usually varying the limits with the zoning of the adjacent properties. Such limits are often enacted by cities, villages, and other incorporated urban areas where limited buffer zones often exist between property owners.</p>
+<p>Additional governmental noise regulations address noise levels by limiting the increase above the existing ambient. Other regulations could limit prominent discrete tones or set specific limits by octave bands.</p>
+</sec>
+</sec>
+<sec id="sec6.2.3"><label>6.2.3</label>
+<title>Noise abatement methods</title>
+<p>It is beyond the scope of this guide to make recommendations as to which method of noise abatement is best suited for specific applications due to the wide range of cost implications and site variables that can exist. However, as an aid to those engaged in the design of noise abatement systems, several examples of various types that have been used successfully are described in <xref ref-type="sec" rid="sec6.2.3.1">6.2.3.1</xref> through <xref ref-type="sec" rid="sec6.2.3.7">6.2.3.7</xref>.</p>
+<p>The likelihood of a noise complaint is dependent on several factors, mostly related to human perceptions. As a result, the preferred noise abatement method is time dependent as well as site specific. Placement of the substation in an isolated area with few neighbors may be initially successful. However, development of the area during the life of the substation could result in additional neighbors. In general, the existence of a substation prior to the arrival of new neighbors may not prevent a noise complaint. On the other hand, increased development will probably bring with it an associated increase in the background ambient, which may help to reduce the likelihood of a complaint.</p>
+<p>In addition, the concept of change is important. When a new substation is built in a previously quiet residential or rural area, the transformer noise will represent a noticeable change, with an increased likelihood of being perceived as being an annoyance. Given enough time, its effect will become less noticeable. People may become accustomed to continuous background noise, such as airplanes landing and taking off from nearby airports, and effectively tune out the background noise. A similar psychological reaction to transformer noise can occur, which is one reason the addition of a second transformer at an existing station may not generate community reaction to the increased noise.</p>
+<p>If a second adjacent transformer produces an identical noise level to the existing transformer (e.g., <break/>75 dBA), the total sound will be 78 dBA for a net increase of only 3 dB. This is due to the logarithmic effect associated with a combination of noise sources. The graph shown in <xref ref-type="fig" rid="fig1">Figure&#x00A0;1</xref> can be used to determine the resultant noise level of two noise sources. Most people cannot perceive changes in noise levels of 3 dB or less.</p>
+<sec id="sec6.2.3.1"><label>6.2.3.1</label>
+<title>Reduced transformer sound levels</title>
+<p>Since power transformers, voltage regulators, and reactors are the primary sources of continuously radiated discrete tones in a substation, careful attention to equipment design can have a significant effect on controlling noise emissions at the substation property line. This equipment can be specified and manufactured at an additional cost with noise emissions below manufacturer&#x2019;s standard levels, with values as much as 10 dB below those levels being typical.</p>
+<p>In severely restrictive cases, transformers can be specified with noise emissions 20 dB less than the manufacturers&#x2019; standard levels, but usually at a significant increase in cost. Also, inclusion of bid evaluation factor(s) for reduced losses in the specification can impact the noise level of the transformer. Low-loss transformers are generally quieter than standard designs.</p>
+</sec>
+<sec id="sec6.2.3.2"><label>6.2.3.2</label>
+<title>Low-impulse noise equipment</title>
+<p>Outdoor-type switching equipment is the cause of most impulse noise. Switchgear construction and the use of vacuum or puffer circuit breakers, where possible, are the most effective means of controlling impulse emissions. The use of circuit switchers or air-break switches with whips and/or vacuum bottles, for transformer and line switching, may also provide impulse-emission reductions over standard air-break switches.</p>
+</sec>
+<sec id="sec6.2.3.3"><label>6.2.3.3</label>
+<title>RF noise and corona-induced audible noise control</title>
+<p>Continuously radiated RF noise and corona-induced audible noise can be controlled by the use of corona- free hardware and shielding for high-voltage conductors and equipment connections, and attention to conductor shapes to avoid sharp corners. Angle and bar conductors have been used successfully up to high voltages without objectionable corona if corners are rounded at the ends of the conductors and bolts are kept as short as possible.</p>
+<p>Tubular shapes may be required at extra high voltages. Pronounced edges, extended bolts, and abrupt ends on the conductors can cause significant RF noise to be radiated. The diameter of the conductor also has an effect on the generation of corona, particularly in wet weather when water droplets disturb the smooth surface of conductors. Increasing the size of single grading rings or conductor diameter may not necessarily solve the problem. In some cases it may be better to use multiple, smaller diameter, grading rings.</p>
+</sec>
+<sec id="sec6.2.3.4"><label>6.2.3.4</label>
+<title>Site location</title>
+<p>For new substations to be placed in an area known to be sensitive to noise levels, proper choice of the site location can be effective as a noise abatement strategy. Obviously, a location isolated from all neighbors will minimize the likelihood of a noise complaint. Where this is not possible, the advantage of sites in high ambient noise level areas may be considered. Locations in industrial parks or near airports, expressways, or commercial zones can provide almost continuous ambient noise levels of 50 dB or higher, minimizing the likelihood of a complaint. Placement of substations near backdrop hills may redirect the radiant sound as might substations set below grade and surrounded by berms.</p>
+</sec>
+<sec id="sec6.2.3.5"><label>6.2.3.5</label>
+<title>Larger yard area</title>
+<p>Noise intensity varies inversely with distance. An effective strategy for controlling noise of all types involves increasing the size of the parcel of real estate on which to locate the substation.</p>
+</sec>
+<sec id="sec6.2.3.6"><label>6.2.3.6</label>
+<title>Equipment placement</title>
+<p>Within a given yard size, the effect of noise sources on the surroundings can be mitigated by careful siting of the noise sources within the confines of the substation property. In addition, making provisions for the installation of mobile transformers, emergency generators, etc., near the center of the property, rather than at the edges, will lessen the effect on the neighbors.</p>
+</sec>
+<sec id="sec6.2.3.7"><label>6.2.3.7</label>
+<title>Barriers or walls</title>
+<p>If adequate space is not available to dissipate the noise energy before reaching the property line, structural elements might be required. These can consist of walls, sound-absorbing panels, or deflectors. In addition, earth berms or below-grade installation may be effective. It may be possible to deflect audible noises, especially the continuously radiated tones most noticeable to the public, to areas not expected to be troublesome. Foliage, in spite of the potential aesthetic benefit and psychological effect, is not particularly effective for noise reduction purposes.</p>
+<p>Properly constructed sound barriers can provide several decibels of reduction in the noise level. An effective barrier involves a proper application of the basic physics of the following:</p>
+<list list-type="ordered">
+<list-item><label>a)</label><p>Transmission loss through masses</p>
+</list-item>
+<list-item><label>b)</label><p>Sound diffraction around obstacles</p>
+</list-item>
+<list-item><label>c)</label><p>Standing waves behind reflectors</p>
+</list-item>
+<list-item><label>d)</label><p>Absorption at surfaces</p>
+</list-item>
+</list>
+<p>In general, materials with a high mass have a good transmission loss. As a general rule, it can be said that if a barrier of sufficient height to shield the noise is constructed of a material that can support itself and resist the wind load imposed upon it simultaneously, it will meet the transmission loss requirements. Due to the sound diffraction around the barrier, materials and transmission losses greater than 25 dB will not affect the new attenuation produced by the wall at large distances.</p>
+<p>The height of the wall is determined primarily by the diffraction of sound around the wall. A significant reduction in sound is obtained when the barrier extends approximately one wavelength (about 3 m at <break/>120 Hz) above, as well as beyond the line of sight from the transformer center to the listener. Where a specific decibel reduction is desired or known, a more precise determination of the height and length of walls necessary to alleviate the noise problem can be made. The formula for calculating the necessary height and length of the walls is based on the Fresnel theory of the diffraction of a point source of light over a knife edge. Wells and Fehr converted the Fresnel formula to express it in terms of sound waves rather than light waves. In turn, sound engineers have transformed the Wells-Fehr theorem into <xref ref-type="disp-formula" rid="deqn4">Equation&#x00A0;(4)</xref>:</p><disp-formula id="deqn4"><alternatives><tex-math notation="LaTeX">\[d{B_{120Hz}} = 9.5\log [\sqrt {{R^2} + {h^2}}  - R] + 3.8\]</tex-math><inline-graphic xlink:href="1127-2013_mml_m14.eps"/></alternatives><label>(4)</label></disp-formula>
+<p>(For 240 Hz, add 2.8 to result of 120 Hz calculation; for 360 Hz, add 4.5 to result of 120 Hz calculation.)</p><disp-formula><legend>
+<p>where</p>
+<def-list>
+</def-list></legend></disp-formula><disp-formula><legend>
+<def-list><def-item><term><inline-formula><alternatives><tex-math notation="LaTeX">$R$</tex-math><inline-graphic xlink:href="1127-2013_mml_m15.eps"/></alternatives></inline-formula></term>
+<def><p>is the distance (ft) from the geometric center of the transformer tank to the inside surface of the wall</p></def></def-item>
+</def-list></legend></disp-formula><disp-formula><legend>
+<def-list><def-item><term><inline-formula><alternatives><tex-math notation="LaTeX">$h$</tex-math><inline-graphic xlink:href="1127-2013_mml_m16.eps"/></alternatives></inline-formula></term>
+<def><p>is both the height of the wall above the line drawn from the observer to the geometric center and the horizontal length of the wall in both directions from a point opposite to the geometric center at distance <italic>R</italic></p></def></def-item>
+</def-list></legend></disp-formula>
+<p>With known values for <italic>R</italic> and the decibel reduction desired, a specific value of <italic>h</italic> can be calculated. If <italic>R</italic> and <italic>h</italic> are expressed in meters, <xref ref-type="disp-formula" rid="deqn4">Equation&#x00A0;(4)</xref> becomes <xref ref-type="disp-formula" rid="deqn5">Equation&#x00A0;(5)</xref>:</p><disp-formula id="deqn5"><alternatives><tex-math notation="LaTeX">\[d{B_{120Hz}} = 9.5\log [\sqrt {{R^2} + {h^2}}  - R] + 8.7\]</tex-math><inline-graphic xlink:href="1127-2013_mml_m17.eps"/></alternatives><label>(5)</label></disp-formula>
+<p>(For 240 Hz, add 7.7 to result of 120 Hz calculation; for 360 Hz, add 9.4 to result of 120 Hz calculation.)</p>
+<p>Whenever sound is reflected by a wall, the original wave and its reflection combine to form standing waves. In order to limit the increased sound level that can result from these standing waves, the wall should be placed at odd multiples of a quarter wavelength of the 120 Hz sound being attenuated away from the transformer tank wall. Wall placements at multiples of a half wavelength should be avoided. In addition to selecting the proper spacing to eliminate standing waves, it is necessary to absorb the sound at the inner surface of the barrier to obtain the best results. Tests have shown that even with proper wall spacing, a hard surfaced wall can result in a noise increase of 1 dB to 3 dB. Specially designed sound absorbing masonry blocks with cavities resonant at 120 Hz can also be effective.</p>
+<p>If it is desired to control the sound in one direction, a two- or three-sided barrier can be used. Model tests have shown that predictable attenuation can be obtained over a 90&#x00B0; sector (see <xref ref-type="fig" rid="fig2">Figure&#x00A0;2</xref>). Outside the 90&#x00B0; sector, attenuation is somewhat lower, and the noise radiated to the unshielded regions can increase. Two- or three-sided barriers can be used when there is little chance of a complaint coming from the open side of the barrier. The location of nearby control houses and other large surfaces should also be noted as they can act as a reflective surface and increase the sound level in the opposite direction. Four-sided barriers can be used with predictable results only if the inside surfaces are lined with a good absorbing material to prevent multiple reflections. If greater attenuation is required, a partial roof can be constructed. As the barrier becomes more complete, however, transformer cooling can become a problem. This may make it necessary to derate or modify the transformer to add more fans, or admit air through the bottom of the wall through sound-absorbing ducts. Another alternative for forced oil and air (FOA) transformers is to mount coolers with low-noise fans outside the sound enclosure using extended piping and vibration isolators.</p>
+<fig id="fig2" position="float"><label>Figure 2&#x2014;</label><caption><p>Regions of sound attenuation and sound increase around <break/>(a) L-shaped barrier (two-sided) and (b) U-shaped barrier (three-sided)</p></caption><graphic xlink:href="1127-2013_fig2.tif"/></fig>
+</sec>
+</sec>
+<sec id="sec6.2.4"><label>6.2.4</label>
+<title>Active noise cancellation techniques</title>
+<p>Another solution to the problem of transformer noise involves use of active noise control technology to cancel unwanted noise at the source and is based on advances in digital controller computer technology. Active noise cancellation systems can be tuned to specific problem frequencies or bands of frequencies achieving noise reduction of up to 20 dB.</p>
+</sec>
+<sec id="sec6.2.5"><label>6.2.5</label>
+<title>Community acceptance</title>
+<p>The noise level at which transformers become an annoyance is not necessarily dependent upon the level of the transformer noise but may depend upon the differential between ambient and added noise. If the transformer can be heard, it can be an annoyance. Information from the noise profile study may be used for a presentation to obtain community acceptance.</p>
+<p>Noise attenuation with distance is logarithmic, and even where large buffer zones exist, the noise levels from larger transformers can exceed 25 dBA to 30 dBA at 300 m or more. In quiet rural areas, and some suburban areas, low nighttime ambient sound levels of 30 dBA or less are possible. The higher background ambient noise levels resulting from high traffic volume, business and industrial activity, and the normal household activities such as children playing, dogs barking, lawn mowing, etc., will be missing during the evening and nighttime hours. On warm summer nights, nearby residents can find the transformer noise level to be annoying (for sleeping with open windows, sitting outside, etc.). As a result, sound levels well below the ones imposed by governmental regulations may have to be considered to lessen complaints.</p>
+<p>Objections to substation noise levels below those set by governmental regulations can also occur in urban areas. However, the benefit resulting from higher ambient background levels of 35 dBA to 45 dBA or more (nighttime) can be offset by the closer proximity of nearby residents (in some cases less that 30 m). Community acceptance of noise levels may not always have a technical basis. Residents who are annoyed simply by the presence of the substation may find perceived excessive noise levels to be a tangible factor upon which to base a complaint.</p>
+</sec>
+</sec>
+<sec id="sec6.3"><label>6.3</label>
+<title>Electric and magnetic fields</title>
+<p>Electric substations produce electric and magnetic fields. These power frequency electric and magnetic fields are a natural consequence of electrical circuits and are found around appliances and machines in the home and workplace. They can be either calculated or directly measured. Governmental regulations concerning levels may exist, and where they do, the substation design should comply.</p>
+<p>In a substation, the strongest fields near the perimeter fence come from the transmission and distribution lines entering and leaving the substation. The strength of fields from equipment inside the fence decreases rapidly with distance, reaching very low levels at relatively short distances beyond substation fences.</p>
+<p>There has been substantial interest by the public and the scientific community in the question of whether the exposure to these fields involves a risk to humans or the environment. Worldwide, the many epidemiological, engineering, and biological studies of the effects and risks of EMF on people have been inconclusive in their results and for many the questions on the health risks remain unanswered.</p>
+<p>In response to the public concerns with respect to EMF levels, whether perceived or real, and to governmental regulations, the substation designer may consider design measures to lower EMF levels or public exposure to fields while maintaining reliable electric service.</p>
+<sec id="sec6.3.1"><label>6.3.1</label>
+<title>Electric and magnetic field sources in a substation</title>
+<p>Typical sources of electric and magnetic fields in substations include the following:</p>
+<list list-type="ordered">
+<list-item><label>a)</label><p>Transmission and distribution lines entering and exiting the substation</p>
+</list-item>
+<list-item><label>b)</label><p>Buswork</p>
+</list-item>
+<list-item><label>c)</label><p>Transformers</p>
+</list-item>
+<list-item><label>d)</label><p>Air core reactors</p>
+</list-item>
+<list-item><label>e)</label><p>Switchgear and cabling</p>
+</list-item>
+<list-item><label>f)</label><p>Line traps</p>
+</list-item>
+<list-item><label>g)</label><p>Circuit breakers</p>
+</list-item>
+<list-item><label>h)</label><p>Ground grid</p>
+</list-item>
+<list-item><label>i)</label><p>Capacitors</p>
+</list-item>
+<list-item><label>j)</label><p>Battery chargers</p>
+</list-item>
+<list-item><label>k)</label><p>Computers</p>
+</list-item>
+</list>
+</sec>
+<sec id="sec6.3.2"><label>6.3.2</label>
+<title>Electric fields</title>
+<p>Electric fields are present whenever voltage exists on a conductor. Electric fields are not dependent on the current. The magnitude of the electric field is a function of the operating voltage and decreases with the square of the distance from the source. The strength of an electric field is measured in volts per meter. The most common unit for this application is kilovolts per meter. The electric field can be easily shielded (the strength can be reduced) by any conducting surface such as trees, fences, walls, buildings, and most structures in substations.</p>
+<p>In substations, the electric field is extremely variable due to the screening effect provided by the presence of the grounded steel structures used for electric bus and equipment support.</p>
+<p>Although the level of the electric fields could reach levels of approximately 13 kV/m in the immediate vicinity of high-voltage apparatus, such as near 500 kV equipment, the level of the electric field decreases significantly toward the perimeter fence. At the fence, which is at least 6.4 m from the nearest live 500 kV conductor, the level of the electric field approaches zero kV/m. If the incoming or outgoing lines are underground, the level of the electric field at the point of crossing the fence is negligible. Since the scope of this guide is community acceptance, this guide does not cover occupational guidelines.</p>
+<p>There may be governmental standards specifically for electric fields in substations (at the property line). It is recommended that any governmental standards and guidelines be reviewed.</p>
+<sec id="sec6.3.2.1"><label>6.3.2.1</label>
+<title>Reduction methods</title>
+<p>Reduction techniques that may be available to the substation designers are as follows:</p>
+<list list-type="ordered">
+<list-item><label>a)</label><p>Increase the height of the buses. If the height of buses doubles, the level of electric field directly underneath the bus decreases by a factor of four.</p>
+</list-item>
+<list-item><label>b)</label><p>Modifying phase spacing and bus diameter. Theoretically, a decrease of 50% of either phase spacing or bus diameter could cause a reduction in the electric field level by approximately 10%. Allowable phase spacing reduction may be limited by other factors such as electrical clearances and short-circuit forces. Some phasing arrangement on parallel circuits, such as ABC on one circuit and CBA on the other circuit, will result in increasing the field level because the fields of the adjacent C phases add together.</p>
+</list-item>
+<list-item><label>c)</label><p>Optimize substation layout. The presence of nearby buses, either grounded or at lower voltages, acts as a shield and reduces the electric field in the immediate area.</p>
+</list-item>
+<list-item><label>d)</label><p>Use natural shielding. Trees and other vegetation along the property line might reduce the electric field level there.</p>
+</list-item>
+</list>
+</sec>
+<sec id="sec6.3.2.2"><label>6.3.2.2</label>
+<title>Community acceptance</title>
+<p>Community acceptance of a project&#x2019;s electric field levels can be improved by open, direct, and honest communication of the electric field design to the public. By clearly and plainly demonstrating the definition and design levels of electric fields, informed consent can be reached.</p>
+</sec>
+</sec>
+<sec id="sec6.3.3"><label>6.3.3</label>
+<title>Magnetic fields</title>
+<p>Magnetic fields are present whenever current flows in a conductor, and are not voltage dependent. The level of these fields also decreases with distance from the source but these fields are not easily shielded. Unlike electric fields, conducting materials such as the earth, or most metals, have little shielding effect on magnetic fields.</p>
+<p>Magnetic fields are measured in Webers per square meter (Tesla) or Maxwells per square centimeter (Gauss). One Gauss = 10<sup>&#x2212;4</sup> Tesla. The most common unit for this application is milli-Gauss (10<sup>&#x2212;3</sup> Gauss). Various factors affect the levels of the fields, including the following:</p>
+<list list-type="ordered">
+<list-item><label>a)</label><p>Current magnitude</p>
+</list-item>
+<list-item><label>b)</label><p>Phase spacing</p>
+</list-item>
+<list-item><label>c)</label><p>Bus height</p>
+</list-item>
+<list-item><label>d)</label><p>Phase configurations</p>
+</list-item>
+<list-item><label>e)</label><p>Distance from the source</p>
+</list-item>
+<list-item><label>f)</label><p>Phase unbalance (magnitude and angle)</p>
+</list-item>
+</list>
+<p>Magnetic fields decrease with increasing distance (<italic>r</italic>) from the source. The rate is an inverse function and is dependent on the type of source. For point sources such as motors and reactors, the function is 1/<italic>r</italic><sup>3</sup>; for three-phase, balanced conductors the function is 1/<italic>r</italic><sup>2</sup>. Besides distance, conductor spacing and phase balance have the largest effect on the magnetic field level because they control the rate at which the field changes.</p>
+<p>Magnetic fields can sometimes be shielded by specially engineered enclosures. The application of these shielding techniques in a power system environment is minimal because of the substantial costs involved and the difficulty of obtaining practical designs.</p>
+<p>The highest magnetic field levels will most often be found directly underneath the overhead lines or above the underground lines entering or exiting the substations. The magnetic field levels produced by the substation itself are lower because of the buffer zone present between the substation equipment and the fence line.</p>
+<p>There may be governmental standards specifically for magnetic fields in substations (at the property line). It is recommended that any governmental standards and guidelines be reviewed.</p>
+<sec id="sec6.3.3.1"><label>6.3.3.1</label>
+<title>Magnetic field measurements</title>
+<p>Measurements can be made using a commercially available, three-axis recording magnetic field meter. Measurements should be made as a minimum at the property line. Additional measurements could be taken at appropriate locations such as the substation fence line. The two basic measurement types are as follows:</p>
+<list list-type="ordered">
+<list-item><label>a)</label><p>Snapshot&#x2015;Survey of magnetic field levels made at one instant in time</p>
+</list-item>
+<list-item><label>b)</label><p>Timed&#x2015;Snapshots made over a daily or weekly load cycle</p>
+</list-item>
+</list>
+<p>Measurements should be made to establish ambient levels at new sites, determine baseline levels at existing sites, or to verify calculated values. Results can be presented as follows:</p>
+<list list-type="bullet">
+<list-item><label>&#x2014;</label><p>Line graphs showing magnetic field levels versus linear distance along fence or property lines. Sources of peak field levels should be identified where possible. These are usually due to overhead and/or underground power lines into or out of the substation.</p>
+</list-item>
+<list-item><label>&#x2014;</label><p>Contour plots showing magnetic field levels as contour lines on a site plan. The location of major site facilities such as buses, transformers, control building, fence, roads, and overhead and/or underground lines should be shown.</p>
+</list-item>
+<list-item><label>&#x2014;</label><p>Three-dimensional plot of magnetic field levels on a site plan.</p>
+</list-item>
+</list>
+</sec>
+<sec id="sec6.3.3.2"><label>6.3.3.2</label>
+<title>Magnetic field calculation methods</title>
+<p>If it is necessary to calculate the field levels within the station, it should be recognized that this could be complex, and it is recommended that commercially available computer programs be used. Several computer programs are available that utilize a simplified representation of the substation to model and vary the magnetic field levels in and around a substation. The model typically includes the high-voltage buses and conductors and the last one or two spans of the transmission and distribution lines into or out of the substation. It is important to accurately model the phase relationship of the substation conductors and the lines. It is recognized that the relative position of the phase conductors may not be known when all three conductors are installed in a common duct. The phase arrangement assumed in this circumstance should be chosen by analyzing many possible combinations of conductors in the duct bank and selecting one that results in magnetic field levels greater than the median field levels of the combinations evaluated.</p>
+<p>The following are some common assumptions that could be considered; however, actual conditions may change the results:</p>
+<list list-type="ordered">
+<list-item><label>a)</label><p>Loads include peak loads or transformer nameplate loads.</p>
+</list-item>
+<list-item><label>b)</label><p>Transmission and distribution circuits have balanced loads. Neutral and ground currents are usually not considered.</p>
+</list-item>
+<list-item><label>c)</label><p>Substation is in its normal operating state with regard to breaker and switch positions and equipment in service.</p>
+</list-item>
+<list-item><label>d)</label><p>Equipment such as high-voltage circuit breakers, switches, transformers, switchgear, control cables, and low-voltage power cables are typically not modeled.</p>
+</list-item>
+</list>
+<p>In evaluating the results, modifications should be considered when the substation designer has specific regulation criteria or governmental guidelines for magnetic field reduction. Some utilities have been directed by government agencies to take EMF reduction steps on transmission, substation, and distribution facilities to reduce exposure to magnetic fields. This criterion is generally intended to be applied to new construction where design changes can be made with little or no increase in the cost of the substation.</p>
+</sec>
+<sec id="sec6.3.3.3"><label>6.3.3.3</label>
+<title>Reduction methods</title>
+<p>Reduction techniques that may be available to the substation designer include the following:</p>
+<list list-type="ordered">
+<list-item><label>a)</label><p>Increase the distance from the sources. The substation designer should choose the area of interest for reduction and the distance to be increased. One method is to consider the areas that are accessible to the public. Limiting public access to the areas with the lowest fields may involve moving the substation security fence, increasing the height of incoming transmission lines, or moving the outgoing distribution lines or duct banks to another location inside the substation. Another method of increasing distance is locating substations close to or on existing transmission corridors.</p>
+</list-item>
+<list-item><label>b)</label><p>Reduce conductor spacing to increase the phase-to-phase cancellation of the magnetic fields, resulting in a reduction of the total magnetic field strength. Installing substation feeders in underground ducts allows the phases to be placed in a single duct, thus reducing the overall magnetic field strength.</p>
+</list-item>
+<list-item><label>c)</label><p>Minimize currents by increasing operating system voltages, minimizing power transfers, providing reactive load compensation, and/or providing alternate transmission line power flow paths.</p>
+</list-item>
+<list-item><label>d)</label><p>Balance currents on transmission/distribution lines.</p>
+</list-item>
+<list-item><label>e)</label><p>Optimize phase configuration to achieve magnetic field cancellation by choosing a bus design with phase configuration of vertical, delta, or a combination of both rather than a horizontal design.</p>
+</list-item>
+<list-item><label>f)</label><p>Shield the source by surrounding the conductors, primarily buses, with a shield structure.</p>
+</list-item>
+</list>
+</sec>
+<sec id="sec6.3.3.4"><label>6.3.3.4</label>
+<title>Community acceptance</title>
+<p>In recent years, concerns of public impact have generated much discussion over EMF. Community acceptance of electromagnetic fields from substations located in areas near their residences can result in heated debate. EMF has developed into a socio-political issue that is not just a not-in-my-back-yard (NIMBY) issue. In many communities EMF is perceived as an unacceptable risk affecting the health, property values, and the environment of the community. Unsatisfactory resolution of these concerns by the project team can evolve into project delays or changes, legal issues, and the possibility of the project being stopped or cancelled.</p>
+<p>To obtain permits, the project team may be required to involve the community and provide the public and governmental bodies with data explaining the design and levels of magnetic fields created by the project. If the project team determines to resolve EMF concerns in the community by involving the public, it is important to work openly and honestly with the community. Great care should be taken not to mislead the community regarding magnetic field levels.</p>
+<p>To obtain a community&#x2019;s consensus and acceptance, the project team may prepare a plan for involving the community and strive to develop a positive relationship of trust and credibility within the community by listening and acknowledging their right to be concerned about matters that affect them.</p>
+<p>Community acceptance of EMF levels may not always have a technical basis. Residents who are annoyed simply by the presence of the substation may find perceived excessive EMF levels to be a tangible factor upon which to base a complaint.</p>
+</sec>
+</sec>
+</sec>
+<sec id="sec6.4"><label>6.4</label>
+<title>Environmental considerations</title>
+<sec id="sec6.4.1"><label>6.4.1</label>
+<title>Oil spill containment and control</title>
+<p><mixed-citation publication-type="standard"><std><std-ref type="short">IEEE&#x00A0;Std&#x00A0;980</std-ref></std></mixed-citation>&#x2122; <xref ref-type="bibr" rid="B7">[B7]</xref> provides guidance for methods used for the containment and control of non-PCB insulating-oil spills in substation. Where federal, state, and/or local government regulations exist, the substation design should comply. Spill Prevention Control and Countermeasure (SPCC) Plans are typically created for substation sites.</p>
+</sec>
+<sec id="sec6.4.2"><label>6.4.2</label>
+<title>Sulfur hexafluoride gas considerations</title>
+<p>Sulfur hexafluoride (SF<sub>6</sub>) gas is used extensively in circuit breakers, gas insulated substations, and switchgear because of its effective inertness and dielectric properties. Emissions of SF<sub>6</sub> gas have become a concern as it relates to greenhouse gasses.</p>
+<p>Concern about SF<sub>6</sub> emissions will vary among regulating agencies, yet it may be pertinent from a permitting perspective that planned equipment meets certain emission rates, for example 0.5% per year or less, depending upon the latest industry capabilities.</p>
+</sec>
+</sec>
+</sec>
+<sec id="sec7"><label>7.</label>
+<title>Construction</title>
+<sec id="sec7.1"><label>7.1</label>
+<title>Site preparation</title>
+<p>The site preparation process includes a number of activities that could have potential impact on the community acceptance and the environment. The following is a listing of these activities, the problems presented, and the control methods available. All construction work should be done in accordance with the pre-agreed project plan.</p>
+<sec id="sec7.1.1"><label>7.1.1</label>
+<title>Clearing, grubbing, excavation, and grading</title>
+<p>Concerns include the creation of dust, mud, water runoff, erosion, degraded water quality, and sedimentation. The stockpiling of excavated material and the disposal of excess soil, timber, brush, etc., are additional items that may be considered. Protective measures established during the design phase or committed to through the permitting process for groundwater, wetlands, flood plains, streams, archeological sites, and endangered flora and fauna should be implemented during this period.</p>
+</sec>
+<sec id="sec7.1.2"><label>7.1.2</label>
+<title>Site access roads</title>
+<p>The preparation and usage of site access roads create concerns that include construction equipment traffic, dust, mud, water runoff, erosion, degraded water quality, and sedimentation. Access roads can also have an impact on agriculture, archeological features, forest resources, wildlife, and vegetation. Some form of future access should be maintained for emergency replacement of equipment.</p>
+</sec>
+<sec id="sec7.1.3"><label>7.1.3</label>
+<title>Water drainage</title>
+<p>Runoff control is especially important during the construction process. Potential problems include flooding, erosion, sedimentation, and waste and trash carried off site.</p>
+</sec>
+<sec id="sec7.1.4"><label>7.1.4</label>
+<title>Control methods</title>
+<p>The following is a listing of methods that can be used to prevent or control problems:</p>
+<list list-type="ordered">
+<list-item><label>a)</label><p>Dust and mud control</p>
+<list list-type="ordered">
+<list-item><label>1)</label><p>Water sprinkling trucks and spray hoses</p>
+</list-item>
+<list-item><label>2)</label><p>Chemical&#x2014;nontoxic dust retarders</p>
+</list-item>
+<list-item><label>3)</label><p>Timely operation&#x2014;in cases of moving equipment</p>
+</list-item>
+<list-item><label>4)</label><p>Covered haulers</p>
+</list-item>
+<list-item><label>5)</label><p>Crushed stone access road</p>
+</list-item>
+<list-item><label>6)</label><p>Vehicle washing</p>
+</list-item>
+<list-item><label>7)</label><p>Routine road cleanup</p>
+</list-item>
+</list>
+</list-item>
+<list-item><label>b)</label><p>Erosion and sedimentation control</p>
+<list list-type="ordered">
+<list-item><label>1)</label><p>Silt fences and hay bales</p>
+</list-item>
+<list-item><label>2)</label><p>Sediment basins and ponds</p>
+</list-item>
+<list-item><label>3)</label><p>Terracing, benching, and serrated slope areas</p>
+</list-item>
+<list-item><label>4)</label><p>Riprap and soil dikes</p>
+</list-item>
+<list-item><label>5)</label><p>Drainage ditches</p>
+</list-item>
+<list-item><label>6)</label><p>Diversion structures</p>
+</list-item>
+<list-item><label>7)</label><p>Vegetation buffers</p>
+</list-item>
+<list-item><label>8)</label><p>Soil stabilization (seeding, netting, vegetation binders, wood chip cover, mulching, sodding, geotextile fabrics, hay or straw matting, shrubbery, and creeper planting)</p>
+</list-item>
+<list-item><label>9)</label><p>Site access roads may follow natural site contours where possible</p>
+</list-item>
+<list-item><label>10)</label><p>Dewatering of site and trenches</p>
+</list-item>
+<list-item><label>11)</label><p>Concrete truck washout pit</p>
+</list-item>
+</list>
+</list-item>
+</list>
+</sec>
+</sec>
+<sec id="sec7.2"><label>7.2</label>
+<title>Noise</title>
+<p>Noise control is important during construction in areas sensitive to this type of disturbance. An evaluation should be made prior to the start of construction, preferably during the design and permitting stage to determine noise restrictions that may be imposed at the construction site. Typical areas where noise mitigation controls may be required include residential, hospital, convalescent home, office, school, and wildlife sanctuary.</p>
+<p>The following are suggested methods that can be used to reduce noise during the construction process:</p>
+<list list-type="ordered">
+<list-item><label>a)</label><p>Equipment mufflers</p>
+</list-item>
+<list-item><label>b)</label><p>Barrier walls</p>
+</list-item>
+<list-item><label>c)</label><p>Blasting mats</p>
+</list-item>
+<list-item><label>d)</label><p>Sound-absorbent materials</p>
+</list-item>
+<list-item><label>e)</label><p>Selective and timely use of equipment (e.g., avoid weekend, late evening, and early morning hours)</p>
+</list-item>
+</list>
+</sec>
+<sec id="sec7.3"><label>7.3</label>
+<title>Physical site security</title>
+<p>Security procedures may be implemented during the construction process to protect the public and prevent unauthorized access to the site. These procedures should be developed in conformance with governmental agencies. See <mixed-citation publication-type="standard"><std><std-ref type="short">IEEE&#x00A0;1402</std-ref></std></mixed-citation><sup>&#x2122;</sup> <xref ref-type="bibr" rid="B8">[B8]</xref> for detailed descriptions of the security methods that can be employed. The security program may be monitored continuously to check that it is functioning properly.</p>
+<p>The following are suggestions for site security:</p>
+<list list-type="ordered">
+<list-item><label>a)</label><p>Temporary or permanent fencing</p>
+</list-item>
+<list-item><label>b)</label><p>Security guards</p>
+</list-item>
+<list-item><label>c)</label><p>Security monitoring systems</p>
+</list-item>
+<list-item><label>d)</label><p>Traffic control</p>
+</list-item>
+<list-item><label>e)</label><p>Warning signs</p>
+</list-item>
+<list-item><label>f)</label><p>Appropriate construction procedures</p>
+</list-item>
+<list-item><label>g)</label><p>Temporary lighting</p>
+</list-item>
+<list-item><label>h)</label><p>Tailgate meeting</p>
+</list-item>
+<list-item><label>i)</label><p>Secure lock-ups for expensive equipment, copper wire, etc.</p>
+</list-item>
+</list>
+</sec>
+<sec id="sec7.4"><label>7.4</label>
+<title>Traffic control</title>
+<p>The use of various types of construction vehicles and greater presence and flow of personal vehicles are experienced during the construction period than when the substation is in normal operation.</p>
+<p>To minimize the impact on the substation neighborhood, the following may be considered:</p>
+<list list-type="ordered">
+<list-item><label>a)</label><p>Traffic access, flow, and control as part of site development plan</p>
+</list-item>
+<list-item><label>b)</label><p>Police assistance and manual traffic control</p>
+</list-item>
+<list-item><label>c)</label><p>Traffic signal installations</p>
+</list-item>
+<list-item><label>d)</label><p>Reduce traffic at peak hours of commercial or community use</p>
+</list-item>
+<list-item><label>e)</label><p>Coordinate movement with industries, schools, or other activities in the area</p>
+</list-item>
+<list-item><label>f)</label><p>Move oversized vehicle loads over roadways during minimum traffic periods</p>
+</list-item>
+<list-item><label>g)</label><p>Provide adequate parking on site</p>
+</list-item>
+</list>
+</sec>
+<sec id="sec7.5"><label>7.5</label>
+<title>Site housekeeping</title>
+<p>During construction, debris and refuse should not be allowed to accumulate. Efforts should be made to properly store, remove, and prevent these materials from migrating beyond the construction site. Material recycling may be considered and followed where possible.</p>
+<p>Burning of refuse should be avoided and in many areas is prohibited by law.</p>
+<p>Portable toilets should be provided during the entire construction period and routinely serviced.</p>
+</sec>
+<sec id="sec7.6"><label>7.6</label>
+<title>Hazardous material</title>
+<p>The spillage or leakage of oils, paints, solvents, acids, fuels, and other similar materials can be detrimental to the environment as well as a disturbance to the neighborhood. Proper care should be taken in the storage and handling of such materials during construction.</p>
+<p>There are many substances that, if found on a substation site during construction, will require stoppage of work and notification of governmental agencies before the site can become usable. Some such substances are PCBs, asbestos, dioxin, lead and other heavy metals, and radioactive materials. Disposal of hazardous materials should adhere to appropriate guidelines, procedures, and governmental regulations.</p>
+</sec>
+<sec id="sec7.7"><label>7.7</label>
+<title>Oil containment</title>
+<p>Refer to <mixed-citation publication-type="standard"><std><std-ref type="short">IEEE&#x00A0;Std&#x00A0;980</std-ref></std></mixed-citation>&#x2122; <xref ref-type="bibr" rid="B7">[B7]</xref> for detailed guidance and identification of accepted substation oil containment practices and applicable industry standards.</p>
+</sec>
+<sec id="sec7.8"><label>7.8</label>
+<title>Community involvement</title>
+<p>Communicate the construction activities and impacts to the community throughout the project construction. Address community inquiries and concerns regarding the construction activities. Consideration may be given to developing a communications plan for initial and staged construction/development as well as for special operational or maintenance activities well into the life of the substation.</p>
+</sec>
+</sec>
+<sec id="sec8"><label>8.</label>
+<title>Operations and maintenance</title>
+<sec id="sec8.1"><label>8.1</label>
+<title>Site housekeeping</title>
+<sec id="sec8.1.1"><label>8.1.1</label>
+<title>Water and sediment control</title>
+<p>Routine inspection of controls for water flows is important to maintain proper sediment control measures. Inspection should be made for basin failure and for gullies in all slopes. Inspection of all control measures is necessary to identify problems so they can be corrected as they develop and should be made a part of regular substation inspection and maintenance.</p>
+</sec>
+<sec id="sec8.1.2"><label>8.1.2</label>
+<title>Yard surface maintenance</title>
+<p>Yard surfacing should be maintained as designed, to prevent water runoffs and to control dust. If unwanted vegetation is observed on the substation site, approved herbicides should be used with caution to prevent airborne and liquid runoff from damaging surrounding vegetation. If the possibility of runoffs could occur, then the affected area may be covered with stone to retard water runoff and to control dust. To help prevent airborne contamination, herbicides should be applied on a calm day.</p>
+</sec>
+<sec id="sec8.1.3"><label>8.1.3</label>
+<title>Paint</title>
+<p>When material surfaces are protected by paint, a regular inspection and repainting should be performed to maintain a neat appearance and to prevent corrosion damage.</p>
+</sec>
+<sec id="sec8.1.4"><label>8.1.4</label>
+<title>Landscaping</title>
+<p>Landscaping should be maintained to perpetuate design integrity and intent. Successful accomplishment of this goal will be enhanced by:</p>
+<list list-type="ordered">
+<list-item><label>a)</label><p>Watering</p>
+</list-item>
+<list-item><label>b)</label><p>Fertilization</p>
+</list-item>
+<list-item><label>c)</label><p>Approved chemical application</p>
+</list-item>
+<list-item><label>d)</label><p>Pruning</p>
+</list-item>
+<list-item><label>e)</label><p>Lawn maintenance</p>
+</list-item>
+<list-item><label>f)</label><p>Plant replacement as needed</p>
+</list-item>
+</list>
+</sec>
+<sec id="sec8.1.5"><label>8.1.5</label>
+<title>Storage</title>
+<p>In some areas, zoning will not permit storage in substations. The local zoning should therefore be reviewed before storing equipment, supplies, etc. The appearance of the substation site should be considered so it will not become visually offensive to the surrounding community.</p>
+</sec>
+</sec>
+<sec id="sec8.2"><label>8.2</label>
+<title>Noise</title>
+<p>Inspection and maintenance of all attributes of equipment designed to limit noise should be performed periodically.</p>
+<sec id="sec8.2.1"><label>8.2.1</label>
+<title>Continuous audible sources</title>
+<p>Periodic maintenance and inspection of station equipment and systems are recommended. Any loose attachments resulting from vibration could add to continuous noise levels produced by the substation and should be corrected.</p>
+<p>Inspections of connector hardware and bus for proper installation and follow-up removal of rough edges, projections, and rough surfaces may reduce corona and minimize RF noise. It is also important to maintain good electrical contact in all metallic parts to eliminate gap sparking by improving contact pressures.</p>
+</sec>
+<sec id="sec8.2.2"><label>8.2.2</label>
+<title>Impulse source</title>
+<p>Community disturbances from circuit-breaker (especially air-blast type) and switch operations can be minimized by proper scheduling of equipment maintenance and testing.</p>
+</sec>
+</sec>
+<sec id="sec8.3"><label>8.3</label>
+<title>Physical site security</title>
+<p>All substations should be inspected periodically, following established and written procedures to maintain the security of the station. Refer to <mixed-citation publication-type="standard"><std><std-ref type="short">IEEE&#x00A0;Std&#x00A0;1402</std-ref></std></mixed-citation>&#x2122; <xref ref-type="bibr" rid="B8">[B8]</xref> for detailed descriptions of the security methods that can be employed.</p>
+<p>Routine inspections of the substation should be performed and recorded, and may include the following:</p>
+<list list-type="ordered">
+<list-item><label>a)</label><p>Fences</p>
+</list-item>
+<list-item><label>b)</label><p>Gates</p>
+</list-item>
+<list-item><label>c)</label><p>Padlocks</p>
+</list-item>
+<list-item><label>d)</label><p>Signs</p>
+</list-item>
+<list-item><label>e)</label><p>Access detection systems</p>
+</list-item>
+<list-item><label>f)</label><p>Alarm systems</p>
+</list-item>
+<list-item><label>g)</label><p>Lighting systems</p>
+</list-item>
+<list-item><label>h)</label><p>Grounding systems</p>
+</list-item>
+<list-item><label>i)</label><p>Fire protection equipment</p>
+</list-item>
+<list-item><label>j)</label><p>All oil-filled equipment</p>
+</list-item>
+<list-item><label>k)</label><p>Spill-containment systems</p>
+</list-item>
+</list>
+</sec>
+<sec id="sec8.4"><label>8.4</label>
+<title>Fire protection</title>
+<p>Refer to <mixed-citation publication-type="standard"><std><std-ref type="short">IEEE&#x00A0;Std&#x00A0;979</std-ref></std></mixed-citation>&#x2122; <xref ref-type="bibr" rid="B6">[B6]</xref> for detailed guidance and identification of accepted substation fire-protection practices and applicable industry standards. Any fire-protection prevention system installed in the substation should be properly maintained.</p>
+</sec>
+<sec id="sec8.5"><label>8.5</label>
+<title>Hazardous material</title>
+<p>An SPCC Plan should be in place for the substation site and should meet governmental requirements. For general guidance, see <mixed-citation publication-type="standard"><std><std-ref type="short">IEEE&#x00A0;Std&#x00A0;980</std-ref></std></mixed-citation> <xref ref-type="bibr" rid="B7">[B7]</xref>.</p>
+</sec>
+</sec>
+</body>
+<back>
+<app-group>
+<app id="annex-A" content-type="inform-annex"><label>Annex&#x00A0;A</label><annex-type>(informative)</annex-type>
+<title>Bibliography</title>
+<p>Bibliographical references are resources that provide additional or helpful material but do not need to be understood or used to implement this standard. Reference to these resources is made for informational use only.</p>
+<ref-list>
+<ref id="B1"><label>[B1]</label><mixed-citation publication-format="print" publication-type="other">Code of Federal Regulations Title 40 Part 260 (40CFR260), U.S. Environmental Protection Agency Hazardous Material Rules.<xref ref-type="fn" rid="fn6"><sup>6</sup></xref>
+<fn id="fn6"><label><sup>6</sup></label><p> CFR publications are available from the U.S. Government Printing Office (<uri>https://www.gpo.gov/</uri>).</p></fn></mixed-citation></ref>
+<ref id="B2"><label>[B2]</label><mixed-citation publication-format="print" publication-type="book"><source>Electric and Magnetic Fields from 60 Hertz Electric Power: What do we know about Possible Health Risks?</source><publisher-loc>Pittsburgh, PA</publisher-loc>: <publisher-name>Department of Engineering and Public Policy, Carnegie Mellon University</publisher-name>, <year>1989</year>.</mixed-citation></ref>
+<ref id="B3"><label>[B3]</label><mixed-citation publication-format="print" publication-type="other">&#x201C;Fundamental and Abatement of Highway Traffic Noise,&#x201D; Bolt Beranek and Newman, Inc.</mixed-citation></ref>
+<ref id="B4"><label>[B4]</label><mixed-citation publication-format="print" publication-type="standard"><std><std-ref>IEEE&#x00A0;Std&#x00A0;80</std-ref>&#x2122;, <title specific-use="IEEE">IEEE Guide for Safety in AC Substation Grounding</title>.</std><xref ref-type="fn" rid="fn7"><sup>7</sup></xref><xref ref-type="fn" rid="fn8"><sup>8</sup></xref>
+<fn id="fn7"><label><sup>7</sup></label><p> IEEE publications are available from The Institute of Electrical and Electronics Engineers (<uri>https://standards.ieee.org/</uri>).</p></fn>
+<fn id="fn8"><label><sup>8</sup></label><p> The IEEE standards or products referred to in this clause are trademarks of The Institute of Electrical and Electronics Engineers, Inc.</p></fn></mixed-citation></ref>
+<ref id="B5"><label>[B5]</label><mixed-citation publication-format="print" publication-type="standard"><std><std-ref type="short">IEEE&#x00A0;Std&#x00A0;644</std-ref>&#x2122;, <title specific-use="IEEE">IEEE Standard Procedures for Measurement of Power Frequency Electric and Magnetic Fields from AC Power Lines</title>.</std></mixed-citation></ref>
+<ref id="B6"><label>[B6]</label><mixed-citation publication-format="print" publication-type="standard"><std><std-ref type="short">IEEE&#x00A0;Std&#x00A0;979</std-ref>&#x2122;, <title specific-use="IEEE">IEEE Guide for Substation Fire Protection</title>.</std></mixed-citation></ref>
+<ref id="B7"><label>[B7]</label><mixed-citation publication-format="print" publication-type="standard"><std><std-ref type="short">IEEE&#x00A0;Std&#x00A0;980</std-ref>&#x2122;, <title specific-use="IEEE">IEEE Guide for Containment and Control of Oil Spills in Substations</title>.</std></mixed-citation></ref>
+<ref id="B8"><label>[B8]</label><mixed-citation publication-format="print" publication-type="standard"><std><std-ref type="short">IEEE&#x00A0;Std&#x00A0;1402</std-ref>&#x2122;, <title>Guide for Electric Power Substation Physical and Electronic Security</title>.</std></mixed-citation></ref>
+<ref id="B9"><label>[B9]</label><mixed-citation publication-format="print" publication-type="standard"><std><std-ref type="short">IEEE&#x00A0;Std&#x00A0;C37.122.3&#x2122;-2011</std-ref>, <title specific-use="IEEE">IEEE Guide for Sulphur Hexafluoride (SF6) Gas Handling for High-Voltage (over 1000 Vac) Equipment</title>.</std></mixed-citation></ref>
+<ref id="B10"><label>[B10]</label><mixed-citation publication-format="print" publication-type="standard"><std><std-ref type="short">IEEE&#x00A0;Std&#x00A0;C37.123</std-ref>&#x2122;, <title specific-use="IEEE">IEEE Guide to Specifications for Gas-Insulated, Electric Power Substation Equipment</title>.</std></mixed-citation></ref>
+<ref id="B11"><label>[B11]</label><mixed-citation publication-format="print" publication-type="standard"><std><std-ref type="short">IEEE&#x00A0;Std&#x00A0;C57.136</std-ref>&#x2122;, <title specific-use="IEEE">IEEE Guide for Sound Level Abatement and Determination for Liquid-Immersed power Transformers and Shunt Reactors Rated over 500 kVA</title>.</std></mixed-citation></ref>
+<ref id="B12"><label>[B12]</label><mixed-citation publication-format="print" publication-type="book"><source>Measuring Power-Frequency Fields</source>. <publisher-loc>Pittsburgh, PA</publisher-loc>: <publisher-name>Department of Engineering and Public Policy, Carnegie Mellon University</publisher-name>, <year>1992</year>.</mixed-citation></ref>
+<ref id="B13"><label>[B13]</label><mixed-citation publication-format="print" publication-type="other"><string-name><surname>Pedersen</surname>, <given-names>R. S.</given-names></string-name>, &#x201C;<source>Audible Noise Reduction</source>,&#x201D; T &amp; D, <month>Nov.</month><year>1976</year>.</mixed-citation></ref>
+<ref id="B14"><label>[B14]</label><mixed-citation publication-format="print" publication-type="other">&#x201C;Public Participation Manual,&#x201D; prepared for the EEI Public Participation Task Force by Jim Creighton, <month>Sept.</month><year>1994</year>.</mixed-citation></ref>
+<ref id="B15"><label>[B15]</label><mixed-citation publication-format="print" publication-type="other">&#x201C;Questions and Answers about EMF: Electric and Magnetic Fields Associated with the Use of Electric Power,&#x201D; National Institute of Environmental Health Sciences and U.S. Department of Energy, <month>Jan.</month><year>1995</year>.</mixed-citation></ref>
+<ref id="B16"><label>[B16]</label><mixed-citation publication-format="print" publication-type="book"><string-name><surname>Schultz</surname>, <given-names>M. W.</given-names></string-name>, <source>Transformer Audible Noise</source>. <publisher-name>General Electric Company</publisher-name>, <year>1976</year>.</mixed-citation></ref>
+<ref id="B17"><label>[B17]</label><mixed-citation publication-format="print" publication-type="other"><string-name><surname>Schultz</surname>, <given-names>M. W.</given-names></string-name>, and <string-name><surname>Ringlee</surname>, <given-names>R. J.</given-names></string-name>, &#x201C;<source>Some Characteristics of Audible Noise of Power Transformers and Their Relationship to Audibility Criteria and Noise Ordinances</source>,&#x201D; IEEE Transactions, Paper 60&#x2013;175, <month>Feb.</month><year>1960</year>.</mixed-citation></ref>
+<ref id="B18"><label>[B18]</label><mixed-citation publication-format="print" publication-type="confpaper"><string-name><surname>Sebo</surname>, <given-names>S. A.</given-names></string-name> and <string-name><given-names>R.</given-names><surname>Caldecott</surname></string-name>, &#x201C;<article-title>Substation Magnetic Field Management Techniques</article-title>,&#x201D; <publisher-name>Department of Electrical Engineering, The Ohio State University</publisher-name>, <publisher-loc>Columbus Ohio</publisher-loc>. Paper given at <source specific-use="IEEE">a Panel Session on EMF Management Techniques at the 1995 IEEE/PES Winter Meeting</source>, <month>Feb.</month><year>1995</year>.</mixed-citation></ref>
+<ref id="B19"><label>[B19]</label><mixed-citation publication-format="print" publication-type="other">&#x201C;Sound Barrier Walls for Transformers,&#x201D; AIEE Committee Report, pp. 932&#x2013;938, <italic>IEEE Transactions</italic><italic>,</italic><month>Dec.</month><year>1960</year>.</mixed-citation></ref>
+<ref id="B20"><label>[B20]</label><mixed-citation publication-format="print" publication-type="other">&#x201C;Sourcebook for Utility Communications of EMF,&#x201D; EPRI TR-1 00580, Project 2955&#x2013;07, Final Report, <month>June</month><year>1992</year>.</mixed-citation></ref>
+<ref id="B21"><label>[B21]</label><mixed-citation publication-format="print" publication-type="other">&#x201C;Substation EMF Guidelines,&#x201D; Pacific Gas &amp; Electric Company, <month>June</month><year>1994</year>.</mixed-citation></ref>
+<ref id="B22"><label>[B22]</label><mixed-citation publication-format="print" publication-type="other">&#x201C;Transmission Line Magnetic Field, A Primer Covering Definitions, Methods of Calculations, and Outstanding Issues,&#x201D; prepared for Duquesne Light and Electric Power Research Institute by High Voltage Transmission Research Center, an EPRI research facility operated by GE, <month>Jan.</month><year>1993</year>.</mixed-citation></ref>
+<ref id="B23"><label>[B23]</label><mixed-citation publication-format="print" publication-type="other">U.S. EPA 2006 Annual Report, &#x201C;SF<sub>6</sub> Emission Reduction Partnership for Electric Power Systems,&#x201D; <month>Nov.</month><year>2007</year>.</mixed-citation></ref>
+<ref id="B24"><label>[B24]</label><mixed-citation publication-format="print" publication-type="other">&#x201C;Walls and Barriers,&#x201D; GE Technical Paper No. GET 2500, <year>1956</year>.</mixed-citation></ref>
+<ref id="B25"><label>[B25]</label><mixed-citation publication-format="print" publication-type="book"><source>What Can We Conclude From Measurements of Power Frequency Fields?</source><publisher-loc>Pittsburgh, PA</publisher-loc>: <publisher-name>Department of Engineering and Public Policy, Carnegie Mellon University</publisher-name>, <year>1993</year>.</mixed-citation></ref>
+</ref-list>
+</app>
+</app-group>
+</back>
+</standard>
