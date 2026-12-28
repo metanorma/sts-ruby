@@ -9,6 +9,7 @@ require "moxml"
 
 module Sts
   autoload :IsoSts, "#{__dir__}/sts/iso_sts"
+  autoload :IeeeSts, "#{__dir__}/sts/ieee_sts"
   autoload :Namespaces, "#{__dir__}/sts/namespaces"
   autoload :NisoSts, "#{__dir__}/sts/niso_sts"
   autoload :Profiles, "#{__dir__}/sts/profiles"
