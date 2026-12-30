@@ -7,6 +7,9 @@ gemspec
 
 gem "canon"
 gem "lutaml", "~> 0.12.0"
+# Test-only: the XSD parity example validates through Moxml's nokogiri
+# adapter; lib/ itself runs on the default (leptris) adapter.
+gem "nokogiri"
 gem "rake"
 gem "rspec"
 gem "rubocop"

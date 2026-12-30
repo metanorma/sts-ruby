@@ -22,12 +22,12 @@ RSpec.describe "sts.gemspec dependency bounds" do # rubocop:disable RSpec/Descri
     expect(mml_requirement).to be_satisfied_by(Gem::Version.new("2.4.14"))
   end
 
-  # Moxml no longer depends on nokogiri, yet it falls back to its nokogiri
-  # adapter when no other adapter is usable (moxml lib/moxml/config.rb), so
-  # every from_xml/to_xml in lib/ needs nokogiri at runtime.
-  it "declares nokogiri as a runtime dependency for moxml's fallback adapter" do
+  # lib/ runs on Moxml's default adapter (leptris, which the metanorma stack
+  # pins); lib/ has no Nokogiri references. Nokogiri stays test-only in the
+  # Gemfile for the nokogiri-adapter parity example.
+  it "does not declare nokogiri as a runtime dependency" do
     runtime = gemspec.runtime_dependencies.map(&:name)
 
-    expect(runtime).to include("nokogiri")
+    expect(runtime).not_to include("nokogiri")
   end
 end
