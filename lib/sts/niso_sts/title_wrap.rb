@@ -2,30 +2,6 @@
 
 module Sts
   module NisoSts
-    class TitleFull < Lutaml::Model::Serializable
-      attribute :id, :string
-      attribute :content, :string, collection: true
-      attribute :std, ::Sts::NisoSts::ReferenceStandard
-
-      xml do
-        element "full"
-        map_attribute "id", to: :id
-        mixed_content
-
-        map_content to: :content
-        map_element "std", to: :std
-      end
-    end
-
-    class TitleCompl < TitleFull
-      xml do
-        element "compl"
-
-        map_content to: :content
-        map_element "std", to: :std
-      end
-    end
-
     class TitleWrap < Lutaml::Model::Serializable
       attribute :intro, :string
       attribute :main, :string

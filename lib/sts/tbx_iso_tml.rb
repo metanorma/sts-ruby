@@ -46,5 +46,7 @@ module Sts
     autoload :UsageNote, "#{__dir__}/tbx_iso_tml/usage_note"
     autoload :XMathML, "#{__dir__}/tbx_iso_tml/x_math_ml"
     autoload :Xref, "#{__dir__}/tbx_iso_tml/xref"
+
+    ModelLoader.load_all(self)
   end
 end

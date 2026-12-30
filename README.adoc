@@ -272,6 +272,10 @@ within category groups. External gems (`lutaml/model`, `mml`) are
 eager-required at the top of `lib/sts.rb`; internal code uses autoload
 only — no `require_relative`, no `require "sts/..."`.
 
+The models refer to each other in cycles, so the first use of a namespace
+loads all of its classes, through `Sts::ModelLoader`. Loading them one from
+inside another overflowed the stack on Windows.
+
 == Credits
 
 This gem is developed, maintained and funded by
