@@ -99,6 +99,12 @@ External gems are eager-required at the top of `lib/sts.rb`
 `require_relative` or `require` with internal paths — autoload only.
 Enforced by `spec/anti_patterns_spec.rb`.
 
+The models refer to each other in cycles, so `IsoSts`, `NisoSts` and
+`TbxIsoTml` end with `ModelLoader.load_all(self)`, which declares their
+classes first and then loads the files one after another. A class that is not
+a direct subclass of `Lutaml::Model::Serializable` goes in `undeclared:`, and
+its parent, when in the same namespace, in `parents:`.
+
 ### Anti-patterns (forbidden; enforced by spec)
 
 `spec/anti_patterns_spec.rb` runs 10 per-file checks on every `lib/` file:

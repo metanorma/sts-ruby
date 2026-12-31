@@ -359,5 +359,11 @@ module Sts
     autoload :Year, "#{__dir__}/niso_sts/year"
     autoload :Xi, "#{__dir__}/niso_sts/xi/xi"
     autoload :MmlContent, "#{__dir__}/niso_sts/mml_content"
+
+    ModelLoader.load_all(
+      self,
+      parents: %i[Front TitleFull],
+      undeclared: %i[AdoptionFront Ali MmlContent TitleCompl Xi],
+    )
   end
 end
